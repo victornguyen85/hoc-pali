@@ -356,13 +356,13 @@ function settings() {
   const draw = () => {
     const P = Speech.prefs(), cur = Speech.current(), vs = Speech.list();
     view.innerHTML = `<div class="card"><h2>Giọng đọc Pāli</h2>
-      <p class="muted">App dùng giọng đọc có sẵn trên máy, nên nghe được cả khi không có mạng. Pāli không có giọng đọc riêng; app dùng giọng tiếng Indonesia (đọc gần với cách đọc trong tài liệu: c = ch, ñ = nh, ṅ = ng) hoặc tiếng Hindi (rõ âm bật hơi, uốn lưỡi nhưng hay nuốt âm “a” cuối từ).</p>
+      <p class="muted">App dùng giọng đọc có sẵn trên máy, nên nghe được cả khi không có mạng. Pāli không có giọng đọc riêng. Mặc định app dùng <b>giọng tiếng Việt</b>, đọc theo cách “đọc như tiếng Việt” trong Bài 3 (vd. Buddhassa → “bút đát xa”). Anh/chị cũng có thể chọn giọng Indonesia (đọc chữ La-tinh) hoặc Hindi (rõ âm bật hơi, uốn lưỡi).</p>
       <p>Đang dùng: <b>${cur ? esc(cur.name + ' (' + cur.lang + ')') : 'giọng mặc định của máy'}</b></p>
       ${vs.length ? `<label>Chọn giọng <select id="v"><option value="">Tự chọn</option>${vs.map(v => `<option value="${esc(v.voiceURI)}" ${P.voice === v.voiceURI ? 'selected' : ''}>${esc(v.name)} – ${esc(v.lang)}</option>`).join('')}</select></label>` :
-        '<div class="note">Máy chưa có giọng Indonesia hoặc Hindi. Trên Android: Cài đặt → Hệ thống → Ngôn ngữ → Chuyển văn bản thành giọng nói → tải giọng “Bahasa Indonesia”. Trên iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Indonesia.</div>'}
+        '<div class="note">Chưa thấy giọng tiếng Việt trên máy. Android: Cài đặt → Hệ thống → Ngôn ngữ → Chuyển văn bản thành giọng nói → chọn “Dịch vụ chuyển văn bản thành giọng nói của Google” và tải giọng Tiếng Việt. iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Việt.</div>'}
       <p><label>Tốc độ: <input type="range" id="r" min="0.5" max="1.2" step="0.05" value="${P.rate || 0.8}"> <span id="rv">${P.rate || 0.8}</span></label></p>
       <div class="row"><button data-say="Namo tassa bhagavato arahato sammāsambuddhassa">🔊 Nghe thử</button><button class="ghost" data-say="Manopubbaṅgamā dhammā, manoseṭṭhā manomayā">🔊 Kệ Pháp Cú</button></div></div>
-      <div class="note">Giọng máy chỉ để tham khảo. Cách đọc chuẩn xin nghe Ni Sư giảng trong video Bài 3 (Mẫu tự Pāli và cách phát âm).</div>`;
+      <div class="note">Không nghe thấy tiếng? Tăng âm lượng; trên iPhone gạt tắt chế độ im lặng (nút bên hông máy). Nên mở app bằng Chrome (Android) hoặc Safari (iPhone), không mở trong ứng dụng khác. Giọng máy chỉ để tham khảo. Cách đọc chuẩn xin nghe Ni Sư giảng trong video Bài 3 (Mẫu tự Pāli và cách phát âm).</div>`;
     const save = (k, v) => { const P = Speech.prefs(); P[k] = v; localStorage.setItem('pali.speech', JSON.stringify(P)); };
     if ($('#v')) $('#v').onchange = e => { save('voice', e.target.value); draw(); };
     $('#r').oninput = e => { $('#rv').textContent = e.target.value; save('rate', +e.target.value); };

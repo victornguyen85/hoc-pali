@@ -61,3 +61,4 @@ th{color:var(--muted);font-weight:600;font-size:.82rem}
 @media (max-width:520px){.hide-sm{display:none}.show-sm{display:block}}
 .verse.playing{background:color-mix(in srgb,var(--accent2) 18%,transparent);border-radius:8px}
 td .speak{padding:0 4px 0 0}
+.toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:9;background:#2b2118;color:#fff;padding:12px 14px;border-radius:12px;font-size:.92rem;box-shadow:0 4px 18px rgba(0,0,0,.3)}
