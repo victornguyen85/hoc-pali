@@ -1,0 +1,978 @@
+{
+ "meta": {
+  "id": "hk3",
+  "course": "Cổ ngữ Pāli – Học kỳ 3",
+  "author": "NS. Hiếu Liên",
+  "source": "Bài 1–2 HK3 (06/12 và 11/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
+  "status": "đang cập nhật – các bài tiếp theo sẽ được bổ sung"
+ },
+ "lessons": [
+  {
+   "id": 1,
+   "title": "Biến cách danh từ nam tánh vĩ ngữ “ū” & trạng từ chỉ thời gian",
+   "kind": "declension",
+   "decl": "nam_uu",
+   "summary": [
+    "Mẫu: vidū (người sáng suốt). Số ít: vidū, viduṃ, vidunā, viduno/vidussa, vidumhi/vidusmiṃ.",
+    "Vĩ ngữ ‘u’ và ‘ū’ chỉ khác nhau ở Chủ cách, Đối cách và Hô cách.",
+    "Học thêm 15 trạng từ chỉ thời gian (bất biến từ): kadā, tadā, sadā, idāni, ajja, suve, hīyo…"
+   ],
+   "tables": [
+    {
+     "title": "So sánh vĩ ngữ “u” (bhikkhu) và “ū” (vidū)",
+     "head": [
+      "Cách",
+      "u – số ít",
+      "ū – số ít",
+      "u – số nhiều",
+      "ū – số nhiều"
+     ],
+     "rows": [
+      [
+       "Chủ cách",
+       "bhikkhu",
+       "vidū",
+       "bhikkhū, bhikkhavo",
+       "vidū, viduno"
+      ],
+      [
+       "Đối cách",
+       "bhikkhuṃ",
+       "viduṃ",
+       "bhikkhū, bhikkhavo",
+       "vidū, viduno"
+      ],
+      [
+       "Hô cách",
+       "bhikkhu",
+       "vidū",
+       "bhikkhū, bhikkhavo",
+       "vidū, viduno"
+      ],
+      [
+       "Các cách khác",
+       "giống nhau",
+       "giống nhau",
+       "giống nhau",
+       "giống nhau"
+      ]
+     ]
+    },
+    {
+     "title": "Trạng từ chỉ thời gian",
+     "head": [
+      "Pāli",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "kadā",
+       "khi nào"
+      ],
+      [
+       "tadā",
+       "lúc bấy giờ, lúc ấy"
+      ],
+      [
+       "sadā",
+       "luôn luôn"
+      ],
+      [
+       "idāni",
+       "nay, hiện nay"
+      ],
+      [
+       "ajja",
+       "hôm nay"
+      ],
+      [
+       "suve",
+       "ngày mai"
+      ],
+      [
+       "hīyo",
+       "hôm qua"
+      ],
+      [
+       "yadā",
+       "khi nào"
+      ],
+      [
+       "ekadā",
+       "một ngày kia, một lần"
+      ],
+      [
+       "pacchā",
+       "sau này"
+      ],
+      [
+       "purā",
+       "lúc trước"
+      ],
+      [
+       "sāyaṃ",
+       "chiều, buổi chiều"
+      ],
+      [
+       "pāto",
+       "sáng, buổi sáng"
+      ],
+      [
+       "parasuve",
+       "ngày mốt"
+      ],
+      [
+       "parahīyo",
+       "bữa trước, hôm kia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Bài tập danh từ nam tánh vĩ ngữ “ū”",
+   "kind": "exercise",
+   "tables": [],
+   "summary": [
+    "Dịch câu Việt ⇄ Pāli dùng danh từ vĩ ngữ ‘ū’, thì tương lai, quá khứ và trạng từ thời gian."
+   ]
+  }
+ ],
+ "videos": [],
+ "vocab": [
+  {
+   "pali": "vidū",
+   "vi": "người sáng suốt, người có trí",
+   "pos": "danh từ",
+   "lesson": 1,
+   "gender": "nam",
+   "decl": "nam_uu"
+  },
+  {
+   "pali": "pabhū",
+   "vi": "vị chủ tể, vua",
+   "pos": "danh từ",
+   "lesson": 1,
+   "gender": "nam",
+   "decl": "nam_uu"
+  },
+  {
+   "pali": "vadaññū",
+   "vi": "người có lòng bố thí",
+   "pos": "danh từ",
+   "lesson": 1,
+   "gender": "nam",
+   "decl": "nam_uu"
+  },
+  {
+   "pali": "sabbaññū",
+   "vi": "Đấng Toàn Tri, Nhất Thiết Trí",
+   "pos": "danh từ",
+   "lesson": 1,
+   "gender": "nam",
+   "decl": "nam_uu"
+  },
+  {
+   "pali": "mattaññū",
+   "vi": "người có tiết độ",
+   "pos": "danh từ",
+   "lesson": 1,
+   "gender": "nam",
+   "decl": "nam_uu"
+  },
+  {
+   "pali": "atthaññū",
+   "vi": "người hiểu ý nghĩa",
+   "pos": "danh từ",
+   "lesson": 1,
+   "gender": "nam",
+   "decl": "nam_uu"
+  },
+  {
+   "pali": "viññū",
+   "vi": "người trí, bậc trí thức",
+   "pos": "danh từ",
+   "lesson": 1,
+   "gender": "nam",
+   "decl": "nam_uu"
+  },
+  {
+   "pali": "kadā",
+   "vi": "khi nào",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "tadā",
+   "vi": "lúc bấy giờ, lúc ấy",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "sadā",
+   "vi": "luôn luôn",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "idāni",
+   "vi": "nay, hiện nay",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "ajja",
+   "vi": "hôm nay",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "suve",
+   "vi": "ngày mai",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "hīyo",
+   "vi": "hôm qua",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "yadā",
+   "vi": "khi nào",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "ekadā",
+   "vi": "một ngày kia, một lần",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "pacchā",
+   "vi": "sau này",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "purā",
+   "vi": "lúc trước",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "sāyaṃ",
+   "vi": "chiều, buổi chiều",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "pāto",
+   "vi": "sáng, buổi sáng",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "parasuve",
+   "vi": "ngày mốt",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "parahīyo",
+   "vi": "bữa trước, hôm kia",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "sotar",
+   "vi": "người nghe, thính chúng",
+   "pos": "danh từ",
+   "lesson": 2
+  },
+  {
+   "pali": "vasati",
+   "vi": "sống, cư ngụ",
+   "pos": "động từ",
+   "lesson": 2
+  }
+ ],
+ "declensions": {
+  "nam_uu": {
+   "title": "Danh từ nam tánh vĩ ngữ “ū”",
+   "model": "vidū",
+   "modelVi": "người sáng suốt, người có trí",
+   "strip": 1,
+   "rows": [
+    {
+     "case": "Chủ cách",
+     "pali": "Paṭhamā",
+     "en": "Nom",
+     "use": "Chủ từ trong câu",
+     "mean": "",
+     "sg": [
+      "ū"
+     ],
+     "pl": [
+      "ū",
+      "uno"
+     ]
+    },
+    {
+     "case": "Đối cách",
+     "pali": "Dutiyā",
+     "en": "Acc",
+     "use": "Túc từ trực tiếp",
+     "mean": "",
+     "sg": [
+      "uṃ"
+     ],
+     "pl": [
+      "ū",
+      "uno"
+     ]
+    },
+    {
+     "case": "Sử dụng cách",
+     "pali": "Tatiyā",
+     "en": "Ins",
+     "use": "Phương tiện; sự hợp tác",
+     "mean": "bằng, bởi, với",
+     "sg": [
+      "unā"
+     ],
+     "pl": [
+      "ūhi",
+      "ūbhi"
+     ]
+    },
+    {
+     "case": "Chỉ định cách",
+     "pali": "Catutthī",
+     "en": "Dat",
+     "use": "Túc từ gián tiếp; mục đích",
+     "mean": "cho, đến, để",
+     "sg": [
+      "uno",
+      "ussa"
+     ],
+     "pl": [
+      "ūnaṃ"
+     ]
+    },
+    {
+     "case": "Xuất xứ cách",
+     "pali": "Pañcamī",
+     "en": "Abl",
+     "use": "Tách rời; nguyên nhân",
+     "mean": "từ, ra khỏi, vì",
+     "sg": [
+      "unā"
+     ],
+     "pl": [
+      "ūhi",
+      "ūbhi"
+     ]
+    },
+    {
+     "case": "Sở hữu cách",
+     "pali": "Chaṭṭhī",
+     "en": "Gen",
+     "use": "Quyền sở hữu",
+     "mean": "của",
+     "sg": [
+      "uno",
+      "ussa"
+     ],
+     "pl": [
+      "ūnaṃ"
+     ]
+    },
+    {
+     "case": "Định sở cách",
+     "pali": "Sattamī",
+     "en": "Loc",
+     "use": "Thời gian, nơi chốn",
+     "mean": "ở, trong, trên, tại",
+     "sg": [
+      "umhi",
+      "usmiṃ"
+     ],
+     "pl": [
+      "ūsu"
+     ]
+    },
+    {
+     "case": "Hô cách",
+     "pali": "Ālapana",
+     "en": "Voc",
+     "use": "Gọi, xưng hô, cảm thán",
+     "mean": "",
+     "sg": [
+      "ū"
+     ],
+     "pl": [
+      "ū",
+      "uno"
+     ]
+    }
+   ],
+   "note": "Vĩ ngữ ‘u’ và ‘ū’ chỉ khác nhau ở Chủ cách, Đối cách và Hô cách; các cách còn lại hoàn toàn giống nhau.",
+   "semester": "hk3"
+  }
+ },
+ "conjugation": {},
+ "pronounForms": [],
+ "texts": [],
+ "sentences": [
+  {
+   "pali": "Sabbaññū ajja sotārānaṃ dhammaṃ desessati.",
+   "vi": "Hôm nay Đấng Toàn Tri sẽ thuyết Pháp cho các thính chúng.",
+   "lesson": 2
+  },
+  {
+   "pali": "Vidū Bhagavantaṃ vandiṃsu.",
+   "vi": "Những người trí đã đảnh lễ Đức Thế Tôn.",
+   "lesson": 2
+  },
+  {
+   "pali": "Suve mayaṃ viññuno vandissāma.",
+   "vi": "Ngày mai chúng tôi sẽ đảnh lễ những bậc trí.",
+   "lesson": 2
+  },
+  {
+   "pali": "Purā mayaṃ vadaññuṃ passimhā.",
+   "vi": "Trước đây chúng tôi đã gặp người có lòng bố thí.",
+   "lesson": 2
+  },
+  {
+   "pali": "Viññuno pacchā pabhuno gehe vasissanti.",
+   "vi": "Sau này những bậc trí sẽ sống trong nhà của vị chủ tể.",
+   "lesson": 2
+  },
+  {
+   "pali": "Vadaññuno bhātaro Bhagavantaṃ vandissanti.",
+   "vi": "Những người anh của người có lòng bố thí sẽ đảnh lễ Đức Thế Tôn.",
+   "lesson": 2
+  },
+  {
+   "pali": "Tumhākaṃ nattāro buddhimanto na honti.",
+   "vi": "Những người cháu trai của các anh không được thông minh.",
+   "lesson": 2
+  },
+  {
+   "pali": "Suve viññū kulavantānaṃ dhammaṃ desessati.",
+   "vi": "Ngày mai, người trí sẽ thuyết giảng cho những người có giai cấp cao.",
+   "lesson": 2
+  },
+  {
+   "pali": "Kadā sabbaññū amhākaṃ gāmaṃ āgamissati?",
+   "vi": "Khi nào Đấng Toàn Trí sẽ đến làng chúng ta?",
+   "lesson": 2
+  },
+  {
+   "pali": "Tesaṃ pitaro mattaññuno honti.",
+   "vi": "Những người cha của họ là những người có tiết độ.",
+   "lesson": 2
+  }
+ ],
+ "exercises": {
+  "1": [
+   {
+    "type": "mcq",
+    "q": "Chủ cách số ít của pabhū là:",
+    "options": [
+     "Pabhuṃ",
+     "Pabhū",
+     "Pabhuno",
+     "Pabhunā"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số ít của vadaññū là:",
+    "options": [
+     "Vadaññū",
+     "Vadaññuṃ",
+     "Vadaññuno",
+     "Vadaññunā"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số ít của sabbaññū là:",
+    "options": [
+     "Sabbaññunā",
+     "Sabbaññuno",
+     "Sabbaññuṃ",
+     "Sabbaññū"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số ít của mattaññū là:",
+    "options": [
+     "Mattaññuno",
+     "Mattaññū",
+     "Mattaññunā",
+     "Mattaññuṃ"
+    ],
+    "answer": 2,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của atthaññū là:",
+    "options": [
+     "Atthaññū",
+     "Atthaññuno",
+     "Atthaññūhi",
+     "A và b đều đúng"
+    ],
+    "answer": 3,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số nhiều của viññū là:",
+    "options": [
+     "Viññū",
+     "Viññuṃ",
+     "Viññu",
+     "Viññūno"
+    ],
+    "answer": 0,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chỉ định cách số ít của pabhū là:",
+    "options": [
+     "Pabhunā",
+     "Pabhuno",
+     "Pabhuṃ",
+     "Pabhū"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Xuất xứ cách số ít của vadaññū là:",
+    "options": [
+     "Vadaññū",
+     "Vadaññunā",
+     "Vadaññūhi",
+     "Vadaññuṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số ít của sabbaññū là:",
+    "options": [
+     "Sabbaññumhi",
+     "Sabbaññunā",
+     "Sabbaññūsu",
+     "Sabbaññū"
+    ],
+    "answer": 0,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số nhiều của mattaññū là:",
+    "options": [
+     "Mattaññū",
+     "Mattaññūhi",
+     "Mattaññuno",
+     "Mattaññūnaṃ"
+    ],
+    "answer": 3,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số ít của viññū là:",
+    "options": [
+     "Viññuṃ",
+     "Viññuno",
+     "Viññū",
+     "Viññunā"
+    ],
+    "answer": 2,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số nhiều của atthaññū là:",
+    "options": [
+     "Atthaññūnaṃ",
+     "Atthaññūhi",
+     "Atthaññuno",
+     "A và c đều đúng"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số ít của pabhū là:",
+    "options": [
+     "Pabhū",
+     "Pabhuṃ",
+     "Pabhuno",
+     "Pabhunā"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số nhiều của sabbaññū là:",
+    "options": [
+     "Sabbaññūnaṃ",
+     "Sabbaññūsu",
+     "Sabbaññūhi",
+     "Sabbaññusu"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Xuất xứ cách số ít của viññū là:",
+    "options": [
+     "Viññuno",
+     "Viññunā",
+     "Viññūnā",
+     "Viññuṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của vadaññū là:",
+    "options": [
+     "Vadaññū",
+     "Vadaññūnaṃ",
+     "A và d đều đúng",
+     "Vadaññūno"
+    ],
+    "answer": 2,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số ít của atthaññū là:",
+    "options": [
+     "Atthaññū",
+     "Atthaññuno",
+     "Atthaññunā",
+     "Atthaññūno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số nhiều của mattaññū là:",
+    "options": [
+     "Mattaññū",
+     "Mattaññūnaṃ",
+     "Mattaññūno",
+     "Mattaññuṃ"
+    ],
+    "answer": 0,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chỉ định cách số nhiều của viññū là:",
+    "options": [
+     "Viññūnaṃ",
+     "Viññūhi",
+     "Viññūsu",
+     "Viññuno"
+    ],
+    "answer": 0,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số ít của pabhū là:",
+    "options": [
+     "Pabhumhi",
+     "Pabhuno",
+     "Pabhūsu",
+     "Pabhuṃ"
+    ],
+    "answer": 0,
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Kadā” nghĩa là gì?",
+    "options": [
+     "khi nào",
+     "lúc bấy giờ, lúc ấy",
+     "hôm qua",
+     "sáng, buổi sáng"
+    ],
+    "answer": 0,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Tadā” nghĩa là gì?",
+    "options": [
+     "hôm nay",
+     "sau này",
+     "bữa trước, hôm kia",
+     "lúc bấy giờ, lúc ấy"
+    ],
+    "answer": 3,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Sadā” nghĩa là gì?",
+    "options": [
+     "sáng, buổi sáng",
+     "nay, hiện nay",
+     "luôn luôn",
+     "khi nào"
+    ],
+    "answer": 2,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Idāni” nghĩa là gì?",
+    "options": [
+     "hôm qua",
+     "nay, hiện nay",
+     "lúc trước",
+     "khi nào"
+    ],
+    "answer": 1,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Ajja” nghĩa là gì?",
+    "options": [
+     "hôm nay",
+     "ngày mốt",
+     "nay, hiện nay",
+     "sau này"
+    ],
+    "answer": 0,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Suve” nghĩa là gì?",
+    "options": [
+     "lúc bấy giờ, lúc ấy",
+     "khi nào",
+     "sáng, buổi sáng",
+     "ngày mai"
+    ],
+    "answer": 3,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Hīyo” nghĩa là gì?",
+    "options": [
+     "lúc trước",
+     "khi nào",
+     "hôm qua",
+     "hôm nay"
+    ],
+    "answer": 2,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Yadā” nghĩa là gì?",
+    "options": [
+     "hôm qua",
+     "khi nào",
+     "lúc trước",
+     "lúc bấy giờ, lúc ấy"
+    ],
+    "answer": 1,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Ekadā” nghĩa là gì?",
+    "options": [
+     "một ngày kia, một lần",
+     "chiều, buổi chiều",
+     "lúc bấy giờ, lúc ấy",
+     "hôm qua"
+    ],
+    "answer": 0,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Pacchā” nghĩa là gì?",
+    "options": [
+     "bữa trước, hôm kia",
+     "hôm nay",
+     "lúc trước",
+     "sau này"
+    ],
+    "answer": 3,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Purā” nghĩa là gì?",
+    "options": [
+     "khi nào",
+     "ngày mốt",
+     "lúc trước",
+     "luôn luôn"
+    ],
+    "answer": 2,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Sāyaṃ” nghĩa là gì?",
+    "options": [
+     "lúc bấy giờ, lúc ấy",
+     "chiều, buổi chiều",
+     "ngày mai",
+     "lúc trước"
+    ],
+    "answer": 1,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Pāto” nghĩa là gì?",
+    "options": [
+     "sáng, buổi sáng",
+     "một ngày kia, một lần",
+     "bữa trước, hôm kia",
+     "hôm nay"
+    ],
+    "answer": 0,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Parasuve” nghĩa là gì?",
+    "options": [
+     "chiều, buổi chiều",
+     "luôn luôn",
+     "khi nào",
+     "ngày mốt"
+    ],
+    "answer": 3,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "“Parahīyo” nghĩa là gì?",
+    "options": [
+     "ngày mai",
+     "lúc trước",
+     "bữa trước, hôm kia",
+     "khi nào"
+    ],
+    "answer": 2,
+    "answerSource": "tài liệu"
+   }
+  ],
+  "2": [
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sabbaññū ajja sotārānaṃ dhammaṃ desessati.",
+    "answer": "Hôm nay Đấng Toàn Tri sẽ thuyết Pháp cho các thính chúng.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Vidū Bhagavantaṃ vandiṃsu.",
+    "answer": "Những người trí đã đảnh lễ Đức Thế Tôn.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Suve mayaṃ viññuno vandissāma.",
+    "answer": "Ngày mai chúng tôi sẽ đảnh lễ những bậc trí.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Purā mayaṃ vadaññuṃ passimhā.",
+    "answer": "Trước đây chúng tôi đã gặp người có lòng bố thí.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Viññuno pacchā pabhuno gehe vasissanti.",
+    "answer": "Sau này những bậc trí sẽ sống trong nhà của vị chủ tể.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Những người anh của người có lòng bố thí sẽ đảnh lễ Đức Thế Tôn.",
+    "answer": "Vadaññuno bhātaro Bhagavantaṃ vandissanti.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Những người cháu trai của các anh không được thông minh.",
+    "answer": "Tumhākaṃ nattāro buddhimanto na honti.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Ngày mai, người trí sẽ thuyết giảng cho những người có giai cấp cao.",
+    "answer": "Suve viññū kulavantānaṃ dhammaṃ desessati.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Khi nào Đấng Toàn Trí sẽ đến làng chúng ta?",
+    "answer": "Kadā sabbaññū amhākaṃ gāmaṃ āgamissati?",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Những người cha của họ là những người có tiết độ.",
+    "answer": "Tesaṃ pitaro mattaññuno honti.",
+    "answerSource": "Claude soạn – cần duyệt"
+   }
+  ]
+ }
+}

@@ -4,7 +4,9 @@
 
 **Dùng ngay:** https://victornguyen85.github.io/hoc-pali/
 
-## Có gì trong app (Học kỳ 1)
+## Có gì trong app (Học kỳ 1, 2, 3)
+
+- Chọn học kỳ ở đầu trang Bài học. HK1, HK2 đủ 16 bài; HK3 đang cập nhật theo tiến độ lớp.
 - **Bài học:** 16 bài, mỗi bài có tóm tắt, video bài giảng, từ vựng, bài tập.
 - **Từ vựng:** thẻ lật, ghi nhớ từ đã thuộc.
 - **Ngữ pháp:** bảng biến cách danh từ nam tánh “a”, “i”; chia động từ thì hiện tại, tương lai; tra cứu dạng từ.
@@ -21,7 +23,8 @@ Mở app một lần khi có mạng, sau đó dùng được khi không có mạ
 
 ## Cấu trúc mã
 - `index.html`, `style.css`, `app.js`, `speech.js` – app, không cần build.
-- `data/hk1.json` – toàn bộ nội dung HK1; sinh ra từ `tools/make_hk1.py` (`python3 tools/make_hk1.py data/hk1.json`).
+- `data/semesters.json` – danh sách học kỳ.
+- `data/hk1.json`, `data/hk2.json`, `data/hk3.json` – nội dung từng học kỳ; sinh ra từ `tools/make_hkN.py` (vd. `python3 tools/make_hk3.py data/hk3.json`). Thêm bài HK3 mới: sửa `tools/make_hk3.py`, chạy lại, rồi tăng `VERSION` trong `sw.js`.
 - `sw.js` – lưu app để dùng ngoại tuyến. **Mỗi lần sửa nội dung, tăng `VERSION` trong `sw.js`.**
 
 Nội dung đang ở dạng bản nháp, chờ duyệt. Đáp án bài tập có nhãn “cần duyệt” do người soạn app làm.

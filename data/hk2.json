@@ -1,0 +1,4640 @@
+{
+ "meta": {
+  "id": "hk2",
+  "course": "Cổ ngữ Pāli – Học kỳ 2",
+  "author": "NS.TS.TN. Hiếu Liên",
+  "source": "Tài liệu Cổ ngữ Pāli HK2 và Đáp án ôn tập giữa kỳ HK2, Khoa PHTX, HVPGVN tại TP.HCM",
+  "status": "bản nháp – chờ duyệt"
+ },
+ "lessons": [
+  {
+   "id": 1,
+   "title": "Chia động từ thì quá khứ",
+   "kind": "verb",
+   "summary": [
+    "Thì quá khứ (aorist) diễn tả sự việc đã xảy ra. Vĩ ngữ: -iṃ, -imha/-imhā (tôi, chúng tôi); -o, -ittha (bạn, các bạn); -i/-ī, -uṃ/-iṃsu (anh ấy, họ).",
+    "Có thể thêm tiếp đầu ngữ a- (paciṃ / apaciṃ). Động từ cơ bản tận cùng ‘e’ thêm ‘s’ (pālesi); tận cùng ‘aya’ bỏ ‘a’ (pālayi).",
+    "Trạng từ hay dùng: idāni, tadā, yadā, kadā. ‘Mā’ đặt trước động từ để ngăn cấm (mā dhāviṃ – không nên chạy)."
+   ],
+   "tables": [],
+   "tense": "past"
+  },
+  {
+   "id": 2,
+   "title": "Bài tập động từ thì quá khứ",
+   "kind": "exercise",
+   "summary": [
+    "Chia động từ sang thì quá khứ và dịch câu."
+   ],
+   "tables": []
+  },
+  {
+   "id": 3,
+   "title": "Các loại động từ Pāli",
+   "kind": "grammar",
+   "summary": [
+    "Mỗi động từ gồm ngữ căn (dhātu), động từ tướng và vĩ ngữ. Có 7 nhóm động từ tướng: a; ṃ-a; ya; ṇo/ṇā/uṇā; ṇā; o/yira; e/aya.",
+    "Nhận diện đúng nhóm động từ giúp chia động từ đúng và hiểu câu chính xác."
+   ],
+   "tables": [
+    {
+     "title": "Bảy loại động từ tướng",
+     "head": [
+      "Loại",
+      "Nhóm căn",
+      "Động từ tướng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Đệ nhất",
+       "Bhuvādigaṇa",
+       "a",
+       "√pac → paca → pacati (nấu)"
+      ],
+      [
+       "Đệ nhị",
+       "Rudhādigaṇa",
+       "ṃ-a",
+       "√chid → chinda → chindati (chặt)"
+      ],
+      [
+       "Đệ tam",
+       "Divādigaṇa",
+       "ya",
+       "√budh → bujjha → bujjhati (giác ngộ)"
+      ],
+      [
+       "Đệ tứ",
+       "Svādigaṇa",
+       "ṇo, ṇā, uṇā",
+       "√su → suṇo → suṇoti (nghe)"
+      ],
+      [
+       "Đệ ngũ",
+       "Kiyādigaṇa",
+       "ṇā",
+       "√ki → kiṇā → kiṇāti (mua)"
+      ],
+      [
+       "Đệ lục",
+       "Tanādigaṇa",
+       "o, yira",
+       "√kar → karo → karoti (làm)"
+      ],
+      [
+       "Đệ thất",
+       "Curādigaṇa",
+       "e, aya",
+       "√dis → dese/desaya → deseti (giảng)"
+      ]
+     ],
+     "note": "Đệ nhị: d + ṃ = nd (chinda), dh + ṃ = ndh (rundha), j + ṃ = ñj (bhuñja). Đệ tam: v + y = bb (dibba), j + y = jj (rajja), dh + y = jjh (bujjha)."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Biến cách danh từ nam tánh vĩ ngữ “ī”",
+   "kind": "declension",
+   "summary": [
+    "Mẫu: pakkhī (con chim). Lưu ý các dạng riêng: đối cách -inaṃ, định sở cách -ini, số nhiều -ino."
+   ],
+   "tables": [],
+   "decl": "nam_ii"
+  },
+  {
+   "id": 5,
+   "title": "Bài tập danh từ nam tánh vĩ ngữ “ī”",
+   "kind": "exercise",
+   "summary": [
+    "Chọn từ đúng và dịch câu. Đáp án theo tài liệu ôn tập giữa kỳ HK2."
+   ],
+   "tables": []
+  },
+  {
+   "id": 6,
+   "title": "Cú pháp và cách dịch câu Pāli",
+   "kind": "grammar",
+   "summary": [
+    "Câu thường có Chủ từ – (Túc từ) – Động từ; chủ từ có thể hiểu ngầm (Gacchāmi – tôi đi).",
+    "Thứ tự từ trong câu Pāli tự do. Khi dịch: chủ từ (1) → động từ (3) → túc từ (2)."
+   ],
+   "tables": [
+    {
+     "title": "Thứ tự từ trong câu và thứ tự dịch",
+     "head": [
+      "",
+      "Chủ từ",
+      "Túc từ",
+      "Động từ"
+     ],
+     "rows": [
+      [
+       "Thứ tự câu Pāli",
+       "Puriso (1)",
+       "rukkhaṃ (2)",
+       "chindati (3)"
+      ],
+      [
+       "Thứ tự dịch",
+       "Người đàn ông (1)",
+       "cây (3)",
+       "chặt (2)"
+      ]
+     ],
+     "note": "Thứ tự từ trong câu Pāli tự do: Puriso rukkhaṃ chindati = Rukkhaṃ puriso chindati = Chindati puriso rukkhaṃ = Puriso chindati rukkhaṃ."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Bài tập cú pháp",
+   "kind": "exercise",
+   "summary": [
+    "Tìm chủ từ, túc từ, động từ và dịch câu. Đáp án theo tài liệu ôn tập giữa kỳ HK2."
+   ],
+   "tables": []
+  },
+  {
+   "id": 8,
+   "title": "Ôn tập giữa học kỳ 2",
+   "kind": "review",
+   "summary": [
+    "Ôn: 7 nhóm động từ tướng, thì quá khứ, nam tánh “ī”, cú pháp và cách dịch câu."
+   ],
+   "tables": []
+  },
+  {
+   "id": 9,
+   "title": "Đại từ nhân xưng",
+   "kind": "grammar",
+   "summary": [
+    "Ngôi 1 (amha) và ngôi 2 (tumha) không phân biệt tánh; ngôi 3 (ta) có 3 tánh. Đại từ nhân xưng có 7 cách (không có hô cách).",
+    "Te, me, vo, no không đứng đầu câu."
+   ],
+   "tables": [
+    {
+     "title": "Ngôi thứ nhất – AMHA (tôi / chúng tôi)",
+     "head": [
+      "Cách",
+      "Số ít",
+      "Số nhiều"
+     ],
+     "rows": [
+      [
+       "1. Chủ cách",
+       "ahaṃ",
+       "mayaṃ, amhe"
+      ],
+      [
+       "2. Đối cách",
+       "maṃ, mamaṃ",
+       "amhe, amhākaṃ, no"
+      ],
+      [
+       "3. Sử dụng cách",
+       "mayā, me",
+       "amhehi, amhebhi, no"
+      ],
+      [
+       "5. Xuất xứ cách",
+       "mayā",
+       "amhehi, amhebhi"
+      ],
+      [
+       "4–6. Chỉ định, Sở hữu",
+       "mama, mayhaṃ, mamaṃ, me",
+       "amhaṃ, amhākaṃ, no"
+      ],
+      [
+       "7. Định sở cách",
+       "mayi",
+       "amhesu"
+      ]
+     ],
+     "note": "Ngôi 1 và 2 không phân biệt tánh. Đại từ nhân xưng không có Hô cách."
+    },
+    {
+     "title": "Ngôi thứ hai – TUMHA (bạn / các bạn)",
+     "head": [
+      "Cách",
+      "Số ít",
+      "Số nhiều"
+     ],
+     "rows": [
+      [
+       "1. Chủ cách",
+       "tvaṃ, tuvaṃ",
+       "tumhe"
+      ],
+      [
+       "2. Đối cách",
+       "taṃ, tavaṃ, tuvaṃ",
+       "tumhe, tumhākaṃ, vo"
+      ],
+      [
+       "3. Sử dụng cách",
+       "tvayā, tayā, te",
+       "tumhehi, tumhebhi, vo"
+      ],
+      [
+       "5. Xuất xứ cách",
+       "tvayā, tayā",
+       "tumhehi, tumhebhi"
+      ],
+      [
+       "4–6. Chỉ định, Sở hữu",
+       "tava, tuyhaṃ, te",
+       "tumhaṃ, tumhākaṃ, vo"
+      ],
+      [
+       "7. Định sở cách",
+       "tvayi, tayi",
+       "tumhesu"
+      ]
+     ],
+     "note": "Te, me, vo, no không đứng đầu câu. Vd: Dhammaṃ vo, bhikkhave, desessāmi."
+    },
+    {
+     "title": "Ngôi thứ ba – TA (anh ấy, cô ấy, nó / họ)",
+     "head": [
+      "Cách",
+      "Nam ít",
+      "Nam nhiều",
+      "Trung ít",
+      "Trung nhiều",
+      "Nữ ít",
+      "Nữ nhiều"
+     ],
+     "rows": [
+      [
+       "1",
+       "so",
+       "te",
+       "taṃ",
+       "te, tāni",
+       "sā",
+       "tā, tāyo"
+      ],
+      [
+       "2",
+       "taṃ, naṃ",
+       "te, ne",
+       "taṃ",
+       "te, tāni",
+       "taṃ, naṃ",
+       "tā, tāyo"
+      ],
+      [
+       "3",
+       "tena",
+       "tehi, tebhi",
+       "như nam",
+       "như nam",
+       "tāya",
+       "tāhi, tābhi"
+      ],
+      [
+       "5",
+       "tamhā, tasmā",
+       "tehi, tebhi",
+       "như nam",
+       "như nam",
+       "tāya",
+       "tāhi, tābhi"
+      ],
+      [
+       "4–6",
+       "tassa",
+       "tesaṃ, tesānaṃ",
+       "như nam",
+       "như nam",
+       "tassā, tāya",
+       "tāsaṃ, tāsānaṃ"
+      ],
+      [
+       "7",
+       "tamhi, tasmiṃ",
+       "tesu",
+       "như nam",
+       "như nam",
+       "tāyaṃ, tassaṃ",
+       "tāsu"
+      ]
+     ],
+     "note": "Đại từ ngôi 3 cũng dùng như đại từ chỉ thị."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "title": "Bài tập đại từ nhân xưng",
+   "kind": "exercise",
+   "summary": [
+    "Dịch câu có đại từ nhân xưng."
+   ],
+   "tables": []
+  },
+  {
+   "id": 11,
+   "title": "Biến cách danh từ nam tánh vĩ ngữ “u”",
+   "kind": "declension",
+   "summary": [
+    "Mẫu: bhikkhu (vị tỳ-kheo). Số nhiều chủ cách: bhikkhū, bhikkhavo."
+   ],
+   "tables": [],
+   "decl": "nam_u"
+  },
+  {
+   "id": 12,
+   "title": "Danh từ vĩ ngữ “u” – Dị biệt ngữ",
+   "kind": "declension",
+   "summary": [
+    "Một số danh từ vĩ ngữ “u” (thường chỉ người) biến cách theo dạng -ar. Dạng 1: bhātu, pitu. Dạng 2: nattu, satthu, bhattu, dātu…",
+    "Giới từ: saha / saddhiṃ (với, cùng với – đi với sử dụng cách); ca (và); pi / api (cũng); vā / athavā (hoặc)."
+   ],
+   "tables": [
+    {
+     "title": "Ba hình thức biến cách vĩ ngữ “u” (số ít)",
+     "head": [
+      "Cách",
+      "Bhikkhu",
+      "Bhātu",
+      "Nattu"
+     ],
+     "rows": [
+      [
+       "1–8",
+       "bhikkhu",
+       "bhātā",
+       "nattā"
+      ],
+      [
+       "2",
+       "bhikkhuṃ",
+       "bhātaraṃ",
+       "nattāraṃ"
+      ],
+      [
+       "3–5",
+       "bhikkhunā",
+       "bhātarā",
+       "nattārā"
+      ],
+      [
+       "4–6",
+       "bhikkhuno, bhikkhussa",
+       "bhātu, bhātuno, bhātussa",
+       "nattu, nattuno, nattussa"
+      ],
+      [
+       "7",
+       "bhikkhumhi, bhikkhusmiṃ",
+       "bhātari",
+       "nattari"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "Ba hình thức biến cách vĩ ngữ “u” (số nhiều)",
+     "head": [
+      "Cách",
+      "Bhikkhu",
+      "Bhātu",
+      "Nattu"
+     ],
+     "rows": [
+      [
+       "1–8",
+       "bhikkhū, bhikkhavo",
+       "bhātaro",
+       "nattāro"
+      ],
+      [
+       "2",
+       "bhikkhū, bhikkhavo",
+       "bhātare, bhātaro",
+       "nattāre, nattāro"
+      ],
+      [
+       "3–5",
+       "bhikkhūhi, bhikkhūbhi",
+       "bhātarehi, bhātarebhi",
+       "nattārehi, nattārebhi"
+      ],
+      [
+       "4–6",
+       "bhikkhūnaṃ",
+       "bhātūnaṃ, bhātānaṃ",
+       "nattānaṃ, nattārānaṃ"
+      ],
+      [
+       "7",
+       "bhikkhūsu",
+       "bhātaresu, bhātusu",
+       "nattāresu"
+      ]
+     ],
+     "note": ""
+    }
+   ],
+   "decl": "nam_u_bhatu",
+   "decl2": "nam_u_nattu"
+  },
+  {
+   "id": 13,
+   "title": "Bài tập danh từ nam tánh vĩ ngữ “u”",
+   "kind": "exercise",
+   "summary": [
+    "Dịch câu hai chiều."
+   ],
+   "tables": []
+  },
+  {
+   "id": 14,
+   "title": "Biến cách danh từ vĩ ngữ “vantu, mantu”",
+   "kind": "declension",
+   "summary": [
+    "Mẫu: guṇavantu (người có đức hạnh): guṇavā, guṇavantaṃ, guṇavatā… Thường dùng như tính từ: dhanavā puriso – người đàn ông giàu."
+   ],
+   "tables": [],
+   "decl": "nam_vantu"
+  },
+  {
+   "id": 15,
+   "title": "Bài tập danh từ vĩ ngữ “vantu, mantu”",
+   "kind": "exercise",
+   "summary": [
+    "Điền dạng đúng và dịch câu."
+   ],
+   "tables": []
+  },
+  {
+   "id": 16,
+   "title": "Ôn tập cuối học kỳ 2",
+   "kind": "review",
+   "summary": [
+    "Ôn: đại từ nhân xưng, nam tánh “u”, dị biệt ngữ, “vantu, mantu”."
+   ],
+   "tables": []
+  }
+ ],
+ "videos": [],
+ "vocab": [
+  {
+   "pali": "gacchati",
+   "vi": "đi",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "carati",
+   "vi": "đi, đi bộ",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "dadāti",
+   "vi": "cho",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "harati",
+   "vi": "đem đi",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "āharati",
+   "vi": "đem lại, đem đến",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "kiṇāti",
+   "vi": "mua",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "vikkiṇāti",
+   "vi": "bán",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "nisīdati",
+   "vi": "ngồi",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "āruhati",
+   "vi": "leo lên",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "gaṇhāti",
+   "vi": "lấy",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "khādati",
+   "vi": "ăn",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "karoti",
+   "vi": "làm",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "dhāvati",
+   "vi": "chạy",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "sayati",
+   "vi": "ngủ",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "pāleti",
+   "vi": "bảo hộ, giữ gìn, hộ trì",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "māreti",
+   "vi": "giết",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "deseti",
+   "vi": "thuyết, giảng",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "coreti",
+   "vi": "ăn cắp, trộm",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "neti",
+   "vi": "mang đi",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "cinteti",
+   "vi": "suy nghĩ",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "katheti",
+   "vi": "nói",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "jāleti",
+   "vi": "đốt, thắp",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "āneti",
+   "vi": "mang lại, đem lại",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "pūjeti",
+   "vi": "cúng, dâng, kính ngưỡng",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "ṭhapeti",
+   "vi": "giữ; đặt, để",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "pīḷeti",
+   "vi": "áp bức, đè nén",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "pāteti",
+   "vi": "làm rơi xuống",
+   "pos": "động từ",
+   "lesson": 1
+  },
+  {
+   "pali": "idāni",
+   "vi": "bây giờ",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "tadā",
+   "vi": "lúc bấy giờ, rồi thì",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "yadā",
+   "vi": "lúc nào, khi nào",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "kadā",
+   "vi": "khi nào",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "mā",
+   "vi": "chớ, đừng (ngăn cấm)",
+   "pos": "trạng từ",
+   "lesson": 1
+  },
+  {
+   "pali": "chindati",
+   "vi": "chặt, cắt",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "rundhati",
+   "vi": "ngăn, cản",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "bhuñjati",
+   "vi": "ăn",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "dibbati",
+   "vi": "chơi đùa",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "rajjati",
+   "vi": "quyến luyến, bị quyến rũ",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "bujjhati",
+   "vi": "giác ngộ, hiểu",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "suṇoti",
+   "vi": "nghe",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "suṇāti",
+   "vi": "nghe",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "sakkuṇāti",
+   "vi": "có thể",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "miṇāti",
+   "vi": "đong, đo",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "uggaṇhāti",
+   "vi": "học",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "jānāti",
+   "vi": "hiểu, biết",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "jināti",
+   "vi": "thắng, chiến thắng",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "ocināti",
+   "vi": "lượm, nhặt, hái",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "tanoti",
+   "vi": "trải rộng",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "oloketi",
+   "vi": "nhìn, ngắm",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "uḍḍeti",
+   "vi": "bay",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "udeti",
+   "vi": "mọc (mặt trời, mặt trăng)",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "passati",
+   "vi": "thấy",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "vunoti",
+   "vi": "đan, kết",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "gopeti",
+   "vi": "bảo hộ",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "namassati",
+   "vi": "lễ bái, kính lễ",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "pivati",
+   "vi": "uống",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "vadati",
+   "vi": "nói",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "pājeti",
+   "vi": "điều khiển (xe)",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "vandati",
+   "vi": "đảnh lễ",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "pakkhī",
+   "vi": "con chim",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "dīghajīvī",
+   "vi": "người sống lâu",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "sukhī",
+   "vi": "người an lạc",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "balī",
+   "vi": "người có sức mạnh, có thế lực",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "mahī",
+   "vi": "người có vòng hoa",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "gaṇī",
+   "vi": "người có đồ chúng",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "kuṭṭhī",
+   "vi": "người bệnh cùi",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "chattī",
+   "vi": "người cầm lọng",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "sāmī",
+   "vi": "người chủ, vị chủ tể",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "seṭṭhī",
+   "vi": "triệu phú",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "pāpakārī",
+   "vi": "kẻ làm ác",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "bhāgī",
+   "vi": "người chia phần",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "sārathī",
+   "vi": "người đánh xe",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "mantī",
+   "vi": "bộ trưởng, quan đại thần",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "hatthī",
+   "vi": "con voi",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "karī",
+   "vi": "con voi",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "dāṭhī",
+   "vi": "voi lớn có ngà",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "sikhī",
+   "vi": "con công",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "bhogī",
+   "vi": "con rắn",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "sasī",
+   "vi": "mặt trăng",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "decl": "nam_ii"
+  },
+  {
+   "pali": "saddhiṃ",
+   "vi": "cùng với (đi với sử dụng cách)",
+   "pos": "giới từ",
+   "lesson": 6
+  },
+  {
+   "pali": "saha",
+   "vi": "với, cùng với",
+   "pos": "giới từ",
+   "lesson": 6
+  },
+  {
+   "pali": "mātula",
+   "vi": "người cậu, chú",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "ratha",
+   "vi": "cỗ xe",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "tāpasa",
+   "vi": "vị ẩn sĩ",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "samaṇa",
+   "vi": "vị sa-môn",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "amacca",
+   "vi": "quan đại thần",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "tathāgata",
+   "vi": "Như Lai",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "paṇḍita",
+   "vi": "bậc trí",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "odana",
+   "vi": "cơm",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "sāyaṇha",
+   "vi": "buổi chiều",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "ahaṃ",
+   "vi": "tôi",
+   "pos": "đại từ",
+   "lesson": 9
+  },
+  {
+   "pali": "mayaṃ",
+   "vi": "chúng tôi",
+   "pos": "đại từ",
+   "lesson": 9
+  },
+  {
+   "pali": "tvaṃ",
+   "vi": "bạn",
+   "pos": "đại từ",
+   "lesson": 9
+  },
+  {
+   "pali": "tumhe",
+   "vi": "các bạn",
+   "pos": "đại từ",
+   "lesson": 9
+  },
+  {
+   "pali": "so",
+   "vi": "anh ấy, người ấy",
+   "pos": "đại từ",
+   "lesson": 9
+  },
+  {
+   "pali": "sā",
+   "vi": "cô ấy",
+   "pos": "đại từ",
+   "lesson": 9
+  },
+  {
+   "pali": "te",
+   "vi": "họ (nam)",
+   "pos": "đại từ",
+   "lesson": 9
+  },
+  {
+   "pali": "na",
+   "vi": "không",
+   "pos": "bất biến từ",
+   "lesson": 9
+  },
+  {
+   "pali": "atthi",
+   "vi": "có",
+   "pos": "động từ",
+   "lesson": 9
+  },
+  {
+   "pali": "natthi",
+   "vi": "không có",
+   "pos": "động từ",
+   "lesson": 9
+  },
+  {
+   "pali": "kodha",
+   "vi": "sự nóng giận",
+   "pos": "danh từ",
+   "lesson": 9
+  },
+  {
+   "pali": "geha",
+   "vi": "nhà",
+   "pos": "danh từ",
+   "lesson": 9
+  },
+  {
+   "pali": "bhikkhu",
+   "vi": "vị tỳ-kheo",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "garu",
+   "vi": "thầy giáo",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "bandhu",
+   "vi": "người bà con, thân quyến",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "sattu",
+   "vi": "kẻ thù",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "susu",
+   "vi": "trẻ con",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "bāhu",
+   "vi": "cánh tay",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "pasu",
+   "vi": "thú vật",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "ākhu",
+   "vi": "con chuột",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "setu",
+   "vi": "cây cầu",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "ketu",
+   "vi": "cây cờ",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "pharasu",
+   "vi": "cái búa",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "kaṭacchu",
+   "vi": "cái muỗng",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "veḷu",
+   "vi": "tre, trúc",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "sindhu",
+   "vi": "biển, đại dương",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "taru",
+   "vi": "cây",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "ucchu",
+   "vi": "cây mía",
+   "pos": "danh từ",
+   "lesson": 11,
+   "gender": "nam",
+   "decl": "nam_u"
+  },
+  {
+   "pali": "bhātu",
+   "vi": "anh trai",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_bhatu"
+  },
+  {
+   "pali": "pitu",
+   "vi": "cha",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_bhatu"
+  },
+  {
+   "pali": "nattu",
+   "vi": "cháu trai",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "satthu",
+   "vi": "bậc đạo sư, giáo sư, vị cố vấn",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "bhattu",
+   "vi": "người chồng",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "dātu",
+   "vi": "người cho, thí chủ",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "vinetu",
+   "vi": "người dạy, người hướng dẫn",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "netu",
+   "vi": "nhà lãnh đạo",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "jetu",
+   "vi": "người chiến thắng",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "gantu",
+   "vi": "người đi",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "vattu",
+   "vi": "người nói",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "viññātu",
+   "vi": "người hiểu biết, thức giả",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "kattu",
+   "vi": "người làm, người tạo ra",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "sotu",
+   "vi": "người nghe, thính giả",
+   "pos": "danh từ",
+   "lesson": 12,
+   "gender": "nam",
+   "decl": "nam_u_nattu"
+  },
+  {
+   "pali": "pi",
+   "vi": "cũng",
+   "pos": "liên từ",
+   "lesson": 12
+  },
+  {
+   "pali": "api",
+   "vi": "cũng, với",
+   "pos": "liên từ",
+   "lesson": 12
+  },
+  {
+   "pali": "athavā",
+   "vi": "hoặc, hay",
+   "pos": "liên từ",
+   "lesson": 12
+  },
+  {
+   "pali": "guṇavantu",
+   "vi": "người có đức hạnh",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "dhanavantu",
+   "vi": "người giàu, phú gia",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "himavantu",
+   "vi": "núi Hy-mã-lạp (Himalaya); có tuyết",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "bhagavantu",
+   "vi": "Đức Thế Tôn",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "bandhumantu",
+   "vi": "người có nhiều bà con",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "yasavantu",
+   "vi": "người có danh tiếng",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "balavantu",
+   "vi": "người có sức mạnh, quyền thế",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "puññavantu",
+   "vi": "người có phước",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "buddhimantu",
+   "vi": "người thông minh, tuệ trí",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "kulavantu",
+   "vi": "người dòng dõi cao quý",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "phalavantu",
+   "vi": "người có quả",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "cakkhumantu",
+   "vi": "người có mắt",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "satimantu",
+   "vi": "người có chánh niệm",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "bhānumantu",
+   "vi": "mặt trời",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "sīlavantu",
+   "vi": "người có giới hạnh",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  },
+  {
+   "pali": "paññavantu",
+   "vi": "người có trí tuệ",
+   "pos": "danh từ",
+   "lesson": 14,
+   "gender": "nam",
+   "decl": "nam_vantu"
+  }
+ ],
+ "declensions": {
+  "nam_ii": {
+   "title": "Danh từ nam tánh vĩ ngữ “ī”",
+   "model": "pakkhī",
+   "modelVi": "con chim",
+   "strip": 1,
+   "rows": [
+    {
+     "case": "Chủ cách",
+     "pali": "Paṭhamā",
+     "en": "Nom",
+     "use": "Chủ từ trong câu",
+     "mean": "",
+     "sg": [
+      "ī"
+     ],
+     "pl": [
+      "ī",
+      "ino"
+     ]
+    },
+    {
+     "case": "Đối cách",
+     "pali": "Dutiyā",
+     "en": "Acc",
+     "use": "Túc từ trực tiếp",
+     "mean": "",
+     "sg": [
+      "iṃ",
+      "inaṃ"
+     ],
+     "pl": [
+      "ī",
+      "ino"
+     ]
+    },
+    {
+     "case": "Sử dụng cách",
+     "pali": "Tatiyā",
+     "en": "Ins",
+     "use": "Phương tiện; sự hợp tác",
+     "mean": "bằng, bởi, với",
+     "sg": [
+      "inā"
+     ],
+     "pl": [
+      "īhi",
+      "ībhi"
+     ]
+    },
+    {
+     "case": "Chỉ định cách",
+     "pali": "Catutthī",
+     "en": "Dat",
+     "use": "Túc từ gián tiếp; mục đích",
+     "mean": "cho, đến, để",
+     "sg": [
+      "ino",
+      "issa"
+     ],
+     "pl": [
+      "īnaṃ"
+     ]
+    },
+    {
+     "case": "Xuất xứ cách",
+     "pali": "Pañcamī",
+     "en": "Abl",
+     "use": "Tách rời; nguyên nhân",
+     "mean": "từ, ra khỏi, vì",
+     "sg": [
+      "inā",
+      "imhā",
+      "ismā"
+     ],
+     "pl": [
+      "īhi",
+      "ībhi"
+     ]
+    },
+    {
+     "case": "Sở hữu cách",
+     "pali": "Chaṭṭhī",
+     "en": "Gen",
+     "use": "Quyền sở hữu",
+     "mean": "của",
+     "sg": [
+      "ino",
+      "issa"
+     ],
+     "pl": [
+      "īnaṃ"
+     ]
+    },
+    {
+     "case": "Định sở cách",
+     "pali": "Sattamī",
+     "en": "Loc",
+     "use": "Thời gian, nơi chốn",
+     "mean": "ở, trong, trên, tại",
+     "sg": [
+      "ini",
+      "imhi",
+      "ismiṃ"
+     ],
+     "pl": [
+      "īsu"
+     ]
+    },
+    {
+     "case": "Hô cách",
+     "pali": "Ālapana",
+     "en": "Voc",
+     "use": "Gọi, xưng hô, cảm thán",
+     "mean": "",
+     "sg": [
+      "i",
+      "ī"
+     ],
+     "pl": [
+      "ī",
+      "ino"
+     ]
+    }
+   ],
+   "note": "",
+   "semester": "hk2"
+  },
+  "nam_u": {
+   "title": "Danh từ nam tánh vĩ ngữ “u”",
+   "model": "bhikkhu",
+   "modelVi": "vị tỳ-kheo",
+   "strip": 1,
+   "rows": [
+    {
+     "case": "Chủ cách",
+     "pali": "Paṭhamā",
+     "en": "Nom",
+     "use": "Chủ từ trong câu",
+     "mean": "",
+     "sg": [
+      "u"
+     ],
+     "pl": [
+      "ū",
+      "avo"
+     ]
+    },
+    {
+     "case": "Đối cách",
+     "pali": "Dutiyā",
+     "en": "Acc",
+     "use": "Túc từ trực tiếp",
+     "mean": "",
+     "sg": [
+      "uṃ"
+     ],
+     "pl": [
+      "ū",
+      "avo"
+     ]
+    },
+    {
+     "case": "Sử dụng cách",
+     "pali": "Tatiyā",
+     "en": "Ins",
+     "use": "Phương tiện; sự hợp tác",
+     "mean": "bằng, bởi, với",
+     "sg": [
+      "unā"
+     ],
+     "pl": [
+      "ūhi",
+      "ūbhi"
+     ]
+    },
+    {
+     "case": "Chỉ định cách",
+     "pali": "Catutthī",
+     "en": "Dat",
+     "use": "Túc từ gián tiếp; mục đích",
+     "mean": "cho, đến, để",
+     "sg": [
+      "uno",
+      "ussa"
+     ],
+     "pl": [
+      "ūnaṃ"
+     ]
+    },
+    {
+     "case": "Xuất xứ cách",
+     "pali": "Pañcamī",
+     "en": "Abl",
+     "use": "Tách rời; nguyên nhân",
+     "mean": "từ, ra khỏi, vì",
+     "sg": [
+      "unā",
+      "umhā",
+      "usmā"
+     ],
+     "pl": [
+      "ūhi",
+      "ūbhi"
+     ]
+    },
+    {
+     "case": "Sở hữu cách",
+     "pali": "Chaṭṭhī",
+     "en": "Gen",
+     "use": "Quyền sở hữu",
+     "mean": "của",
+     "sg": [
+      "uno",
+      "ussa"
+     ],
+     "pl": [
+      "ūnaṃ"
+     ]
+    },
+    {
+     "case": "Định sở cách",
+     "pali": "Sattamī",
+     "en": "Loc",
+     "use": "Thời gian, nơi chốn",
+     "mean": "ở, trong, trên, tại",
+     "sg": [
+      "umhi",
+      "usmiṃ"
+     ],
+     "pl": [
+      "ūsu"
+     ]
+    },
+    {
+     "case": "Hô cách",
+     "pali": "Ālapana",
+     "en": "Voc",
+     "use": "Gọi, xưng hô, cảm thán",
+     "mean": "",
+     "sg": [
+      "u"
+     ],
+     "pl": [
+      "ū",
+      "avo"
+     ]
+    }
+   ],
+   "note": "",
+   "semester": "hk2"
+  },
+  "nam_u_bhatu": {
+   "title": "Danh từ vĩ ngữ “u” – dị biệt ngữ dạng 1 (bhātu)",
+   "model": "bhātu",
+   "modelVi": "anh trai",
+   "strip": 1,
+   "rows": [
+    {
+     "case": "Chủ cách",
+     "pali": "Paṭhamā",
+     "en": "Nom",
+     "use": "Chủ từ trong câu",
+     "mean": "",
+     "sg": [
+      "ā"
+     ],
+     "pl": [
+      "aro"
+     ]
+    },
+    {
+     "case": "Đối cách",
+     "pali": "Dutiyā",
+     "en": "Acc",
+     "use": "Túc từ trực tiếp",
+     "mean": "",
+     "sg": [
+      "araṃ"
+     ],
+     "pl": [
+      "are",
+      "aro"
+     ]
+    },
+    {
+     "case": "Sử dụng cách",
+     "pali": "Tatiyā",
+     "en": "Ins",
+     "use": "Phương tiện; sự hợp tác",
+     "mean": "bằng, bởi, với",
+     "sg": [
+      "arā"
+     ],
+     "pl": [
+      "arehi",
+      "arebhi"
+     ]
+    },
+    {
+     "case": "Chỉ định cách",
+     "pali": "Catutthī",
+     "en": "Dat",
+     "use": "Túc từ gián tiếp; mục đích",
+     "mean": "cho, đến, để",
+     "sg": [
+      "u",
+      "uno",
+      "ussa"
+     ],
+     "pl": [
+      "ūnaṃ",
+      "ānaṃ",
+      "arānaṃ"
+     ]
+    },
+    {
+     "case": "Xuất xứ cách",
+     "pali": "Pañcamī",
+     "en": "Abl",
+     "use": "Tách rời; nguyên nhân",
+     "mean": "từ, ra khỏi, vì",
+     "sg": [
+      "arā"
+     ],
+     "pl": [
+      "arehi",
+      "arebhi"
+     ]
+    },
+    {
+     "case": "Sở hữu cách",
+     "pali": "Chaṭṭhī",
+     "en": "Gen",
+     "use": "Quyền sở hữu",
+     "mean": "của",
+     "sg": [
+      "u",
+      "uno",
+      "ussa"
+     ],
+     "pl": [
+      "ūnaṃ",
+      "ānaṃ",
+      "arānaṃ"
+     ]
+    },
+    {
+     "case": "Định sở cách",
+     "pali": "Sattamī",
+     "en": "Loc",
+     "use": "Thời gian, nơi chốn",
+     "mean": "ở, trong, trên, tại",
+     "sg": [
+      "ari"
+     ],
+     "pl": [
+      "aresu",
+      "usu"
+     ]
+    },
+    {
+     "case": "Hô cách",
+     "pali": "Ālapana",
+     "en": "Voc",
+     "use": "Gọi, xưng hô, cảm thán",
+     "mean": "",
+     "sg": [
+      "ā"
+     ],
+     "pl": [
+      "aro"
+     ]
+    }
+   ],
+   "note": "Pitu (cha) biến cách giống bhātu.",
+   "semester": "hk2"
+  },
+  "nam_u_nattu": {
+   "title": "Danh từ vĩ ngữ “u” – dị biệt ngữ dạng 2 (nattu)",
+   "model": "nattu",
+   "modelVi": "cháu trai",
+   "strip": 1,
+   "rows": [
+    {
+     "case": "Chủ cách",
+     "pali": "Paṭhamā",
+     "en": "Nom",
+     "use": "Chủ từ trong câu",
+     "mean": "",
+     "sg": [
+      "ā"
+     ],
+     "pl": [
+      "āro"
+     ]
+    },
+    {
+     "case": "Đối cách",
+     "pali": "Dutiyā",
+     "en": "Acc",
+     "use": "Túc từ trực tiếp",
+     "mean": "",
+     "sg": [
+      "āraṃ"
+     ],
+     "pl": [
+      "āre",
+      "āro"
+     ]
+    },
+    {
+     "case": "Sử dụng cách",
+     "pali": "Tatiyā",
+     "en": "Ins",
+     "use": "Phương tiện; sự hợp tác",
+     "mean": "bằng, bởi, với",
+     "sg": [
+      "ārā"
+     ],
+     "pl": [
+      "ārehi",
+      "ārebhi"
+     ]
+    },
+    {
+     "case": "Chỉ định cách",
+     "pali": "Catutthī",
+     "en": "Dat",
+     "use": "Túc từ gián tiếp; mục đích",
+     "mean": "cho, đến, để",
+     "sg": [
+      "u",
+      "uno",
+      "ussa"
+     ],
+     "pl": [
+      "ānaṃ",
+      "ārānaṃ"
+     ]
+    },
+    {
+     "case": "Xuất xứ cách",
+     "pali": "Pañcamī",
+     "en": "Abl",
+     "use": "Tách rời; nguyên nhân",
+     "mean": "từ, ra khỏi, vì",
+     "sg": [
+      "ārā"
+     ],
+     "pl": [
+      "ārehi",
+      "ārebhi"
+     ]
+    },
+    {
+     "case": "Sở hữu cách",
+     "pali": "Chaṭṭhī",
+     "en": "Gen",
+     "use": "Quyền sở hữu",
+     "mean": "của",
+     "sg": [
+      "u",
+      "uno",
+      "ussa"
+     ],
+     "pl": [
+      "ānaṃ",
+      "ārānaṃ"
+     ]
+    },
+    {
+     "case": "Định sở cách",
+     "pali": "Sattamī",
+     "en": "Loc",
+     "use": "Thời gian, nơi chốn",
+     "mean": "ở, trong, trên, tại",
+     "sg": [
+      "ari"
+     ],
+     "pl": [
+      "āresu"
+     ]
+    },
+    {
+     "case": "Hô cách",
+     "pali": "Ālapana",
+     "en": "Voc",
+     "use": "Gọi, xưng hô, cảm thán",
+     "mean": "",
+     "sg": [
+      "ā",
+      "a"
+     ],
+     "pl": [
+      "āro"
+     ]
+    }
+   ],
+   "note": "Satthu, bhattu, dātu, netu, jetu, sotu… biến cách giống nattu.",
+   "semester": "hk2"
+  },
+  "nam_vantu": {
+   "title": "Danh từ nam tánh vĩ ngữ “vantu, mantu”",
+   "model": "guṇavantu",
+   "modelVi": "người có đức hạnh",
+   "strip": 4,
+   "rows": [
+    {
+     "case": "Chủ cách",
+     "pali": "Paṭhamā",
+     "en": "Nom",
+     "use": "Chủ từ trong câu",
+     "mean": "",
+     "sg": [
+      "ā"
+     ],
+     "pl": [
+      "anto",
+      "antā"
+     ]
+    },
+    {
+     "case": "Đối cách",
+     "pali": "Dutiyā",
+     "en": "Acc",
+     "use": "Túc từ trực tiếp",
+     "mean": "",
+     "sg": [
+      "antaṃ"
+     ],
+     "pl": [
+      "ante"
+     ]
+    },
+    {
+     "case": "Sử dụng cách",
+     "pali": "Tatiyā",
+     "en": "Ins",
+     "use": "Phương tiện; sự hợp tác",
+     "mean": "bằng, bởi, với",
+     "sg": [
+      "atā",
+      "antena"
+     ],
+     "pl": [
+      "antehi",
+      "antebhi"
+     ]
+    },
+    {
+     "case": "Chỉ định cách",
+     "pali": "Catutthī",
+     "en": "Dat",
+     "use": "Túc từ gián tiếp; mục đích",
+     "mean": "cho, đến, để",
+     "sg": [
+      "ato",
+      "antassa"
+     ],
+     "pl": [
+      "ataṃ",
+      "antānaṃ"
+     ]
+    },
+    {
+     "case": "Xuất xứ cách",
+     "pali": "Pañcamī",
+     "en": "Abl",
+     "use": "Tách rời; nguyên nhân",
+     "mean": "từ, ra khỏi, vì",
+     "sg": [
+      "antā",
+      "antamhā",
+      "antasmā"
+     ],
+     "pl": [
+      "antehi",
+      "antebhi"
+     ]
+    },
+    {
+     "case": "Sở hữu cách",
+     "pali": "Chaṭṭhī",
+     "en": "Gen",
+     "use": "Quyền sở hữu",
+     "mean": "của",
+     "sg": [
+      "ato",
+      "antassa"
+     ],
+     "pl": [
+      "ataṃ",
+      "antānaṃ"
+     ]
+    },
+    {
+     "case": "Định sở cách",
+     "pali": "Sattamī",
+     "en": "Loc",
+     "use": "Thời gian, nơi chốn",
+     "mean": "ở, trong, trên, tại",
+     "sg": [
+      "ati",
+      "antamhi",
+      "antasmiṃ"
+     ],
+     "pl": [
+      "antesu"
+     ]
+    },
+    {
+     "case": "Hô cách",
+     "pali": "Ālapana",
+     "en": "Voc",
+     "use": "Gọi, xưng hô, cảm thán",
+     "mean": "",
+     "sg": [
+      "aṃ",
+      "a",
+      "ā"
+     ],
+     "pl": [
+      "anto",
+      "antā"
+     ]
+    }
+   ],
+   "note": "",
+   "semester": "hk2"
+  }
+ },
+ "conjugation": {
+  "past": {
+   "title": "Thì quá khứ (Atīta-kāla, aorist)",
+   "endings": {
+    "sg": [
+     "iṃ",
+     "o",
+     "i, -ī"
+    ],
+    "pl": [
+     "imha, -imhā",
+     "ittha",
+     "uṃ, -iṃsu"
+    ]
+   },
+   "note": "Có thể thêm tiếp đầu ngữ a- trước động từ thì quá khứ (paciṃ / apaciṃ). Động từ cơ bản tận cùng ‘ā’, ‘o’ bỏ nguyên âm cuối (kiṇā → kiṇi, karo → kari). Tận cùng ‘e’: giữ ‘e’, thêm ‘s’ (pāle → pālesi). Tận cùng ‘aya’: bỏ ‘a’ cuối (pālaya → pālayi).",
+   "examples": [
+    {
+     "base": "paca",
+     "vi": "nấu",
+     "forms": {
+      "sg": [
+       "paciṃ / apaciṃ",
+       "paco / apaco",
+       "paci / pacī / apaci"
+      ],
+      "pl": [
+       "pacimha / pacimhā",
+       "pacittha / apacittha",
+       "pacuṃ / paciṃsu / apacuṃ"
+      ]
+     }
+    },
+    {
+     "base": "kiṇā",
+     "vi": "mua",
+     "forms": {
+      "sg": [
+       "kiṇiṃ",
+       "kiṇo",
+       "kiṇi"
+      ],
+      "pl": [
+       "kiṇimha / kiṇimhā",
+       "kiṇittha",
+       "kiṇuṃ / kiṇiṃsu"
+      ]
+     }
+    },
+    {
+     "base": "karo",
+     "vi": "làm",
+     "forms": {
+      "sg": [
+       "kariṃ",
+       "karo",
+       "kari"
+      ],
+      "pl": [
+       "karimha / karimhā",
+       "karittha",
+       "karuṃ / kariṃsu"
+      ]
+     }
+    },
+    {
+     "base": "pāle / pālaya",
+     "vi": "bảo hộ, giữ gìn",
+     "forms": {
+      "sg": [
+       "pālesiṃ / pālayiṃ",
+       "pālayo",
+       "pālesi / pālayi"
+      ],
+      "pl": [
+       "pālayimha / pālayimhā",
+       "pālayittha",
+       "pālesuṃ / pālayuṃ / pālayiṃsu"
+      ]
+     }
+    }
+   ],
+   "list": [
+    [
+     "gacchi",
+     "đã đi"
+    ],
+    [
+     "cari",
+     "đã đi"
+    ],
+    [
+     "dadi",
+     "đã cho"
+    ],
+    [
+     "hari",
+     "đã mang đi"
+    ],
+    [
+     "āhari",
+     "đã mang lại"
+    ],
+    [
+     "kiṇi",
+     "đã mua"
+    ],
+    [
+     "vikkiṇi",
+     "đã bán"
+    ],
+    [
+     "nisīdi",
+     "đã ngồi"
+    ],
+    [
+     "āruhi",
+     "đã leo lên"
+    ],
+    [
+     "gaṇhi",
+     "đã lấy"
+    ],
+    [
+     "khādi",
+     "đã ăn"
+    ],
+    [
+     "kari",
+     "đã làm"
+    ],
+    [
+     "dhāvi",
+     "đã chạy"
+    ],
+    [
+     "sayi",
+     "đã ngủ"
+    ],
+    [
+     "māresi",
+     "đã giết"
+    ],
+    [
+     "desesi",
+     "đã thuyết"
+    ],
+    [
+     "coresi",
+     "đã ăn cắp"
+    ],
+    [
+     "nesi",
+     "đã mang đi"
+    ],
+    [
+     "cintesi",
+     "đã suy nghĩ"
+    ],
+    [
+     "kathesi",
+     "đã nói"
+    ],
+    [
+     "jālesi",
+     "đã đốt"
+    ],
+    [
+     "ānesi",
+     "đã mang lại"
+    ],
+    [
+     "pūjesi",
+     "đã cúng dâng"
+    ],
+    [
+     "ṭhapesi",
+     "đã đặt, giữ"
+    ],
+    [
+     "pīḷesi",
+     "đã áp bức"
+    ],
+    [
+     "pātesi",
+     "đã làm rơi"
+    ],
+    [
+     "agamāsi",
+     "đã đi (bất quy tắc)"
+    ],
+    [
+     "adāsi",
+     "đã cho (bất quy tắc)"
+    ],
+    [
+     "akāsi",
+     "đã làm (bất quy tắc)"
+    ],
+    [
+     "avoca",
+     "đã nói (bất quy tắc)"
+    ],
+    [
+     "ahosi",
+     "đã là, đã có (bất quy tắc)"
+    ]
+   ]
+  }
+ },
+ "pronounForms": [
+  [
+   "ahaṃ",
+   "tôi",
+   "chủ cách số ít"
+  ],
+  [
+   "mayaṃ",
+   "chúng tôi",
+   "chủ cách số nhiều"
+  ],
+  [
+   "amhe",
+   "chúng tôi",
+   "chủ/đối cách số nhiều"
+  ],
+  [
+   "maṃ",
+   "tôi",
+   "đối cách số ít"
+  ],
+  [
+   "mamaṃ",
+   "tôi",
+   "đối cách / sở hữu cách số ít"
+  ],
+  [
+   "amhākaṃ",
+   "chúng tôi",
+   "đối / chỉ định / sở hữu cách số nhiều"
+  ],
+  [
+   "mayā",
+   "tôi",
+   "sử dụng / xuất xứ cách số ít"
+  ],
+  [
+   "me",
+   "tôi",
+   "sử dụng / chỉ định / sở hữu cách số ít"
+  ],
+  [
+   "amhehi",
+   "chúng tôi",
+   "sử dụng / xuất xứ cách số nhiều"
+  ],
+  [
+   "mama",
+   "tôi",
+   "chỉ định / sở hữu cách số ít (của tôi)"
+  ],
+  [
+   "mayhaṃ",
+   "tôi",
+   "chỉ định / sở hữu cách số ít"
+  ],
+  [
+   "amhaṃ",
+   "chúng tôi",
+   "chỉ định / sở hữu cách số nhiều"
+  ],
+  [
+   "mayi",
+   "tôi",
+   "định sở cách số ít"
+  ],
+  [
+   "amhesu",
+   "chúng tôi",
+   "định sở cách số nhiều"
+  ],
+  [
+   "no",
+   "chúng tôi",
+   "đối / sử dụng / sở hữu cách số nhiều"
+  ],
+  [
+   "tvaṃ",
+   "bạn",
+   "chủ cách số ít"
+  ],
+  [
+   "tuvaṃ",
+   "bạn",
+   "chủ / đối cách số ít"
+  ],
+  [
+   "tumhe",
+   "các bạn",
+   "chủ / đối cách số nhiều"
+  ],
+  [
+   "tavaṃ",
+   "bạn",
+   "đối cách số ít"
+  ],
+  [
+   "tvayā",
+   "bạn",
+   "sử dụng / xuất xứ cách số ít"
+  ],
+  [
+   "tayā",
+   "bạn",
+   "sử dụng / xuất xứ cách số ít"
+  ],
+  [
+   "tava",
+   "bạn",
+   "chỉ định / sở hữu cách số ít (của bạn)"
+  ],
+  [
+   "tuyhaṃ",
+   "bạn",
+   "chỉ định / sở hữu cách số ít"
+  ],
+  [
+   "tumhākaṃ",
+   "các bạn",
+   "đối / chỉ định / sở hữu cách số nhiều"
+  ],
+  [
+   "tumhaṃ",
+   "các bạn",
+   "chỉ định / sở hữu cách số nhiều"
+  ],
+  [
+   "tumhehi",
+   "các bạn",
+   "sử dụng / xuất xứ cách số nhiều"
+  ],
+  [
+   "tvayi",
+   "bạn",
+   "định sở cách số ít"
+  ],
+  [
+   "tumhesu",
+   "các bạn",
+   "định sở cách số nhiều"
+  ],
+  [
+   "vo",
+   "các bạn",
+   "đối / sử dụng / sở hữu cách số nhiều"
+  ],
+  [
+   "so",
+   "anh ấy",
+   "chủ cách số ít, nam tánh"
+  ],
+  [
+   "te",
+   "họ / bạn",
+   "chủ / đối cách số nhiều nam tánh (họ); hoặc ngôi 2 số ít (của bạn)"
+  ],
+  [
+   "taṃ",
+   "người ấy / bạn",
+   "đối cách số ít"
+  ],
+  [
+   "naṃ",
+   "người ấy",
+   "đối cách số ít"
+  ],
+  [
+   "tena",
+   "anh ấy",
+   "sử dụng cách số ít"
+  ],
+  [
+   "tehi",
+   "họ",
+   "sử dụng / xuất xứ cách số nhiều"
+  ],
+  [
+   "tasmā",
+   "anh ấy",
+   "xuất xứ cách số ít"
+  ],
+  [
+   "tassa",
+   "anh ấy",
+   "chỉ định / sở hữu cách số ít (của anh ấy)"
+  ],
+  [
+   "tesaṃ",
+   "họ",
+   "chỉ định / sở hữu cách số nhiều (của họ)"
+  ],
+  [
+   "tasmiṃ",
+   "anh ấy",
+   "định sở cách số ít"
+  ],
+  [
+   "tesu",
+   "họ",
+   "định sở cách số nhiều"
+  ],
+  [
+   "sā",
+   "cô ấy",
+   "chủ cách số ít, nữ tánh"
+  ],
+  [
+   "tā",
+   "họ (nữ)",
+   "chủ / đối cách số nhiều, nữ tánh"
+  ],
+  [
+   "tāya",
+   "cô ấy",
+   "sử dụng / xuất xứ / chỉ định cách số ít, nữ"
+  ],
+  [
+   "tassā",
+   "cô ấy",
+   "chỉ định / sở hữu cách số ít, nữ (của cô ấy)"
+  ],
+  [
+   "tāsaṃ",
+   "họ (nữ)",
+   "chỉ định / sở hữu cách số nhiều, nữ"
+  ],
+  [
+   "tāsu",
+   "họ (nữ)",
+   "định sở cách số nhiều, nữ"
+  ]
+ ],
+ "texts": [],
+ "sentences": [
+  {
+   "pali": "Dhāviṃ. – Mā dhāviṃ.",
+   "vi": "Chạy. – Không nên chạy.",
+   "lesson": 1
+  },
+  {
+   "pali": "Puriso sayati.",
+   "vi": "Người đàn ông ngủ.",
+   "lesson": 6
+  },
+  {
+   "pali": "Gacchāmi.",
+   "vi": "(Tôi) đi.",
+   "lesson": 6
+  },
+  {
+   "pali": "Puriso rukkhaṃ chindati.",
+   "vi": "Người đàn ông chặt cây.",
+   "lesson": 6
+  },
+  {
+   "pali": "Mama ācariyo potthakaṃ likhi.",
+   "vi": "Thầy giáo của tôi đã viết cuốn sách.",
+   "lesson": 9
+  },
+  {
+   "pali": "Amhākaṃ dhītaro satthāraṃ namassituṃ Veḷuvanaṃ gamissanti.",
+   "vi": "Những người con gái của chúng tôi sẽ đi đến rừng trúc để đảnh lễ bậc Đạo sư.",
+   "lesson": 9
+  },
+  {
+   "pali": "Ahaṃ tava na kujjhāmi, tvaṃ me kujjhasi.",
+   "vi": "Tôi không giận bạn, bạn giận tôi.",
+   "lesson": 9
+  },
+  {
+   "pali": "Tumhaṃ puttā ca dhītaro ca guṇavantā bhavantu.",
+   "vi": "Mong những con trai và con gái của các bạn trở thành những người đạo đức.",
+   "lesson": 9
+  },
+  {
+   "pali": "So Buddhaṃ ca samaṇe ca vandati.",
+   "vi": "Anh ấy đảnh lễ đức Phật và các vị Sa-môn.",
+   "lesson": 9
+  },
+  {
+   "pali": "Sā Buddhaṃ ca samaṇe ca vandati.",
+   "vi": "Cô ấy đảnh lễ đức Phật và các vị Sa-môn.",
+   "lesson": 9
+  },
+  {
+   "pali": "Tassa putto muninā dhammaṃ uggaṇhāti.",
+   "vi": "Con trai của anh ấy học Pháp từ vị tu sĩ.",
+   "lesson": 9
+  },
+  {
+   "pali": "Dhammaṃ vo, bhikkhave, desessāmi.",
+   "vi": "Này các Tỳ-kheo, Ta sẽ dạy Pháp cho các ông.",
+   "lesson": 9
+  },
+  {
+   "pali": "Bhikkhu gacchati.",
+   "vi": "Vị Tỳ-kheo đi.",
+   "lesson": 11
+  },
+  {
+   "pali": "Ahaṃ bhikkhuṃ passāmi.",
+   "vi": "Tôi thấy vị Tỳ-kheo.",
+   "lesson": 11
+  },
+  {
+   "pali": "Ahaṃ bhikkhuno dānaṃ demi.",
+   "vi": "Tôi cúng dường đến vị Tỳ-kheo.",
+   "lesson": 11
+  },
+  {
+   "pali": "Bhikkhuno cīvaraṃ.",
+   "vi": "Y của vị Tỳ-kheo.",
+   "lesson": 11
+  },
+  {
+   "pali": "Devā bhikkhumhi pasīdanti.",
+   "vi": "Chư Thiên hoan hỷ nơi vị Tỳ-kheo.",
+   "lesson": 11
+  },
+  {
+   "pali": "Ehi bhikkhu!",
+   "vi": "Này Tỳ-kheo, hãy đến đây!",
+   "lesson": 11
+  }
+ ],
+ "exercises": {
+  "2": [
+   {
+    "type": "fill",
+    "q": "So bhikkhu vihāraṃ ___.",
+    "hint": "gacchati",
+    "answer": "gacchi / agacchi / agami / agamāsi",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "Te manussā Buddhaṃ ___.",
+    "hint": "vandati",
+    "answer": "vandiṃsu / vanduṃ / avandiṃsu",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "Sā itthī odanaṃ ___.",
+    "hint": "pacati",
+    "answer": "paci / pacī / apaci",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Ahaṃ dhammaṃ ___.",
+    "hint": "suṇāti",
+    "answer": "suṇiṃ / asuṇiṃ",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "Mayaṃ araññaṃ ___.",
+    "hint": "gacchati",
+    "answer": "gacchimha / gacchimhā / agacchimha",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "So puriso pāniyaṃ ___.",
+    "hint": "pivati",
+    "answer": "pivi / apivi",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Dārako rukkhaṃ ___.",
+    "hint": "āruhati",
+    "answer": "āruhi",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Bhikkhū piṇḍāya ___.",
+    "hint": "gacchanti",
+    "answer": "gacchiṃsu / gacchuṃ / agamaṃsu",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "Sā kumārī pupphaṃ ___.",
+    "hint": "ocināti",
+    "answer": "ocini",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Te upāsakā vihāraṃ ___.",
+    "hint": "gacchanti",
+    "answer": "gacchiṃsu / gacchuṃ / agacchiṃsu",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "Ahaṃ saccaṃ ___.",
+    "hint": "vadati",
+    "answer": "vadiṃ / avadiṃ / avocaṃ",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "Mayaṃ bhattaṃ ___.",
+    "hint": "bhuñjati",
+    "answer": "bhuñjimha / bhuñjimhā",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "So coraṃ ___.",
+    "hint": "passati",
+    "answer": "passi / apassi",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Te rājānaṃ ___.",
+    "hint": "passati",
+    "answer": "passiṃsu / passuṃ",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Sā dānaṃ ___.",
+    "hint": "deti",
+    "answer": "adāsi / dadi",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Bhikkhu dhammaṃ ___.",
+    "hint": "deseti",
+    "answer": "desesi / adesesi",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "Te manussā saccaṃ ___.",
+    "hint": "jānāti",
+    "answer": "jāniṃsu / ajāniṃsu / jānuṃ",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "Ahaṃ pāpaṃ kammaṃ ___.",
+    "hint": "karoti",
+    "answer": "kariṃ / akariṃ / akāsiṃ",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "Mayaṃ Buddhaṃ ___.",
+    "hint": "vandāma",
+    "answer": "vandimha / vandimhā / avandimha",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "fill",
+    "q": "So isi pabbataṃ ___.",
+    "hint": "āruhati",
+    "answer": "āruhi",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhagavā Sāvatthiṃ agamāsi.",
+    "answer": "Đức Thế Tôn đã đi đến thành Xá-vệ.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "So bhikkhu dhammaṃ suṇi.",
+    "answer": "Vị tỳ-kheo ấy đã nghe Pháp.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Te manussā Buddhaṃ vandiṃsu.",
+    "answer": "Những người ấy đã đảnh lễ đức Phật.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sā itthī dānaṃ adāsi.",
+    "answer": "Người phụ nữ ấy đã bố thí.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Ahaṃ vihāraṃ agamāsiṃ.",
+    "answer": "Tôi đã đi đến tịnh xá.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhikkhū piṇḍāya agamaṃsu.",
+    "answer": "Các vị tỳ-kheo đã đi khất thực.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "So puriso pāniyaṃ pivi.",
+    "answer": "Người đàn ông ấy đã uống nước.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Dārako rukkhaṃ āruhi.",
+    "answer": "Đứa bé đã leo lên cây.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Te upāsakā dhammaṃ suṇiṃsu.",
+    "answer": "Các cận sự nam ấy đã nghe Pháp.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sā kumārī pupphaṃ ocini.",
+    "answer": "Cô gái ấy đã hái hoa.",
+    "answerSource": "Claude soạn – cần duyệt"
+   }
+  ],
+  "3": [
+   {
+    "type": "fill",
+    "q": "passa → ngôi 3 số nhiều (họ)",
+    "hint": "hiện tại",
+    "answer": "passanti",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "vuno → ngôi 1 số ít (tôi)",
+    "hint": "hiện tại",
+    "answer": "vunomi",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "jinā → ngôi 3 số nhiều (họ)",
+    "hint": "hiện tại",
+    "answer": "jinanti",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "gope → ngôi 2 số nhiều (các bạn)",
+    "hint": "hiện tại",
+    "answer": "gopetha",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "coraya → ngôi 1 số nhiều (chúng tôi)",
+    "hint": "hiện tại",
+    "answer": "corayāma",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "passa → ngôi 2 số ít (bạn)",
+    "hint": "hiện tại",
+    "answer": "passasi",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "jinā → ngôi 1 số ít (tôi)",
+    "hint": "hiện tại",
+    "answer": "jināmi",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "gope → ngôi 3 số ít (anh ấy)",
+    "hint": "hiện tại",
+    "answer": "gopeti",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Puttā dhammaṃ uggaṇhanti.",
+    "answer": "Những người con trai học Pháp.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Vāṇijā Buddhassa dhammaṃ suṇanti.",
+    "answer": "Các thương nhân nghe Pháp của đức Phật.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Ahaṃ Buddhaṃ pūjemi.",
+    "answer": "Tôi cúng dường (tôn kính) đức Phật.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mayaṃ dhammaṃ jānāma.",
+    "answer": "Chúng tôi hiểu biết Pháp.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Te Saṅghaṃ pūjenti.",
+    "answer": "Họ cúng dường chư Tăng.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Upāsako Buddhaṃ namassati.",
+    "answer": "Người cận sự nam lễ bái đức Phật.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhikkhū kāye kāyānupassī viharanti.",
+    "answer": "Các vị tỳ-kheo sống quán thân trên thân.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "So satova assasati, satova passasati.",
+    "answer": "Vị ấy chánh niệm thở vô, chánh niệm thở ra.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Puriso vihāraṃ gacchati.",
+    "answer": "Người đàn ông đi đến tịnh xá.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Yācakā bhattaṃ yācanti.",
+    "answer": "Những người ăn xin xin cơm.",
+    "answerSource": "Claude soạn – cần duyệt"
+   }
+  ],
+  "5": [
+   {
+    "type": "mcq",
+    "q": "……… samaṇānaṃ dadituṃ vihāraṃ kari.",
+    "options": [
+     "Baliṃ",
+     "Balī",
+     "Balissa"
+    ],
+    "answer": 1,
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "mcq",
+    "q": "Sukhino ………… hontu.",
+    "options": [
+     "Dīghajīvino",
+     "Dīghajīvismā",
+     "Dīghajīsu"
+    ],
+    "answer": 0,
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "mcq",
+    "q": "……… sukhino na bhavanti.",
+    "options": [
+     "Pāpakārīnaṃ",
+     "Pāpakārī",
+     "Pāpakārīsu"
+    ],
+    "answer": 1,
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "mcq",
+    "q": "Mayaṃ ……… pakkosāpetvā bhojanaṃ dāpesimhā.",
+    "options": [
+     "Kuṭṭhinaṃ",
+     "Kuṭṭhissa",
+     "Kuṭṭhino"
+    ],
+    "answer": 0,
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "mcq",
+    "q": "Sabbe pāṇino sukhino ……… hontu.",
+    "options": [
+     "Dīghajīviṃ",
+     "Dīghajīhi",
+     "Dīghajīvino"
+    ],
+    "answer": 2,
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mantī hatthinaṃ āruhissati.",
+    "answer": "Vị bộ trưởng (quan đại thần) sẽ cưỡi con voi.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mayaṃ seṭṭhino gehaṃ gamissāma.",
+    "answer": "Chúng tôi sẽ đi đến nhà của vị triệu phú.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Gaṇino sukhino bhavissanti.",
+    "answer": "Những vị có đồ chúng sẽ được an lạc.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Pāpakārī yaṭṭhinā bhogiṃ māresi.",
+    "answer": "Kẻ làm ác đã giết con rắn bằng cây gậy.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Amhākaṃ mantino balino abhaviṃsu.",
+    "answer": "Những vị bộ trưởng của chúng tôi đã trở nên có thế lực.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mayaṃ gehe odanaṃ bhuñjissāma.",
+    "answer": "Chúng tôi sẽ ăn cơm ở trong nhà.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Pāpakārino sukhino na bhavissanti.",
+    "answer": "Những kẻ làm ác sẽ không được an lạc.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Seṭṭhī samaṇassa dānaṃ adāsi.",
+    "answer": "Vị triệu phú đã cúng bố thí đến vị Sa-môn.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Pāpakārī pāpaṃ kammaṃ akāsi.",
+    "answer": "Kẻ làm ác đã làm nghiệp ác.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sārathī rathaṃ pājesi.",
+    "answer": "Người đánh xe đã điều khiển cỗ xe.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   }
+  ],
+  "7": [
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Buddho sāvakehi saddhiṃ vihāraṃ gacchati.",
+    "answer": "Chủ từ: Buddho · Túc từ: vihāraṃ · Động từ: gacchati. Đức Phật đi đến tịnh xá cùng với các đệ tử.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mātulo puttehi saddhiṃ rathena gāmaṃ āgacchati.",
+    "answer": "Chủ từ: Mātulo · Túc từ: gāmaṃ · Động từ: āgacchati. Người cậu đi đến làng bằng cỗ xe cùng với các con.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Kumārā hatthehi patte āharanti.",
+    "answer": "Chủ từ: Kumārā · Túc từ: patte · Động từ: āharanti. Các cậu bé mang những cái bát đến bằng tay.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhūpālā paṇḍitehi saha samaṇe passanti.",
+    "answer": "Chủ từ: Bhūpālā · Túc từ: samaṇe · Động từ: passanti. Các vị vua cùng với các bậc trí gặp các vị Sa-môn.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Paṇḍito bhūpālena saha Tathāgataṃ vandati.",
+    "answer": "Chủ từ: Paṇḍito · Túc từ: Tathāgataṃ · Động từ: vandati. Bậc trí cùng với nhà vua đảnh lễ Đức Như Lai.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Kumārā mātulena saha rathena vihāraṃ gacchanti.",
+    "answer": "Chủ từ: Kumārā · Túc từ: vihāraṃ · Động từ: gacchanti. Các cậu bé cùng với người cậu đi đến tịnh xá bằng cỗ xe.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mātulassa mitto Tathāgatassa sāvake vandati.",
+    "answer": "Chủ từ: mitto · Túc từ: sāvake · Động từ: vandati. Người bạn của người cậu đảnh lễ các đệ tử của Đức Như Lai.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Tāpaso Tathāgatassa sāvakānaṃ odanaṃ dadāti.",
+    "answer": "Chủ từ: Tāpaso · Túc từ: odanaṃ · Động từ: dadāti. Vị ẩn sĩ dâng cơm đến các đệ tử của Đức Như Lai.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Brāhmaṇo Buddhassa sāvakānaṃ patte dadissati.",
+    "answer": "Chủ từ: Brāhmaṇo · Túc từ: patte · Động từ: dadissati. Vị Bà-la-môn sẽ dâng những cái bát đến các đệ tử của Đức Phật.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mayaṃ Dhammaṃ uggaṇhituṃ Buddhaṃ upasaṅkamissāma.",
+    "answer": "Chủ từ: Mayaṃ · Túc từ: Buddhaṃ · Động từ: upasaṅkamissāma. Chúng tôi sẽ đến gần Đức Phật để học Pháp.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhikkhu dhammaṃ deseti manusse.",
+    "answer": "Vị Tỳ-kheo thuyết giảng Giáo pháp cho loài người.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Puriso odanaṃ bhuñjati gehasmiṃ.",
+    "answer": "Người đàn ông ăn cơm ở trong nhà.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Isi araññe vasati rattiyaṃ.",
+    "answer": "Vị ẩn sĩ sống trong rừng vào ban đêm.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sārathī rathaṃ pājesi maggena.",
+    "answer": "Người đánh xe đã điều khiển cỗ xe trên con đường.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Seṭṭhī dānaṃ adāsi samaṇassa.",
+    "answer": "Vị triệu phú đã cúng bố thí đến vị Sa-môn.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Kumāro vihāraṃ agamāsi sāyaṇhe.",
+    "answer": "Cậu bé đã đi đến tịnh xá vào buổi chiều.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Dīghajīvī sukhaṃ labhissati loke.",
+    "answer": "Người sống lâu sẽ nhận được sự an lạc ở thế gian.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Rājā nagaraṃ pavisati amaccehi.",
+    "answer": "Nhà vua đi vào kinh thành cùng với các quan đại thần.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Pāpakārī dukkhaṃ anubhavissati pacchā.",
+    "answer": "Kẻ làm ác sẽ gánh chịu sự đau khổ về sau.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Gaṇī bhikkhū āmantesi sabbe.",
+    "answer": "Vị có đồ chúng đã gọi tất cả các vị Tỳ-kheo.",
+    "answerSource": "đáp án ôn tập giữa kỳ HK2"
+   }
+  ],
+  "10": [
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Ahaṃ dhammaṃ suṇāmi vihāre.",
+    "answer": "Tôi nghe Pháp tại tịnh xá.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mayaṃ Buddhaṃ vandāma sabbadā.",
+    "answer": "Chúng tôi luôn luôn đảnh lễ đức Phật.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Tvaṃ odanaṃ bhuñjasi gehasmiṃ.",
+    "answer": "Bạn ăn cơm ở trong nhà.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Tumhe dhammaṃ suṇātha sakkaccaṃ.",
+    "answer": "Các bạn nghe Pháp một cách cung kính.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "So bhikkhu vihāraṃ gacchati ajja.",
+    "answer": "Hôm nay vị tỳ-kheo ấy đi đến tịnh xá.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Te manussā dānaṃ adaṃsu pubbe.",
+    "answer": "Trước đây những người ấy đã bố thí.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sā itthī pāniyaṃ pivi gharasmiṃ.",
+    "answer": "Người phụ nữ ấy đã uống nước ở trong nhà.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Ahaṃ saccaṃ avocaṃ sabhāyaṃ.",
+    "answer": "Tôi đã nói sự thật trong hội chúng.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mayaṃ sukhaṃ labhissāma anāgate.",
+    "answer": "Trong tương lai chúng tôi sẽ được an lạc.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Tumhe pāpaṃ kammaṃ mā karittha.",
+    "answer": "Các bạn chớ làm điều ác.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Tôi đi đến khu rừng vào buổi sáng.",
+    "answer": "Ahaṃ pāto araññaṃ gacchāmi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Chúng tôi học Pháp trong tu viện.",
+    "answer": "Mayaṃ vihāre dhammaṃ uggaṇhāma.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Bạn nhìn thấy vị sa-môn ở ngoài đường.",
+    "answer": "Tvaṃ magge samaṇaṃ passasi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Các bạn mang nước đến cho vị Sư.",
+    "answer": "Tumhe bhikkhuno udakaṃ āharatha.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Vị ấy sống một mình trong khu rừng.",
+    "answer": "So araññe ekako vasati.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Vị tu sĩ đã giảng giải đạo lý cho các anh.",
+    "answer": "Muni tumhākaṃ dhammaṃ desesi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Những người con của chúng tôi đã học từ vị ẩn sĩ.",
+    "answer": "Amhākaṃ puttā isinā uggaṇhiṃsu.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Tôi đã gặp một người bạn tốt hôm qua.",
+    "answer": "Ahaṃ hīyo kalyāṇamittaṃ passiṃ.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Chúng tôi sẽ đi đến thành phố vào ngày mai.",
+    "answer": "Mayaṃ suve nagaraṃ gamissāma.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Các bạn hãy giữ giới một cách cẩn thận.",
+    "answer": "Tumhe sakkaccaṃ sīlaṃ rakkhatha.",
+    "answerSource": "Claude soạn – cần duyệt"
+   }
+  ],
+  "11": [
+   {
+    "type": "mcq",
+    "q": "Định sở cách số nhiều của “setu” là:",
+    "options": [
+     "Setū",
+     "Setūsu",
+     "Setūhi",
+     "Setuṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số ít của “bāhu” là:",
+    "options": [
+     "Bāhuṃ",
+     "Bāhu",
+     "Bāhū",
+     "Bāhuno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số nhiều của “sindhu” là:",
+    "options": [
+     "Sindhū",
+     "Sindhūhi",
+     "Sindhūnaṃ",
+     "Sindhuno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số nhiều của “veḷu” là:",
+    "options": [
+     "Veḷuṃ",
+     "Veḷunā",
+     "Veḷū",
+     "Veḷuno"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số ít của “bandhu” là:",
+    "options": [
+     "Bandhuṃ",
+     "Bandhuno",
+     "Bandhunā",
+     "Bandhū"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Xuất xứ cách số ít của “ākhu” là:",
+    "options": [
+     "Ākhuṃ",
+     "Ākhunā",
+     "Ākhumhā",
+     "B và C đúng"
+    ],
+    "answer": 3,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hô cách số nhiều của “pasu” là:",
+    "options": [
+     "Pasū",
+     "Pasuṃ",
+     "Pasūhi",
+     "Pasuno"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chỉ định cách số nhiều của “sattu” là:",
+    "options": [
+     "Sattū",
+     "Sattūhi",
+     "Sattūnaṃ",
+     "Sattuno"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số ít của “susu” là:",
+    "options": [
+     "Susuṃ",
+     "Sususmiṃ",
+     "Susuno",
+     "Susū"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số ít của “pharasu” là:",
+    "options": [
+     "Pharasuṃ",
+     "Pharasunā",
+     "Pharasū",
+     "Pharasuno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của “taru” là:",
+    "options": [
+     "Taru",
+     "Tarū",
+     "Tarūhi",
+     "Taruno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số ít của “ucchu” là:",
+    "options": [
+     "Ucchu",
+     "Ucchuṃ",
+     "Ucchū",
+     "Ucchunā"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số nhiều của “ketu” là:",
+    "options": [
+     "Ketū",
+     "Ketūhi",
+     "Ketūnaṃ",
+     "Ketuno"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Xuất xứ cách số nhiều của “kaṭacchu” là:",
+    "options": [
+     "Kaṭacchū",
+     "Kaṭacchūhi",
+     "Kaṭacchuno",
+     "Kaṭacchuṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hô cách số ít của “bāhu” là:",
+    "options": [
+     "Bāhu",
+     "Bāhuṃ",
+     "Bāhū",
+     "Bāhuno"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chỉ định cách số ít của “veḷu” là:",
+    "options": [
+     "Veḷuṃ",
+     "Veḷuno",
+     "Veḷū",
+     "Veḷunā"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số nhiều của “sindhu” là:",
+    "options": [
+     "Sindhū",
+     "Sindhūsu",
+     "Sindhūhi",
+     "Sindhuno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số nhiều của “bandhu” là:",
+    "options": [
+     "Bandhū",
+     "Bandhūhi",
+     "Bandhūnaṃ",
+     "Bandhuno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số ít của “pasu” là:",
+    "options": [
+     "Pasuṃ",
+     "Pasu",
+     "Pasū",
+     "Pasuno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số nhiều của “taru” là:",
+    "options": [
+     "Taruṃ",
+     "Tarunā",
+     "Tarū",
+     "Taruno"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   }
+  ],
+  "12": [
+   {
+    "type": "mcq",
+    "q": "“Satthu” có nghĩa là:",
+    "options": [
+     "Người nghe",
+     "Giáo sư, vị cố vấn",
+     "Người nói",
+     "Người đi"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Bhattu” có nghĩa là:",
+    "options": [
+     "Người chồng",
+     "Người làm",
+     "Người lãnh đạo",
+     "Người hiểu biết"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Dātu” có nghĩa là:",
+    "options": [
+     "Người nhận",
+     "Người nói",
+     "Người cho",
+     "Người dạy"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Vinetu” có nghĩa là:",
+    "options": [
+     "Người chiến thắng",
+     "Người nghe",
+     "Người đi",
+     "Người dạy, người hướng dẫn"
+    ],
+    "answer": 3,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Netu” có nghĩa là:",
+    "options": [
+     "Người tạo ra",
+     "Nhà lãnh đạo",
+     "Người nói",
+     "Người chồng"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Jetu” có nghĩa là:",
+    "options": [
+     "Người chiến thắng",
+     "Người thất bại",
+     "Người nghe",
+     "Người cho"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Gantu” có nghĩa là:",
+    "options": [
+     "Người đứng",
+     "Người đi",
+     "Người nói",
+     "Người học"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Vattu” có nghĩa là:",
+    "options": [
+     "Người nghe",
+     "Người hiểu biết",
+     "Người nói",
+     "Người lãnh đạo"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Viññātu” có nghĩa là:",
+    "options": [
+     "Người tạo ra",
+     "Người đi",
+     "Người chồng",
+     "Người hiểu biết, thức giả"
+    ],
+    "answer": 3,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Kattu” có nghĩa là:",
+    "options": [
+     "Người nghe",
+     "Người làm, người tạo ra",
+     "Người nói",
+     "Người chiến thắng"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "“Sotu” có nghĩa là:",
+    "options": [
+     "Người dạy",
+     "Người nghe, thính giả",
+     "Người lãnh đạo",
+     "Người cho"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số ít của “pitu” (cha) là:",
+    "options": [
+     "Pitu",
+     "Pitā",
+     "Pitaro",
+     "Pituno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của “satthu” là:",
+    "options": [
+     "Satthā",
+     "Sattharo",
+     "Satthāro",
+     "Satthuno"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số ít của “bhattu” là:",
+    "options": [
+     "Bhattā",
+     "Bhattuno",
+     "Bhattāraṃ",
+     "Bhattāro"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số nhiều của “dātu” là:",
+    "options": [
+     "Dātā",
+     "Dātāro",
+     "Dātare",
+     "Dātuno"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số ít của “vinetu” là:",
+    "options": [
+     "Vinetā",
+     "Vinetuno",
+     "Vinetaraṃ",
+     "Vinetāro"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số nhiều của “netu” là:",
+    "options": [
+     "Netuno",
+     "Netānaṃ",
+     "Netaraṃ",
+     "Netā"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số ít của “jetu” là:",
+    "options": [
+     "Jetu",
+     "Jetā",
+     "Jetaraṃ",
+     "Jetāro"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của “gantu” là:",
+    "options": [
+     "Gantā",
+     "Gantaro",
+     "Gantāro",
+     "Gantuno"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hô cách số ít của “vattu” là:",
+    "options": [
+     "Vattā",
+     "Vattaro",
+     "Vatta",
+     "A và C đều đúng"
+    ],
+    "answer": 3,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hô cách số nhiều của “viññātu” là:",
+    "options": [
+     "Viññātā",
+     "Viññātāro",
+     "Viññātuno",
+     "Viññātare"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số ít của “kattu” là:",
+    "options": [
+     "Kattari",
+     "Kattuno",
+     "Kattā",
+     "Kattāro"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chỉ định cách số nhiều của “sotu” là:",
+    "options": [
+     "Sotari",
+     "Sotuno",
+     "Sotānaṃ",
+     "Sotāro"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số nhiều của “nattu” là:",
+    "options": [
+     "Nattārehi",
+     "A và C đều đúng",
+     "Nattārebhi",
+     "Nattānaṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số nhiều của “gantu” là:",
+    "options": [
+     "Gantāro",
+     "Gantānaṃ",
+     "Gantāresu",
+     "Gantārehi"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   }
+  ],
+  "13": [
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bandhavo susūhi saddhiṃ amhākaṃ gehaṃ āgamissanti.",
+    "answer": "Những người bà con sẽ cùng với những đứa trẻ đến nhà của chúng tôi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Garu mayhaṃ susūnaṃ ucchavo adadi.",
+    "answer": "Thầy giáo đã cho những đứa trẻ của tôi những cây mía.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhikkhavo nattārānaṃ dhammaṃ desessanti.",
+    "answer": "Các vị tỳ-kheo sẽ thuyết Pháp cho những người cháu.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Tvaṃ bandhunā saha sindhuṃ gamissasi.",
+    "answer": "Bạn sẽ đi ra biển cùng với người bà con.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhikkhavo viññātārebhi saddhiṃ gacchanti.",
+    "answer": "Các vị tỳ-kheo đi cùng với những bậc thức giả.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mayaṃ netārehi saha satthāraṃ pūjessāma.",
+    "answer": "Chúng tôi cùng với các nhà lãnh đạo sẽ cúng dường bậc Đạo sư.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Satthā amhākaṃ netā bhavissati.",
+    "answer": "Bậc Đạo sư sẽ là nhà lãnh đạo của chúng tôi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Ahaṃ bhikkhuno dānaṃ demi.",
+    "answer": "Tôi cúng dường đến vị tỳ-kheo.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Devā bhikkhumhi pasīdanti.",
+    "answer": "Chư thiên hoan hỷ nơi vị tỳ-kheo.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Tôi sẽ chặt những cây tre bằng cây búa của tôi.",
+    "answer": "Ahaṃ mama pharasunā veḷū chindissāmi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Những vị giáo sư sẽ nhìn những người thắng trận.",
+    "answer": "Satthāro jetāre passissanti.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Họ đã mang những cây mía cho những chú voi.",
+    "answer": "Te hatthīnaṃ ucchū āhariṃsu.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Thính chúng sẽ đến các vị Tỳ-kheo.",
+    "answer": "Sotāro bhikkhū upasaṅkamissanti.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Tôi đã đi đến vị giáo sư cùng với anh trai của tôi.",
+    "answer": "Ahaṃ mama bhātarā saddhiṃ satthāraṃ upasaṅkamiṃ.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Những người làm cầu đã mua tre từ người chủ.",
+    "answer": "Setukārakā sāminā veḷū kiṇiṃsu.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Tôi đã cho người bà con của tôi cơm.",
+    "answer": "Ahaṃ mama bandhuno odanaṃ adāsiṃ.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Vị thí chủ đã mang cơm với những cái muỗng.",
+    "answer": "Dātā kaṭacchūhi odanaṃ āhari.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Chúng tôi đi biển cùng với cha và anh trai.",
+    "answer": "Mayaṃ pitarā ca bhātarā ca saddhiṃ sindhuṃ gacchāma.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Những đứa trẻ ăn cơm bằng muỗng.",
+    "answer": "Susavo kaṭacchūhi odanaṃ bhuñjanti.",
+    "answerSource": "Claude soạn – cần duyệt"
+   }
+  ],
+  "14": [
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số ít của dhanavantu là:",
+    "options": [
+     "Dhanavantaṃ",
+     "Dhanavantena",
+     "Dhanavanto",
+     "Dhanavā"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của satimantu là:",
+    "options": [
+     "Satimā",
+     "Satimantaṃ",
+     "Satimante",
+     "Satimanto"
+    ],
+    "answer": 3,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số ít của sīlavantu là:",
+    "options": [
+     "Sīlavā",
+     "Sīlavanto",
+     "Sīlavantassa",
+     "Sīlavantaṃ"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số nhiều của buddhimantu là:",
+    "options": [
+     "Buddhimā",
+     "Buddhimanto",
+     "Buddhimante",
+     "Buddhimantaṃ"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số ít của paññavantu là:",
+    "options": [
+     "Paññavantaṃ",
+     "Paññavā",
+     "Paññavanto",
+     "Paññavante"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số nhiều của balavantu là:",
+    "options": [
+     "Balavantānaṃ",
+     "Balavantesu",
+     "Balavanto",
+     "Balavante"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Xuất xứ cách số ít của puññavantu là:",
+    "options": [
+     "Puññavantasmā",
+     "Puññavantaṃ",
+     "Puññavā",
+     "Puññavanto"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của himavantu là:",
+    "options": [
+     "Himavā",
+     "Himavanto",
+     "Himavantaṃ",
+     "Himavante"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chỉ định cách số nhiều của buddhimantu là:",
+    "options": [
+     "Buddhimantassa",
+     "Buddhimantānaṃ",
+     "Buddhimante",
+     "Buddhimanto"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Đối cách số ít của bhagavantu là:",
+    "options": [
+     "Bhagavā",
+     "Bhagavantaṃ",
+     "Bhagavanto",
+     "Bhagavantassa"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số nhiều của satimantu là:",
+    "options": [
+     "Satimantānaṃ",
+     "Satimantehi",
+     "Satimanto",
+     "Satimantaṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số nhiều của bhānumantu là:",
+    "options": [
+     "Bhānumantehi",
+     "Bhānumantānaṃ",
+     "Bhānumanto",
+     "Bhānumantaṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số ít của phalavantu là:",
+    "options": [
+     "Phalavantasmiṃ",
+     "Phalavante",
+     "Phalavanto",
+     "Phalavantaṃ"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số ít của sīlavantu là:",
+    "options": [
+     "Sīlavanto",
+     "Sīlavā",
+     "Sīlavantaṃ",
+     "Sīlavante"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chỉ định cách số ít của balavantu là:",
+    "options": [
+     "Balavā",
+     "Balavantaṃ",
+     "Balavantassa",
+     "Balavanto"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Xuất xứ cách số nhiều của kulavantu là:",
+    "options": [
+     "Kulavantānaṃ",
+     "Kulavantehi",
+     "Kulavanto",
+     "Kulavantaṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của cakkhumantu là:",
+    "options": [
+     "Cakkhumante",
+     "Cakkhumanto",
+     "Cakkhumā",
+     "Cakkhumantaṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số ít của satimantu là:",
+    "options": [
+     "Satimantasmiṃ",
+     "Satimanto",
+     "Satimā",
+     "Satimantaṃ"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số ít của yasavantu là:",
+    "options": [
+     "Yasavantena",
+     "Yasavantaṃ",
+     "Yasavā",
+     "Yasavanto"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số ít của bandhumantu là:",
+    "options": [
+     "Bandhumā",
+     "Bandhumanto",
+     "Bandhumantassa",
+     "Bandhumantaṃ"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chỉ định cách số nhiều của bhagavantu là:",
+    "options": [
+     "Bhagavantena",
+     "Bhagavantassa",
+     "Bhagavataṃ",
+     "Bhagavā"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của paññavantu là:",
+    "options": [
+     "Paññavantaṃ",
+     "Paññavā",
+     "Paññavanto",
+     "Paññavante"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số nhiều của buddhimantu là:",
+    "options": [
+     "Buddhimantānaṃ",
+     "Buddhimantesu",
+     "Buddhimanto",
+     "Buddhimantaṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Xuất xứ cách số ít của yasavantu là:",
+    "options": [
+     "Yasavantasmā",
+     "Yasavantaṃ",
+     "Yasavanto",
+     "Yasavā"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số nhiều của cakkhumantu là:",
+    "options": [
+     "Cakkhumantehi",
+     "Cakkhumantassa",
+     "Cakkhumanto",
+     "Cakkhumantaṃ"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sở hữu cách số nhiều của phalavantu là:",
+    "options": [
+     "Phalavantesu",
+     "Phalavantānaṃ",
+     "Phalavanto",
+     "Phalavantaṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chủ cách số nhiều của balavantu là:",
+    "options": [
+     "Balavantaṃ",
+     "Balavā",
+     "Balavanto",
+     "Balavante"
+    ],
+    "answer": 2,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sử dụng cách số ít của satimantu là:",
+    "options": [
+     "Satimantena",
+     "Satimanto",
+     "Satimā",
+     "Satimantaṃ"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Định sở cách số nhiều của puññavantu là:",
+    "options": [
+     "Puññavantānaṃ",
+     "Puññavantesu",
+     "Puññavanto",
+     "Puññavantaṃ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Xuất xứ cách số ít của buddhimantu là:",
+    "options": [
+     "Buddhimantasmā",
+     "Buddhimantaṃ",
+     "Buddhimanto",
+     "Buddhimā"
+    ],
+    "answer": 0,
+    "answerSource": "Claude chấm theo bảng biến cách – cần duyệt"
+   }
+  ],
+  "15": [
+   {
+    "type": "fill",
+    "q": "___ bhikkhu dhammaṃ deseti.",
+    "hint": "sīlavantu",
+    "answer": "Sīlavā",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Ahaṃ ___ passāmi.",
+    "hint": "dhanavantu",
+    "answer": "dhanavantaṃ",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "___ manussā vihāraṃ gacchanti.",
+    "hint": "puññavantu",
+    "answer": "Puññavanto / Puññavantā",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "So ___ saddhiṃ kathesi.",
+    "hint": "buddhimantu",
+    "answer": "buddhimatā / buddhimantena",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Mayaṃ ___ vandāma.",
+    "hint": "bhagavantu",
+    "answer": "Bhagavantaṃ",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "___ puriso sabbehi pūjito hoti.",
+    "hint": "yasavantu",
+    "answer": "Yasavā",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Tumhe ___ sahāyake passatha.",
+    "hint": "balavantu",
+    "answer": "balavante",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Sā ___ puttaṃ āmantesi.",
+    "hint": "bandhumantu",
+    "answer": "bandhumato / bandhumantassa",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "Bhikkhū ___ upasaṅkamiṃsu.",
+    "hint": "satimantu",
+    "answer": "satimantaṃ / satimante",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "fill",
+    "q": "___ nagaraṃ ramaṇīyaṃ hoti.",
+    "hint": "himavantu",
+    "answer": "Himavati / Himavantamhi / Himavantasmiṃ / Himavato",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Dhanavā puriso dānaṃ deti.",
+    "answer": "Người đàn ông giàu có bố thí.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Puññavantā manussā saggaṃ gacchanti.",
+    "answer": "Những người có phước đi đến cõi trời.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhagavā dhammaṃ desesi bhikkhūnaṃ.",
+    "answer": "Đức Thế Tôn đã thuyết Pháp cho các vị tỳ-kheo.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sīlavā bhikkhu sabbehi garu hoti.",
+    "answer": "Vị tỳ-kheo có giới hạnh được mọi người tôn kính.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Paññavā puriso saccaṃ jānāti.",
+    "answer": "Người có trí tuệ biết sự thật.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Balavā rājā amaccehi parivuto ahosi.",
+    "answer": "Vị vua có quyền lực đã được các quan đại thần vây quanh.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Satimā bhikkhu appamatto viharati.",
+    "answer": "Vị tỳ-kheo có chánh niệm sống không dể duôi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Cakkhumā puriso maggaṃ passati.",
+    "answer": "Người có mắt thấy con đường.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Kulavā itthī dānaṃ adāsi.",
+    "answer": "Người phụ nữ thuộc dòng dõi cao quý đã bố thí.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhānumā loke obhāsaṃ karoti.",
+    "answer": "Mặt trời tạo ánh sáng trong thế gian.",
+    "answerSource": "Claude soạn – cần duyệt"
+   }
+  ]
+ }
+}
