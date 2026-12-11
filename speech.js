@@ -85,13 +85,17 @@ const Speech = (() => {
   const prefs = () => { try { return JSON.parse(localStorage.getItem('pali.speech')) || {}; } catch { return {}; } };
   const by = pre => voices.filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(pre));
   const best = l => l.find(v => /google|natural|online|neural|premium|enhanced/i.test(v.name)) || l[0];
+  // Kiểu đọc: vi = đọc như tiếng Việt; hi = Pāli chuẩn bằng giọng Hindi; id = giọng Indonesia đọc chữ La-tinh
+  const LANG = { vi: 'vi-VN', hi: 'hi-IN', id: 'id-ID' };
+  const voiceKey = v => v.voiceURI || v.name;
   function pickVoice() {
     if (!voices.length) load();
     const p = prefs();
-    if (p.voice) { const v = voices.find(x => x.voiceURI === p.voice); if (v) return v; }
+    if (p.voice) { const v = voices.find(x => voiceKey(x) === p.voice || x.name === p.voice); if (v) return v; }
+    if (p.mode && LANG[p.mode]) return best(by(p.mode)) || null;
     return best(by('vi')) || best(by('id')) || best(by('hi')) || best(by('it')) || null;
   }
-  const modeOf = v => !v ? 'vi' : /^vi/i.test(v.lang) ? 'vi' : /^hi/i.test(v.lang) ? 'hi' : 'latin';
+  const modeOf = v => { const m = prefs().mode; if (!v) return m === 'id' ? 'latin' : m || 'vi'; return /^vi/i.test(v.lang) ? 'vi' : /^hi/i.test(v.lang) ? 'hi' : 'latin'; };
   function textFor(text, mode) { return mode === 'vi' ? toViet(text) : mode === 'hi' ? toDeva(text) : plain(text); }
   let keepAlive;
   function say(text, opts = {}) {
@@ -99,7 +103,8 @@ const Speech = (() => {
     const ss = window.speechSynthesis;
     const v = pickVoice(), mode = modeOf(v);
     const u = new SpeechSynthesisUtterance(textFor(text, mode));
-    if (v) { u.voice = v; u.lang = v.lang; } else if (!voices.length) u.lang = 'vi-VN'; // iOS chưa nạp danh sách giọng
+    // iPhone đôi khi chưa nạp danh sách giọng: vẫn đặt ngôn ngữ để máy tự chọn giọng của ngôn ngữ đó
+    if (v) { u.voice = v; u.lang = v.lang; } else u.lang = LANG[prefs().mode] || 'vi-VN';
     u.rate = opts.rate || prefs().rate || 0.85;
     u.onend = () => { clearInterval(keepAlive); opts.onend && opts.onend(); };
     u.onerror = e => { clearInterval(keepAlive); if (e.error !== 'interrupted' && e.error !== 'canceled') opts.onerror && opts.onerror(e.error); };
@@ -110,11 +115,14 @@ const Speech = (() => {
     return true;
   }
   const available = () => 'speechSynthesis' in window;
-  const list = () => { if (!voices.length) load(); return voices.filter(v => /^(vi|id|hi|it|es)/i.test(v.lang)); };
+  const list = mode => { if (!voices.length) load(); return voices.filter(v => mode ? v.lang.toLowerCase().replace('_', '-').startsWith(mode) : /^(vi|id|hi|it|es)/i.test(v.lang)); };
+  // iPhone/Safari nạp giọng chậm và không luôn báo "voiceschanged": thử lại vài lần
+  const ready = () => new Promise(ok => { let n = 0; const t = () => { load(); if (voices.length || n++ > 20) ok(voices); else setTimeout(t, 150); }; t(); });
   const current = () => pickVoice();
   const hasHindi = () => voices.some(v => v.lang.toLowerCase().startsWith('hi'));
   const stop = () => 'speechSynthesis' in window && speechSynthesis.cancel();
-  return { toDeva, toViet, plain, say, available, list, current, hasHindi, stop, prefs };
+  const setPref = (k, v) => { const p = prefs(); if (v === '' || v == null) delete p[k]; else p[k] = v; localStorage.setItem('pali.speech', JSON.stringify(p)); };
+  return { toDeva, toViet, plain, say, available, list, ready, current, hasHindi, stop, prefs, setPref, voiceKey, LANG };
 })();
 // Bất kỳ phần tử nào có data-say="..." đều đọc được khi chạm
 document.addEventListener('click', e => {

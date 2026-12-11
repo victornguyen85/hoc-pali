@@ -434,7 +434,7 @@ function speakPractice(src) {
     <div class="muted" style="margin-top:6px">Đạt từ 80% trở lên: ${done}/${items.length}</div><div class="progress"><i style="width:${items.length ? done / items.length * 100 : 0}%"></i></div></div>
     <div class="card" id="item"></div>
     <div class="row" style="justify-content:space-between"><button class="ghost" id="prev">← Trước</button><button id="next">Tiếp →</button></div>
-    <div class="note">Cách dùng: bấm “🎤 Bắt đầu đọc”, đọc to, bấm “Đọc xong”. App ghi âm cho bạn nghe lại, rồi máy nghe bản ghi và so với cách đọc chuẩn “đọc như tiếng Việt” trong Bài 3 để chấm điểm. Lần đầu chấm, app tải bộ chấm điểm khoảng 80 MB (nên dùng Wi-Fi); sau đó chấm được cả khi không có mạng. Điểm chỉ để tự luyện.</div>`;
+    <div class="note">Cách dùng: bấm “🎤 Đọc & chấm điểm”, đọc to, rõ; đọc xong máy tự dừng và chấm ngay (cần mạng), so với cách “đọc như tiếng Việt” trong Bài 3. Nút “⏺ Ghi âm” để nghe lại giọng mình; khi không có mạng có thể chấm từ bản ghi (chậm hơn, lần đầu tải khoảng 80 MB). Điểm chỉ để tự luyện.</div>`;
   $('#src').onchange = e => { store.set('speakSrc', e.target.value); speakPractice(e.target.value); };
   const draw = () => {
     const it = items[i]; const b = store.get('best', {})[it.pali];
@@ -452,21 +452,30 @@ function speakPractice(src) {
 function settings() {
   setTitle('Giọng đọc', true); setTab('home');
   if (!Speech.available()) { view.innerHTML = '<div class="card">Trình duyệt này không hỗ trợ đọc thành tiếng. Anh/chị thử Chrome hoặc Safari bản mới.</div>'; return; }
+  const MODES = [['vi', 'Đọc như tiếng Việt', 'giọng tiếng Việt, theo cách đọc trong Bài 3 (vd. Buddhassa → “bút đát xa”)'],
+    ['hi', 'Pāli chuẩn – giọng Hindi', 'rõ âm bật hơi (bh, dh, kh), âm uốn lưỡi (ṭ, ḍ, ṇ), nguyên âm dài'],
+    ['id', 'Giọng Indonesia', 'đọc chữ La-tinh, nguyên âm gần với Pāli']];
   const draw = () => {
-    const P = Speech.prefs(), cur = Speech.current(), vs = Speech.list();
+    const P = Speech.prefs(), cur = Speech.current(), mode = P.mode || (cur ? (/^hi/i.test(cur.lang) ? 'hi' : /^id/i.test(cur.lang) ? 'id' : 'vi') : 'vi');
+    const vs = Speech.list(mode);
+    const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const help = { hi: ios ? 'iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Hindi → chọn và tải giọng (vd. Lekha).' : 'Android: Cài đặt → Ngôn ngữ → Chuyển văn bản thành giọng nói → Công cụ của Google → Cài đặt → Cài đặt dữ liệu giọng nói → tải Tiếng Hindi.',
+      id: ios ? 'iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Indonesia → tải giọng.' : 'Android: tải dữ liệu giọng nói Tiếng Indonesia trong Công cụ chuyển văn bản thành giọng nói của Google.',
+      vi: ios ? 'iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Việt.' : 'Android: tải dữ liệu giọng nói Tiếng Việt trong Công cụ chuyển văn bản thành giọng nói của Google.' };
     view.innerHTML = `<div class="card"><h2>Giọng đọc Pāli</h2>
-      <p class="muted">App dùng giọng đọc có sẵn trên máy, nên nghe được cả khi không có mạng. Pāli không có giọng đọc riêng. Mặc định app dùng <b>giọng tiếng Việt</b>, đọc theo cách “đọc như tiếng Việt” trong Bài 3 (vd. Buddhassa → “bút đát xa”). Anh/chị cũng có thể chọn giọng Indonesia (đọc chữ La-tinh) hoặc Hindi (rõ âm bật hơi, uốn lưỡi).</p>
-      <p>Đang dùng: <b>${cur ? esc(cur.name + ' (' + cur.lang + ')') : 'giọng mặc định của máy'}</b></p>
-      ${vs.length ? `<label>Chọn giọng <select id="v"><option value="">Tự chọn</option>${vs.map(v => `<option value="${esc(v.voiceURI)}" ${P.voice === v.voiceURI ? 'selected' : ''}>${esc(v.name)} – ${esc(v.lang)}</option>`).join('')}</select></label>` :
-        '<div class="note">Chưa thấy giọng tiếng Việt trên máy. Android: Cài đặt → Hệ thống → Ngôn ngữ → Chuyển văn bản thành giọng nói → chọn “Dịch vụ chuyển văn bản thành giọng nói của Google” và tải giọng Tiếng Việt. iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Việt.</div>'}
+      <p class="muted">App dùng giọng đọc có sẵn trên máy (nghe được cả khi không có mạng). Pāli không có giọng đọc riêng, nên chọn một trong ba kiểu đọc:</p>
+      ${MODES.map(([k, n, d]) => `<label class="opt-row"><input type="radio" name="m" value="${k}" ${k === mode ? 'checked' : ''}> <span><b>${n}</b><br><span class="muted">${d}</span></span></label>`).join('')}
+      <p>Đang dùng: <b>${cur ? esc(cur.name + ' (' + cur.lang + ')') : 'giọng mặc định của máy cho ' + esc(Speech.LANG[mode] || 'vi-VN')}</b></p>
+      ${vs.length > 1 ? `<label>Chọn giọng cụ thể <select id="v"><option value="">Tự chọn</option>${vs.map(v => `<option value="${esc(Speech.voiceKey(v))}" ${P.voice === Speech.voiceKey(v) ? 'selected' : ''}>${esc(v.name)} – ${esc(v.lang)}</option>`).join('')}</select></label>` : ''}
+      ${!vs.length ? `<div class="note">Chưa thấy giọng ${({ vi: 'tiếng Việt', hi: 'tiếng Hindi', id: 'tiếng Indonesia' })[mode]} trên máy. Máy sẽ thử dùng giọng mặc định của ngôn ngữ này; nếu vẫn đọc giọng khác, hãy tải giọng: ${esc(help[mode])}</div>` : ''}
       <p><label>Tốc độ: <input type="range" id="r" min="0.5" max="1.2" step="0.05" value="${P.rate || 0.8}"> <span id="rv">${P.rate || 0.8}</span></label></p>
       <div class="row"><button data-say="Namo tassa bhagavato arahato sammāsambuddhassa">🔊 Nghe thử</button><button class="ghost" data-say="Manopubbaṅgamā dhammā, manoseṭṭhā manomayā">🔊 Kệ Pháp Cú</button></div></div>
-      <div class="note">Không nghe thấy tiếng? Tăng âm lượng; trên iPhone gạt tắt chế độ im lặng (nút bên hông máy). Nên mở app bằng Chrome (Android) hoặc Safari (iPhone), không mở trong ứng dụng khác. Giọng máy chỉ để tham khảo. Cách đọc chuẩn xin nghe Ni Sư giảng trong video Bài 3 (Mẫu tự Pāli và cách phát âm).</div>`;
-    const save = (k, v) => { const P = Speech.prefs(); P[k] = v; localStorage.setItem('pali.speech', JSON.stringify(P)); };
-    if ($('#v')) $('#v').onchange = e => { save('voice', e.target.value); draw(); };
-    $('#r').oninput = e => { $('#rv').textContent = e.target.value; save('rate', +e.target.value); };
+      <div class="note">Không nghe thấy tiếng? Tăng âm lượng; trên iPhone gạt tắt chế độ im lặng. Nên mở app bằng Chrome (Android) hoặc Safari (iPhone), không mở bên trong Zalo/Facebook. Giọng máy chỉ để tham khảo; cách đọc chuẩn xin nghe Ni Sư giảng trong video Bài 3.</div>`;
+    view.querySelectorAll('input[name=m]').forEach(r => r.onchange = () => { Speech.setPref('mode', r.value); Speech.setPref('voice', ''); draw(); Speech.say('Namo tassa bhagavato arahato sammāsambuddhassa'); });
+    if ($('#v')) $('#v').onchange = e => { Speech.setPref('voice', e.target.value); draw(); };
+    $('#r').oninput = e => { $('#rv').textContent = e.target.value; Speech.setPref('rate', +e.target.value); };
   };
-  draw(); if ('speechSynthesis' in window) speechSynthesis.addEventListener('voiceschanged', () => location.hash === '#/settings' && setTimeout(draw), { once: true });
+  draw(); Speech.ready().then(() => location.hash === '#/settings' && draw());
 }
 
 /* ---------- Định tuyến ---------- */
