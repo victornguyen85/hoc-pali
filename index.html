@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Học Pāli căn bản</title>
+<meta name="claude:search" content="Ứng dụng học Cổ ngữ Pāli căn bản học kỳ 1 cho người mới. Người học xem bài giảng, lật thẻ từ vựng, tra bảng biến cách danh từ và chia động từ, luyện đọc kệ Pháp Cú và làm bài tập có chấm điểm. Giao diện thẻ màu nâu đất, dùng tốt trên điện thoại.">
+<meta name="description" content="Học Cổ ngữ Pāli căn bản theo tài liệu của NS. Hiếu Liên">
+<meta name="theme-color" content="#8a4b1f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button id="back" class="iconbtn" aria-label="Quay lại" hidden>‹</button>
+  <h1 id="title">Học Pāli</h1>
+  <span id="offline" class="pill" hidden>Ngoại tuyến</span>
+</header>
+<main id="view" tabindex="-1"></main>
+<nav class="tabs" aria-label="Mục chính">
+  <a href="#/" data-tab="home"><span>🏠</span>Bài học</a>
+  <a href="#/vocab" data-tab="vocab"><span>🃏</span>Từ vựng</a>
+  <a href="#/grammar" data-tab="grammar"><span>📐</span>Ngữ pháp</a>
+  <a href="#/read" data-tab="read"><span>📜</span>Luyện đọc</a>
+  <a href="#/practice" data-tab="practice"><span>✍️</span>Bài tập</a>
+</nav>
+<script src="speech.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

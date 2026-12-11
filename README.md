@@ -1,2 +1,26 @@
-# hoc-pali
-App hoc tieng Pali can ban
+# Học Pāli căn bản
+
+Ứng dụng web học Cổ ngữ Pāli căn bản cho người mới bắt đầu, đặc biệt là học viên Khóa 11, Khoa Phật học Từ xa (HVPGVN tại TP.HCM). Nội dung dựa theo tài liệu và bài giảng của **NS.TS.TN. Hiếu Liên**.
+
+**Dùng ngay:** https://victornguyen85.github.io/hoc-pali/
+
+## Có gì trong app (Học kỳ 1)
+- **Bài học:** 16 bài, mỗi bài có tóm tắt, video bài giảng, từ vựng, bài tập.
+- **Từ vựng:** thẻ lật, ghi nhớ từ đã thuộc.
+- **Ngữ pháp:** bảng biến cách danh từ nam tánh “a”, “i”; chia động từ thì hiện tại, tương lai; tra cứu dạng từ.
+- **Luyện đọc:** câu niệm Phật, kệ hồi hướng, kệ Pháp Cú 1–2; chạm từng từ để xem nghĩa.
+- **Bài tập:** trắc nghiệm, điền từ, dịch hai chiều, chấm điểm tự động.
+- **Nghe phát âm:** dùng giọng đọc có sẵn trên máy (Indonesia hoặc Hindi).
+
+## Cài lên điện thoại, dùng khi không có mạng
+- **Android (Chrome):** mở link trên → menu ⋮ → “Thêm vào màn hình chính” / “Cài đặt ứng dụng”.
+- **iPhone (Safari):** mở link → nút Chia sẻ → “Thêm vào MH chính”.
+
+Mở app một lần khi có mạng, sau đó dùng được khi không có mạng (trừ video).
+
+## Cấu trúc mã
+- `index.html`, `style.css`, `app.js`, `speech.js` – app, không cần build.
+- `data/hk1.json` – toàn bộ nội dung HK1; sinh ra từ `tools/make_hk1.py` (`python3 tools/make_hk1.py data/hk1.json`).
+- `sw.js` – lưu app để dùng ngoại tuyến. **Mỗi lần sửa nội dung, tăng `VERSION` trong `sw.js`.**
+
+Nội dung đang ở dạng bản nháp, chờ duyệt. Đáp án bài tập có nhãn “cần duyệt” do người soạn app làm.
