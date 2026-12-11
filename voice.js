@@ -1,7 +1,8 @@
 /* Luyện đọc: ghi âm giọng người học, nhận dạng giọng nói và chấm điểm phát âm (0–100%).
-   Cách chấm: câu Pāli được viết lại theo cách "đọc như tiếng Việt" (Speech.toViet).
-   Trình nhận dạng giọng nói tiếng Việt của máy nghe người học đọc, rồi app so từng âm tiết
-   nghe được với âm tiết mong đợi. Đây là điểm ước lượng để tự luyện, không phải điểm thi. */
+   Cách chấm: ghi âm giọng người học, rồi mô hình nhận dạng giọng nói Whisper (chạy ngay trong
+   trình duyệt, tải một lần ~80 MB, sau đó dùng được khi không có mạng) nghe bản ghi bằng tiếng Việt.
+   App so từng âm tiết nghe được với cách "đọc như tiếng Việt" của câu Pāli (Speech.toViet).
+   Đây là điểm ước lượng để tự luyện, không phải điểm thi. */
 'use strict';
 const Voice = (() => {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -59,30 +60,44 @@ const Voice = (() => {
     return { score: bestR.score, heard: bestR.heard, words: ex.words, wordScore };
   }
 
-  // Nhận dạng giọng nói để chấm điểm. Phải gọi ngay trong lúc người dùng chạm nút (iPhone bắt buộc),
-  // và KHÔNG chạy cùng lúc với ghi âm (Android/iPhone không cho hai việc cùng dùng micro).
-  function start(target, cb) {
-    let finished = false, transcripts = [], recog, timer;
-    const finish = err => {
-      if (finished) return; finished = true; clearTimeout(timer);
-      try { recog && recog.abort && recog.stop(); } catch { }
-      if (transcripts.length) cb.onDone({ ...score(target, transcripts) });
-      else cb.onDone({ score: null, error: err || 'no-speech' });
-    };
-    if (!canRecognize) { setTimeout(() => finish('unsupported')); return { stop() { } }; }
-    recog = new SR();
-    recog.lang = 'vi-VN'; recog.interimResults = true; recog.maxAlternatives = 5; recog.continuous = false;
-    recog.onstart = () => cb.onState('🎙️ Mời đọc… (đọc xong máy tự dừng)');
-    recog.onresult = e => {
-      const all = [...e.results].map(x => x[0].transcript).join(' ').trim();
-      cb.onState('Đang nghe: “' + all + '”');
-      transcripts = [all, ...[...e.results].flatMap(x => [...x].map(a => a.transcript))].filter(Boolean);
-    };
-    recog.onerror = e => finish(e.error);
-    recog.onend = () => finish();
-    try { recog.start(); } catch (e) { setTimeout(() => finish(e.name === 'InvalidStateError' ? 'busy' : e.message)); }
-    timer = setTimeout(() => { try { recog.stop(); } catch { } }, 20000);
-    return { stop: () => { try { recog.stop(); } catch { finish(); } } };
+  // Mô hình Whisper chạy trong trình duyệt (transformers.js)
+  const TJS = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1';
+  const MODEL = 'onnx-community/whisper-base';
+  let asrP = null;
+  function loadASR(onProgress) {
+    if (!asrP) asrP = (async () => {
+      const T = await import(TJS);
+      const files = {};
+      return T.pipeline('automatic-speech-recognition', MODEL, { dtype: 'q8', device: 'wasm',
+        progress_callback: e => { if (e.status === 'progress' && e.total) { files[e.file] = [e.loaded, e.total];
+          const v = Object.values(files), l = v.reduce((a, x) => a + x[0], 0), t = v.reduce((a, x) => a + x[1], 0);
+          onProgress && onProgress(Math.round(l / 1048576), Math.round(t / 1048576)); } } });
+    })().catch(e => { asrP = null; throw e; });
+    return asrP;
+  }
+  async function toPCM16k(blob) {
+    const AC = window.AudioContext || window.webkitAudioContext, ac = new AC();
+    const ab = await blob.arrayBuffer();
+    const buf = await new Promise((ok, bad) => { const p = ac.decodeAudioData(ab, ok, bad); if (p && p.then) p.then(ok, bad); });
+    ac.close && ac.close();
+    const len = Math.ceil(buf.duration * 16000);
+    const off = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, len, 16000);
+    const src = off.createBufferSource(); src.buffer = buf; src.connect(off.destination); src.start();
+    const out = await off.startRendering();
+    return out.getChannelData(0);
+  }
+  // Chấm điểm từ bản ghi âm
+  async function scoreAudio(target, blob, onState) {
+    onState('Đang chuẩn bị bộ chấm điểm…');
+    const asr = await loadASR((l, t) => onState(`Lần đầu dùng: đang tải bộ chấm điểm ${l}/${t} MB (chỉ tải một lần)…`));
+    onState('Đang nghe bản ghi và chấm điểm…');
+    const pcm = await toPCM16k(blob);
+    let peak = 0; for (let i = 0; i < pcm.length; i++) peak = Math.max(peak, Math.abs(pcm[i]));
+    if (pcm.length < 16000 * 0.3 || peak < 0.02) return { score: null, error: 'no-speech' };
+    const r = await asr(pcm, { language: 'vietnamese', task: 'transcribe' });
+    const heard = (r.text || '').replace(/[*\[\]()♪]/g, ' ').trim();
+    if (!heard) return { score: null, error: 'no-speech' };
+    return score(target, [heard]);
   }
   // Ghi âm riêng để người học nghe lại giọng mình
   async function record(cb) {
@@ -93,63 +108,51 @@ const Voice = (() => {
     const mt = window.MediaRecorder.isTypeSupported ? types.find(t => MediaRecorder.isTypeSupported(t)) : undefined;
     const rec = new MediaRecorder(stream, mt ? { mimeType: mt } : undefined), chunks = [];
     rec.ondataavailable = e => e.data && e.data.size && chunks.push(e.data);
-    rec.onstop = () => { stream.getTracks().forEach(t => t.stop()); cb.onDone({ audioUrl: URL.createObjectURL(new Blob(chunks, { type: rec.mimeType || mt || 'audio/mp4' })) }); };
+    rec.onstop = () => { stream.getTracks().forEach(t => t.stop()); const blob = new Blob(chunks, { type: rec.mimeType || mt || 'audio/mp4' }); cb.onDone({ blob, audioUrl: URL.createObjectURL(blob) }); };
     rec.start();
     const t = setTimeout(() => rec.state !== 'inactive' && rec.stop(), 30000);
     return { stop: () => { clearTimeout(t); rec.state !== 'inactive' && rec.stop(); } };
   }
-  return { canRecognize, canRecord, start, record, score, expected };
+  return { canRecognize, canRecord, record, scoreAudio, loadASR, score, expected };
 })();
 
-/* Bảng luyện đọc dùng chung: chấm điểm, ghi âm nghe lại, nghe mẫu */
+/* Bảng luyện đọc dùng chung: tự đọc (ghi âm) → nghe lại → chấm điểm; nghe mẫu */
 function micPanel(target, onScore) {
   const box = document.createElement('div'); box.className = 'mic';
   const esc2 = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  box.innerHTML = `<div class="row">
-      ${Voice.canRecognize ? '<button class="rec">🎤 Đọc & chấm điểm</button>' : ''}
-      ${Voice.canRecord ? '<button class="ghost tape">🎙️ Ghi âm nghe lại</button>' : ''}
-      <button class="ghost model" data-say="${esc2(target)}">🔊 Nghe mẫu</button></div>
-    ${Voice.canRecognize ? '' : `<div class="note">${ios && standalone ? 'Trên iPhone, phần chấm điểm chỉ chạy khi mở bằng Safari (không chạy trong app đã cài ra màn hình chính). Hãy mở link trong Safari.' : 'Trình duyệt này chưa hỗ trợ chấm điểm phát âm. Hãy dùng Chrome (Android) hoặc Safari (iPhone).'}</div>`}
-    <div class="state muted"></div><div class="result"></div><div class="tapeout"></div>`;
-  const state = box.querySelector('.state'), result = box.querySelector('.result');
-  const btn = box.querySelector('.rec'), tape = box.querySelector('.tape');
-  let session = null, rsess = null;
+  if (!Voice.canRecord) { box.innerHTML = `<div class="note">Trình duyệt này không ghi âm được. Hãy dùng Chrome (Android) hoặc Safari (iPhone).</div><button class="ghost" data-say="${esc2(target)}">🔊 Nghe mẫu</button>`; return box; }
+  box.innerHTML = `<div class="row"><button class="rec">🎤 Bắt đầu đọc</button><button class="ghost model" data-say="${esc2(target)}">🔊 Nghe mẫu</button></div>
+    <div class="state muted"></div><div class="tapeout"></div><div class="result"></div>`;
+  const state = box.querySelector('.state'), result = box.querySelector('.result'), btn = box.querySelector('.rec');
   const MSG = {
-    'not-allowed': 'Chưa được phép dùng micro hoặc nhận dạng giọng nói. Android: chạm biểu tượng ổ khóa cạnh địa chỉ trang → Quyền → Micro → Cho phép. iPhone: Cài đặt → Safari → Micro → Cho phép; và Cài đặt → Quyền riêng tư → Nhận dạng giọng nói → bật cho Safari.',
-    'service-not-allowed': 'Máy chưa bật nhận dạng giọng nói. iPhone: Cài đặt → Cài đặt chung → Bàn phím → bật “Đọc chính tả”, và bật Siri. Android: cài/ cập nhật ứng dụng Google.',
-    'no-speech': 'Máy chưa nghe được tiếng. Bấm nút rồi đọc ngay, to và rõ, gần micro.',
-    'audio-capture': 'Không mở được micro. Hãy đóng các ứng dụng khác đang dùng micro rồi thử lại.',
-    network: 'Phần chấm điểm cần có mạng (máy dùng dịch vụ nhận dạng giọng nói trực tuyến).',
-    'language-not-supported': 'Máy chưa hỗ trợ nhận dạng tiếng Việt. Android: mở ứng dụng Google → Cài đặt → Giọng nói → Ngôn ngữ → thêm Tiếng Việt.',
-    busy: 'Micro đang bận, đợi 1 giây rồi bấm lại.', aborted: 'Đã dừng.'
+    'not-allowed': 'Chưa được phép dùng micro. Android: chạm biểu tượng bên trái địa chỉ trang → Quyền → Micro → Cho phép. iPhone: Cài đặt → Safari → Micro → Cho phép.',
+    'no-speech': 'Bản ghi gần như không có tiếng. Hãy đọc to, rõ, gần micro rồi thử lại.',
   };
-  if (btn) btn.onclick = () => {
-    if (session) { session.stop(); return; }
-    if (rsess) { rsess.stop(); rsess = null; }
-    Speech.stop(); result.innerHTML = ''; btn.textContent = '■ Dừng'; btn.classList.add('on'); state.textContent = 'Đang mở micro…';
-    session = Voice.start(target, {   // gọi ngay trong lúc chạm nút
-      onState: t => state.textContent = t,
-      onDone: r => {
-        session = null; btn.textContent = '🎤 Đọc lại'; btn.classList.remove('on'); state.textContent = '';
-        if (r.score !== null && r.score !== undefined) {
-          const cls = r.score >= 80 ? 'ok' : r.score >= 50 ? 'mid' : 'bad';
-          result.innerHTML = `<div class="score ${cls}">${r.score}%</div><div class="pali verse">${r.words.map((w, i) => `<span class="w ${r.wordScore[i] >= .8 ? 'ok' : r.wordScore[i] >= .5 ? 'mid' : 'bad'}">${esc2(w)}</span>`).join(' ')}</div>
-            <div class="muted">Máy nghe được: “${esc2(r.heard)}”</div>
-            <div class="muted">${r.score >= 80 ? 'Rất tốt!' : r.score >= 50 ? 'Khá. Nghe mẫu rồi đọc lại các từ màu cam, đỏ.' : 'Hãy nghe mẫu, đọc chậm và rõ từng âm tiết.'}</div>`;
-          onScore && onScore(r.score);
-        } else result.innerHTML = `<div class="note">${MSG[r.error] || 'Không chấm được (' + esc2(r.error) + '). Thử lại nhé.'}</div>`;
+  let rs = null, busy = false;
+  btn.onclick = async () => {
+    if (busy) return;
+    if (rs) { rs.stop(); rs = null; return; }
+    Speech.stop(); result.innerHTML = ''; box.querySelector('.tapeout').innerHTML = '';
+    btn.textContent = '■ Đọc xong'; btn.classList.add('on'); state.textContent = '🎙️ Đang ghi âm… đọc xong bấm “Đọc xong”.';
+    rs = await Voice.record({ onDone: async r => {
+      rs = null; btn.classList.remove('on');
+      if (!r.audioUrl) { btn.textContent = '🎤 Đọc lại'; state.textContent = ''; result.innerHTML = `<div class="note">${MSG[r.error] || 'Không ghi âm được (' + esc2(r.error) + ').'}</div>`; return; }
+      box.querySelector('.tapeout').innerHTML = `<div class="row" style="margin-top:6px"><span class="muted">Giọng của bạn:</span><audio controls playsinline src="${r.audioUrl}"></audio></div>`;
+      busy = true; btn.disabled = true; btn.textContent = '⏳ Đang chấm…';
+      try {
+        const sc = await Voice.scoreAudio(target, r.blob, t => state.textContent = t);
+        if (sc.score === null) result.innerHTML = `<div class="note">${MSG[sc.error] || esc2(sc.error)}</div>`;
+        else {
+          const cls = sc.score >= 80 ? 'ok' : sc.score >= 50 ? 'mid' : 'bad';
+          result.innerHTML = `<div class="score ${cls}">${sc.score}%</div><div class="pali verse">${sc.words.map((w, i) => `<span class="w ${sc.wordScore[i] >= .8 ? 'ok' : sc.wordScore[i] >= .5 ? 'mid' : 'bad'}">${esc2(w)}</span>`).join(' ')}</div>
+            <div class="muted">Máy nghe được: “${esc2(sc.heard)}”</div>
+            <div class="muted">${sc.score >= 80 ? 'Rất tốt!' : sc.score >= 50 ? 'Khá. Nghe mẫu rồi đọc lại các từ màu cam, đỏ.' : 'Hãy nghe mẫu, đọc chậm và rõ từng âm tiết.'}</div>`;
+          onScore && onScore(sc.score);
+        }
+      } catch (e) {
+        result.innerHTML = `<div class="note">Chưa chấm được: ${esc2(e.message || e)}. Lần đầu dùng cần có mạng để tải bộ chấm điểm.</div>`;
       }
-    });
-  };
-  if (tape) tape.onclick = async () => {
-    if (rsess) { rsess.stop(); rsess = null; return; }
-    if (session) { session.stop(); }
-    Speech.stop(); tape.textContent = '■ Dừng ghi'; tape.classList.add('on'); state.textContent = '🎙️ Đang ghi âm… đọc xong bấm “Dừng ghi”.';
-    rsess = await Voice.record({ onDone: r => {
-      rsess = null; tape.textContent = '🎙️ Ghi âm nghe lại'; tape.classList.remove('on'); state.textContent = '';
-      box.querySelector('.tapeout').innerHTML = r.audioUrl ? `<div class="row" style="margin-top:6px"><span class="muted">Giọng của bạn:</span><audio controls playsinline src="${r.audioUrl}"></audio></div>` : `<div class="note">${MSG[r.error] || 'Không ghi âm được (' + esc2(r.error) + ').'}</div>`;
+      busy = false; btn.disabled = false; btn.textContent = '🎤 Đọc lại'; state.textContent = '';
     } });
   };
   return box;

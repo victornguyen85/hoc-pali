@@ -372,7 +372,7 @@ function speakPractice(src) {
     <div class="muted" style="margin-top:6px">Đạt từ 80% trở lên: ${done}/${items.length}</div><div class="progress"><i style="width:${items.length ? done / items.length * 100 : 0}%"></i></div></div>
     <div class="card" id="item"></div>
     <div class="row" style="justify-content:space-between"><button class="ghost" id="prev">← Trước</button><button id="next">Tiếp →</button></div>
-    <div class="note">Cách chấm: máy nghe giọng đọc của bạn (nhận dạng giọng nói tiếng Việt) rồi so với cách đọc chuẩn “đọc như tiếng Việt” trong Bài 3. Điểm chỉ để tự luyện. Lần đầu dùng, trình duyệt sẽ hỏi quyền dùng micro. Trên nhiều máy, chấm điểm cần có mạng.</div>`;
+    <div class="note">Cách dùng: bấm “🎤 Bắt đầu đọc”, đọc to, bấm “Đọc xong”. App ghi âm cho bạn nghe lại, rồi máy nghe bản ghi và so với cách đọc chuẩn “đọc như tiếng Việt” trong Bài 3 để chấm điểm. Lần đầu chấm, app tải bộ chấm điểm khoảng 80 MB (nên dùng Wi-Fi); sau đó chấm được cả khi không có mạng. Điểm chỉ để tự luyện.</div>`;
   $('#src').onchange = e => { store.set('speakSrc', e.target.value); speakPractice(e.target.value); };
   const draw = () => {
     const it = items[i]; const b = store.get('best', {})[it.pali];
