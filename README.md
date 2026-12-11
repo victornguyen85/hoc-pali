@@ -10,6 +10,7 @@
 - **Ngữ pháp:** bảng biến cách danh từ nam tánh “a”, “i”; chia động từ thì hiện tại, tương lai; tra cứu dạng từ.
 - **Luyện đọc:** câu niệm Phật, kệ hồi hướng, kệ Pháp Cú 1–2; chạm từng từ để xem nghĩa.
 - **Bài tập:** trắc nghiệm, điền từ, dịch hai chiều, chấm điểm tự động.
+- **Luyện đọc thành tiếng:** người học tự đọc, app ghi âm để nghe lại và chấm điểm phát âm (0–100%) bằng nhận dạng giọng nói tiếng Việt của máy (Chrome Android, Safari iPhone; thường cần mạng).
 - **Nghe phát âm:** dùng giọng đọc có sẵn trên máy (mặc định tiếng Việt; có thể chọn Indonesia hoặc Hindi).
 
 ## Cài lên điện thoại, dùng khi không có mạng

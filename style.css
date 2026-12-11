@@ -62,3 +62,9 @@ th{color:var(--muted);font-weight:600;font-size:.82rem}
 .verse.playing{background:color-mix(in srgb,var(--accent2) 18%,transparent);border-radius:8px}
 td .speak{padding:0 4px 0 0}
 .toast{position:fixed;left:12px;right:12px;bottom:84px;z-index:9;background:#2b2118;color:#fff;padding:12px 14px;border-radius:12px;font-size:.92rem;box-shadow:0 4px 18px rgba(0,0,0,.3)}
+.mic{border:1px dashed var(--accent2);border-radius:12px;padding:10px;margin:6px 0 12px;font-family:system-ui,sans-serif;font-size:1rem}
+.mic .rec.on{background:var(--bad);border-color:var(--bad)}
+.mic .score{font-size:2.4rem;font-weight:700;margin:4px 0}
+.score.ok,.w.ok{color:var(--ok)}.score.mid,.w.mid{color:#d98a00}.score.bad,.w.bad{color:var(--bad)}
+.mic audio{height:36px;max-width:100%}
+.micbtn{font-size:1.1rem}

@@ -88,7 +88,7 @@ function home() {
       <div class="muted">Theo tài liệu của ${esc(D.meta.author)} · Khoa Phật học Từ xa, HVPGVN tại TP.HCM</div>
       <div class="note">Bản thử nghiệm: nội dung đang chờ duyệt. Đáp án có nhãn “cần duyệt” do người soạn app tự làm.</div>
     </div>
-    <div class="row" style="margin-bottom:12px"><a class="btn" href="#/alphabet">🔤 Mẫu tự & phát âm</a><a class="btn ghost" href="#/vocab">🃏 Ôn từ vựng</a><a class="btn ghost" href="#/settings">🔊 Giọng đọc</a></div>
+    <div class="row" style="margin-bottom:12px"><a class="btn" href="#/alphabet">🔤 Mẫu tự & phát âm</a><a class="btn ghost" href="#/vocab">🃏 Ôn từ vựng</a><a class="btn ghost" href="#/speak">🎤 Luyện đọc & chấm điểm</a><a class="btn ghost" href="#/settings">🔊 Giọng đọc</a></div>
     ${D.lessons.map(l => `<a class="card" href="#/lesson/${l.id}"><div class="row"><span class="num">${esc(l.id === '4b' ? '4' : l.id)}</span><div style="flex:1"><b>${esc(l.title)}</b>
       ${done[l.id] ? '<div class="muted ok">✓ Đã làm bài tập</div>' : ''}</div></div></a>`).join('')}`;
 }
@@ -151,14 +151,15 @@ function vocab(filter) {
     <div class="muted" style="margin-top:6px">Đã thuộc ${known}/${deck.length} từ</div><div class="progress"><i style="width:${deck.length ? known / deck.length * 100 : 0}%"></i></div></div>
     <div class="flash" id="card"><div class="inner"><div class="face front"></div><div class="face back"></div></div></div>
     <div class="row" style="justify-content:center"><button class="ghost" id="no">Chưa nhớ</button><button id="yes">Đã nhớ ✓</button></div>
-    <p class="muted" style="text-align:center">Chạm vào thẻ để lật · <button class="ghost" id="say">🔊 Nghe</button> <label><input type="checkbox" id="auto" ${store.get('autoSay', false) ? 'checked' : ''}> tự đọc</label></p>`;
+    <div id="micbox"></div><p class="muted" style="text-align:center">Chạm vào thẻ để lật · <button class="ghost" id="say">🔊 Nghe</button> <button class="ghost" id="mic">🎤 Tự đọc</button> <label><input type="checkbox" id="auto" ${store.get('autoSay', false) ? 'checked' : ''}> tự đọc</label></p>`;
   $('#say').onclick = () => deck.length && Speech.say(deck[i % deck.length].pali);
+  $('#mic').onclick = () => { const m = $('#micbox'); if (m.firstChild) return m.innerHTML = ''; const w = deck[i % deck.length]; m.append(micPanel(w.pali, sc => saveBest(w.pali, sc))); };
   $('#auto').onchange = e => store.set('autoSay', e.target.checked);
   $('#f').onchange = e => { store.set('vocabFilter', e.target.value); filter ? location.hash = '#/vocab' : vocab(); };
   $('#rev').onchange = e => { store.set('vocabReverse', e.target.checked); vocab(filter); };
   const card = $('#card');
   const show = () => {
-    card.classList.remove('flip');
+    card.classList.remove('flip'); if ($('#micbox')) $('#micbox').innerHTML = '';
     if (!deck.length) return;
     const w = deck[i % deck.length];
     if (store.get('autoSay', false) && !reverse) Speech.say(w.pali);
@@ -226,9 +227,11 @@ function analyze() {
 }
 
 /* ---------- Luyện đọc ---------- */
+const saveBest = (text, sc) => { const b = store.get('best', {}); if (!(b[text] >= sc)) { b[text] = sc; store.set('best', b); } };
 function readList() {
   setTitle('Luyện đọc'); setTab('read');
   view.innerHTML = D.texts.map(t => `<a class="card" href="#/read/${t.id}"><b>${esc(t.title)}</b><div class="pali muted">${esc(t.lines[0].pali)}</div></a>`).join('') +
+    `<a class="card" href="#/speak"><b>🎤 Luyện đọc thành tiếng & chấm điểm</b><div class="muted">Tự đọc từ, câu, bài kệ; app ghi âm và chấm điểm phát âm</div></a>` +
     `<a class="card" href="#/read/sentences"><b>Câu ví dụ trong các bài (${D.sentences.length})</b><div class="muted">Đọc câu, chạm vào từng từ để phân tích</div></a>`;
 }
 function wordsHtml(line) {
@@ -243,13 +246,18 @@ function readText(id) {
   view.innerHTML = `<div class="card"><div class="row"><label class="muted"><input type="checkbox" id="h" ${hide ? 'checked' : ''}> Ẩn nghĩa tiếng Việt (tự dịch trước)</label></div>
     <div class="gloss note" id="g">Chạm vào một từ Pāli để nghe, xem nghĩa và phân tích.</div>
     <div class="row"><button id="all">▶ Nghe cả bài</button><button class="ghost" id="stop">■ Dừng</button></div></div>
-    <div class="card">${t.lines.map((l, n) => `<p class="pali verse" data-n="${n}">${sp(l.pali)} ${wordsHtml(l.pali)}</p><p class="vi" ${hide ? 'style="filter:blur(5px)"' : ''} onclick="this.style.filter=''">${esc(l.vi)}</p>`).join('')}
+    <div class="card">${t.lines.map((l, n) => `<p class="pali verse" data-n="${n}">${sp(l.pali)}<button type="button" class="speak micbtn" data-line="${n}" aria-label="Tự đọc và chấm điểm">🎤</button> ${wordsHtml(l.pali)}</p><p class="vi" ${hide ? 'style="filter:blur(5px)"' : ''} onclick="this.style.filter=''">${esc(l.vi)}</p>`).join('')}
     ${t.poem ? `<div class="note">${esc(t.poem).replace(/ \/ /g, '<br>')}</div>` : ''}${t.credit ? `<div class="muted">(${esc(t.credit)})</div>` : ''}</div>`;
   $('#h').onchange = e => { store.set('hideVi', e.target.checked); readText(id); };
   const lines = [...view.querySelectorAll('.verse')];
   const playFrom = n => { lines.forEach(x => x.classList.remove('playing')); if (n >= t.lines.length) return; lines[n].classList.add('playing');
     Speech.say(t.lines[n].pali, { onend: () => setTimeout(() => lines[n].classList.contains('playing') && playFrom(n + 1), 400) }); };
   $('#all').onclick = () => playFrom(0);
+  view.querySelectorAll('.micbtn').forEach(b => b.onclick = () => {
+    const p = b.closest('.verse'), nx = p.nextElementSibling;
+    if (nx && nx.classList.contains('mic')) return nx.remove();
+    const n = +b.dataset.line; p.after(micPanel(t.lines[n].pali, sc => saveBest(t.lines[n].pali, sc)));
+  });
   $('#stop').onclick = () => { lines.forEach(x => x.classList.remove('playing')); Speech.stop(); };
   view.querySelectorAll('.word').forEach(s => s.onclick = () => {
     view.querySelectorAll('.word.sel').forEach(x => x.classList.remove('sel')); s.classList.add('sel');
@@ -349,6 +357,35 @@ function practice(set) {
   next();
 }
 
+/* ---------- Luyện đọc thành tiếng ---------- */
+function speakPractice(src) {
+  setTitle('Luyện đọc thành tiếng', true); setTab('read');
+  const sources = [['texts', 'Bài kệ & câu tụng'], ['sentences', 'Câu ví dụ'], ...[...new Set(D.vocab.map(w => String(w.lesson)))].map(l => ['vocab-' + l, 'Từ vựng ' + lessonLabel(l)])];
+  src = src || store.get('speakSrc', 'texts');
+  const items = src === 'texts' ? D.texts.flatMap(t => t.lines.map(l => ({ pali: l.pali, vi: l.vi, from: t.title }))) :
+    src === 'sentences' ? D.sentences.map(x => ({ pali: x.pali, vi: x.vi, from: lessonLabel(String(x.lesson)) })) :
+    D.vocab.filter(w => 'vocab-' + w.lesson === src).map(w => ({ pali: w.pali, vi: w.vi, from: lessonLabel(String(w.lesson)) }));
+  let i = 0;
+  const best = store.get('best', {});
+  const done = items.filter(x => best[x.pali] >= 80).length;
+  view.innerHTML = `<div class="card"><div class="row"><select id="src">${sources.map(([k, n]) => `<option value="${k}" ${k === src ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select></div>
+    <div class="muted" style="margin-top:6px">Đạt từ 80% trở lên: ${done}/${items.length}</div><div class="progress"><i style="width:${items.length ? done / items.length * 100 : 0}%"></i></div></div>
+    <div class="card" id="item"></div>
+    <div class="row" style="justify-content:space-between"><button class="ghost" id="prev">← Trước</button><button id="next">Tiếp →</button></div>
+    <div class="note">Cách chấm: máy nghe giọng đọc của bạn (nhận dạng giọng nói tiếng Việt) rồi so với cách đọc chuẩn “đọc như tiếng Việt” trong Bài 3. Điểm chỉ để tự luyện. Lần đầu dùng, trình duyệt sẽ hỏi quyền dùng micro. Trên nhiều máy, chấm điểm cần có mạng.</div>`;
+  $('#src').onchange = e => { store.set('speakSrc', e.target.value); speakPractice(e.target.value); };
+  const draw = () => {
+    const it = items[i]; const b = store.get('best', {})[it.pali];
+    $('#item').innerHTML = `<div class="muted">${i + 1}/${items.length} · ${esc(it.from)}${b !== undefined ? ` · điểm cao nhất: <b>${b}%</b>` : ''}</div>
+      <p class="pali" style="font-size:1.5rem;margin:.4em 0">${esc(it.pali)}</p><p class="vi">${esc(it.vi)}</p>
+      <p class="muted">Cách đọc: <i>${esc(Speech.toViet(it.pali))}</i></p>`;
+    $('#item').append(micPanel(it.pali, sc => saveBest(it.pali, sc)));
+  };
+  $('#prev').onclick = () => { i = (i - 1 + items.length) % items.length; draw(); };
+  $('#next').onclick = () => { i = (i + 1) % items.length; draw(); };
+  draw();
+}
+
 /* ---------- Giọng đọc ---------- */
 function settings() {
   setTitle('Giọng đọc', true); setTab('home');
@@ -382,6 +419,7 @@ function route() {
     case 'grammar': return h[1] === 'decl' ? declTable(h[2]) : h[1] === 'conj' ? conjTable(h[2]) : grammar();
     case 'analyze': return analyze();
     case 'settings': return settings();
+    case 'speak': return speakPractice(h[1]);
     case 'read': return h[1] ? readText(h[1]) : readList();
     case 'practice': return h[1] ? practice(decodeURIComponent(h[1])) : practiceList();
     default: return home();
