@@ -6,6 +6,7 @@
 
 ## Có gì trong app (Học kỳ 1, 2, 3)
 
+- Ôn tập mỗi ngày (lặp lại ngắt quãng, chuỗi ngày học), Sổ câu sai, Thi thử cuối kỳ (30 câu/30 phút), Phân tích câu, Tiến độ học, In bảng từ vựng/biến cách ra PDF (`study.js`).
 - Chọn học kỳ ở đầu trang Bài học. HK1, HK2 đủ 16 bài; HK3 đang cập nhật theo tiến độ lớp.
 - **Bài học:** 16 bài, mỗi bài có tóm tắt, video bài giảng, từ vựng, bài tập.
 - **Từ vựng:** thẻ lật, ghi nhớ từ đã thuộc.

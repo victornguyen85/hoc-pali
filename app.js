@@ -123,7 +123,9 @@ function home() {
       <div class="muted">Theo tài liệu của ${esc(D.meta.author)} · Khoa Phật học Từ xa, HVPGVN tại TP.HCM</div>
       <div class="note">${SEM === 'hk3' ? 'Học kỳ 3 đang học: app sẽ thêm bài mới khi có tài liệu. ' : ''}Bản thử nghiệm: nội dung đang chờ duyệt. Đáp án có nhãn “cần duyệt” do người soạn app tự làm.</div>
     </div>
+    ${typeof Study !== 'undefined' ? Study.homeCard() : ''}
     <div class="row" style="margin-bottom:12px"><a class="btn" href="#/alphabet">🔤 Mẫu tự & phát âm</a><a class="btn ghost" href="#/vocab">🃏 Ôn từ vựng</a><a class="btn ghost" href="#/speak">🎤 Luyện đọc & chấm điểm</a><a class="btn ghost" href="#/settings">🔊 Giọng đọc</a></div>
+    <div class="tools"><a class="btn ghost" href="#/mistakes">📕 Sổ câu sai</a><a class="btn ghost" href="#/exam">📝 Thi thử</a><a class="btn ghost" href="#/parse">🧩 Phân tích câu</a><a class="btn ghost" href="#/progress">📊 Tiến độ</a><a class="btn ghost" href="#/print">🖨 In bảng</a></div>
     ${D.lessons.map(l => `<a class="card" href="#/lesson/${l.id}"><div class="row"><span class="num">${esc(l.id === '4b' ? '4' : l.id)}</span><div style="flex:1"><b>${esc(l.title)}</b>
       ${done[doneKey(l.id)] ? '<div class="muted ok">✓ Đã làm bài tập</div>' : ''}</div></div></a>`).join('')}`;
   view.querySelectorAll('[data-sem]').forEach(b => b.onclick = () => { setSem(b.dataset.sem); home(); });
@@ -219,7 +221,7 @@ function grammar() {
     ${Object.entries(G.declensions).map(([k, d]) => `<a class="card" href="#/grammar/decl/${k}"><b>📐 Biến cách: ${esc(d.title)}</b><div class="muted">${esc(semName(d.semester))} · mẫu: ${esc(d.model)} (${esc(d.modelVi)})</div></a>`).join('')}
     ${Object.keys(TENSES).filter(t => G.conjugation[t]).map(t => `<a class="card" href="#/grammar/conj/${t}"><b>📐 Chia động từ: ${esc(G.conjugation[t].title)}</b><div class="muted">${esc(semName(G.conjugation[t].semester))}</div></a>`).join('')}
     ${SEMS.filter(x => ALL[x.id].lessons.some(l => l.tables && l.tables.length)).map(x => `<div class="card"><h3>Bảng tóm tắt – ${esc(x.name)}</h3>${ALL[x.id].lessons.filter(l => l.tables && l.tables.length).map(l => `<p><a href="#/sem/${x.id}/${l.id}">${esc(lessonLabel(String(l.id)))}: ${esc(l.title)}</a></p>`).join('')}</div>`).join('')}
-    <div class="card"><h3>Luyện tập</h3><div class="row"><a class="btn" href="#/practice/decl">Điền biến cách</a><a class="btn" href="#/practice/conj">Chia động từ</a><a class="btn ghost" href="#/analyze">🔎 Tra & phân tích từ</a></div></div>`;
+    <div class="card"><h3>Luyện tập</h3><div class="row"><a class="btn" href="#/practice/decl">Điền biến cách</a><a class="btn" href="#/practice/conj">Chia động từ</a><a class="btn ghost" href="#/analyze">🔎 Tra & phân tích từ</a><a class="btn ghost" href="#/parse">🧩 Phân tích câu</a><a class="btn ghost" href="#/print">🖨 In bảng ra PDF</a></div></div>`;
 }
 function declTable(key) {
   const d = D.declensions[key]; if (!d) return grammar();
@@ -273,6 +275,7 @@ function readList() {
   setTitle('Luyện đọc'); setTab('read');
   view.innerHTML = G.texts.map(t => `<a class="card" href="#/read/${t.id}"><b>${esc(t.title)}</b><div class="pali muted">${esc(t.lines[0].pali)}</div></a>`).join('') +
     `<a class="card" href="#/speak"><b>🎤 Luyện đọc thành tiếng & chấm điểm</b><div class="muted">Tự đọc từ, câu, bài kệ; app ghi âm và chấm điểm phát âm</div></a>` +
+    `<a class="card" href="#/parse"><b>🧩 Phân tích câu</b><div class="muted">Chọn cách, số, ngôi cho từng từ trong câu, app kiểm tra</div></a>` +
     `<a class="card" href="#/read/sentences"><b>Câu ví dụ – ${esc(semName(SEM))} (${D.sentences.length})</b><div class="muted">Đọc câu, chạm vào từng từ để phân tích</div></a>`;
 }
 function wordsHtml(line) {
@@ -313,6 +316,7 @@ function practiceList() {
   const done = store.get('done', {});
   view.innerHTML = `<div class="card"><h3>Luyện theo kỹ năng</h3><div class="row">
       <a class="btn" href="#/practice/vocab-all">Trắc nghiệm từ vựng</a><a class="btn" href="#/practice/decl">Điền biến cách</a><a class="btn" href="#/practice/conj">Chia động từ</a></div>
+      <div class="row" style="margin-top:8px"><a class="btn" href="#/review">📅 Ôn tập hôm nay</a><a class="btn ghost" href="#/exam">📝 Thi thử cuối kỳ</a><a class="btn ghost" href="#/mistakes">📕 Sổ câu sai</a><a class="btn ghost" href="#/parse">🧩 Phân tích câu</a></div>
       <div class="muted" style="margin-top:6px">Theo ${esc(semName(SEM))} (đổi học kỳ ở trang Bài học)</div></div>
     ${Object.entries(D.exercises).map(([k, v]) => `<a class="card" href="#/practice/${k}"><b>${esc(lessonLabel(k))}: ${esc(lessonTitle(k))}</b><div class="muted">${v.length} câu ${done[doneKey(k)] ? `· <span class="ok">lần gần nhất ${done[doneKey(k)]}</span>` : ''}</div></a>`).join('')}`;
 }
@@ -349,27 +353,39 @@ function makeGenerated(kind) {
   }
   return out;
 }
-function practice(set) {
-  const gen = !D.exercises[set];
-  const items = gen ? makeGenerated(set) : D.exercises[set];
-  if (!items || !items.length) return practiceList();
-  setTitle(gen ? 'Luyện tập' : lessonLabel(set) + ' – Bài tập', true); setTab('practice');
-  let i = 0, score = 0;
+function practice(set, o = {}) {
+  const gen = !o.items && !D.exercises[set];
+  const items = o.items || (gen ? makeGenerated(set) : D.exercises[set]);
+  if (!items || !items.length) return o.empty ? o.empty() : practiceList();
+  setTitle(o.title || (gen ? 'Luyện tập' : lessonLabel(set) + ' – Bài tập'), true); setTab(o.tab || 'practice');
+  let i = 0, score = 0, timer = null;
+  const hash0 = location.hash, end = o.limit ? Date.now() + o.limit * 1000 : 0;
+  const mark = (it, ok) => { if (typeof Study !== 'undefined') Study.answered(it, ok); };
+  const fmt = ms => { const t = Math.max(0, Math.round(ms / 1000)); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
+  if (end) timer = setInterval(() => {
+    if (location.hash !== hash0) return clearInterval(timer);
+    const el = $('#timer'); if (el) el.textContent = '⏱ ' + fmt(end - Date.now());
+    if (Date.now() >= end) { clearInterval(timer); i = items.length; next(); }
+  }, 1000);
   const next = () => {
     if (i >= items.length) {
-      if (!gen) { const d = store.get('done', {}); d[doneKey(set)] = `${score}/${items.length}`; store.set('done', d); }
-      view.innerHTML = `<div class="card" style="text-align:center"><h2>Hoàn thành!</h2><div class="big">${score}/${items.length}</div><p class="muted">câu đúng</p>
+      clearInterval(timer);
+      if (!gen && !o.items) { const d = store.get('done', {}); d[doneKey(set)] = `${score}/${items.length}`; store.set('done', d); }
+      if (typeof Study !== 'undefined') Study.markDay();
+      const extra = o.onDone ? o.onDone(score, items.length) || '' : '';
+      view.innerHTML = `<div class="card" style="text-align:center"><h2>Hoàn thành!</h2><div class="big">${score}/${items.length}</div><p class="muted">câu đúng</p>${extra}
         <div class="row" style="justify-content:center"><button id="again">Làm lại</button><a class="btn ghost" href="#/practice">Bài tập khác</a></div></div>`;
-      $('#again').onclick = () => practice(set); return;
+      $('#again').onclick = () => o.again ? o.again() : practice(set, o); return;
     }
     const it = items[i];
-    const head = `<div class="muted">Câu ${i + 1}/${items.length} · đúng ${score}${it.answerSource && it.answerSource.includes('cần duyệt') ? ' · <span class="tag">đáp án cần duyệt</span>' : ''}</div><div class="progress"><i style="width:${i / items.length * 100}%"></i></div>`;
+    const head = `<div class="muted">${end ? `<b id="timer">⏱ ${fmt(end - Date.now())}</b> · ` : ''}Câu ${i + 1}/${items.length} · đúng ${score}${it.answerSource && it.answerSource.includes('cần duyệt') ? ' · <span class="tag">đáp án cần duyệt</span>' : ''}</div><div class="progress"><i style="width:${i / items.length * 100}%"></i></div>`;
     if (it.type === 'mcq') {
       view.innerHTML = `<div class="card">${head}<h3 class="${it.pali ? 'pali' : ''}" style="font-size:1.2rem">${it.say ? sp(it.say) : ''}${esc(it.q)}</h3><div class="opts">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${'abcd'[k]}. ${esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
       view.querySelectorAll('.opt').forEach(b => b.onclick = () => {
         const k = +b.dataset.k; view.querySelectorAll('.opt').forEach(x => x.disabled = true);
         view.querySelectorAll('.opt')[it.answer].classList.add('ok');
         if (k === it.answer) score++; else b.classList.add('bad');
+        mark(it, k === it.answer);
         $('#fb').innerHTML = `<p class="${k === it.answer ? 'ok' : 'bad'}">${k === it.answer ? '✓ Chính xác' : '✗ Chưa đúng'}</p><button id="n">Tiếp →</button>`;
         $('#n').onclick = () => { i++; next(); };
       });
@@ -386,10 +402,11 @@ function practice(set) {
         const ans = `<p>Đáp án: ${pv ? '' : sp(it.answer.split(' / ')[0])}<b class="${pv ? '' : 'pali'}">${esc(it.answer)}</b></p>`;
         if (res === 'self') {
           $('#fb').innerHTML = ans + `<p class="muted">So với câu bạn dịch, bạn tự chấm:</p><div class="row"><button id="y">Tôi đúng ✓</button><button class="ghost" id="no">Tôi sai</button></div>`;
-          $('#y').onclick = () => { score++; i++; next(); }; $('#no').onclick = () => { i++; next(); };
+          $('#y').onclick = () => { score++; mark(it, true); i++; next(); }; $('#no').onclick = () => { mark(it, false); i++; next(); };
           return;
         }
         if (res !== 'bad') score++;
+        mark(it, res !== 'bad');
         $('#fb').innerHTML = `<p class="${res === 'bad' ? 'bad' : 'ok'}">${res === 'ok' ? '✓ Chính xác' : res === 'near' ? '✓ Đúng, nhưng chú ý dấu Pāli (ā, ṃ, ṭ…)' : '✗ Chưa đúng'}</p>${ans}<button id="n">Tiếp →</button>`;
         $('#n').onclick = () => { i++; next(); };
       };
@@ -464,6 +481,12 @@ function route() {
     case 'vocab': return vocab(h[1]);
     case 'grammar': return h[1] === 'decl' ? declTable(h[2]) : h[1] === 'conj' ? conjTable(h[2]) : grammar();
     case 'analyze': return analyze();
+    case 'review': return Study.review();
+    case 'mistakes': return Study.mistakes();
+    case 'exam': return Study.exam(h[1]);
+    case 'parse': return Study.parse(h[1]);
+    case 'progress': return Study.progress();
+    case 'print': return Study.print();
     case 'settings': return settings();
     case 'speak': return speakPractice(h[1]);
     case 'read': return h[1] ? readText(h[1]) : readList();
