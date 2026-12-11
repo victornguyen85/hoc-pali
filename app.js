@@ -29,6 +29,24 @@ const FORMS = new Map(); // dạng biến đổi -> phân tích
 const semName = id => (SEMS.find(x => x.id === id) || {}).name || id;
 const doneKey = id => SEM === 'hk1' ? String(id) : SEM + ':' + id;
 const TENSES = { present: 'hiện tại', future: 'tương lai', past: 'quá khứ' };
+// Ký hiệu rút gọn (theo cách ghi của Ni Sư): c1–c8 = cách; n1–n3 = ngôi; si/sn = số ít/số nhiều; ht/tl/qk = thì
+const TAB = { 'hiện tại': 'ht', 'tương lai': 'tl', 'quá khứ': 'qk' }, TCODE = { present: 'ht', future: 'tl', past: 'qk' };
+const CASES = ['Chủ cách', 'Đối cách', 'Sử dụng cách', 'Chỉ định cách', 'Xuất xứ cách', 'Sở hữu cách', 'Định sở cách', 'Hô cách'];
+const numAb = n => /nhiều|pl/.test(n) ? 'sn' : 'si';
+function ab(info) {
+  let m = /^(.+ cách), (số ít|số nhiều)$/.exec(info);
+  if (m && CASES.includes(m[1])) return `c${CASES.indexOf(m[1]) + 1} | ${numAb(m[2])}`;
+  m = /^(hiện tại|tương lai|quá khứ), ngôi (\d) (số ít|số nhiều)$/.exec(info);
+  if (m) return `n${m[2]} | ${numAb(m[3])} | ${TAB[m[1]]}`;
+  return '';
+}
+const abH = info => { const a = ab(info); return a ? `<span class="ab">${a}</span> ` : ''; };
+const caseAb = (ri, n) => `c${ri + 1} | ${n === 'pl' ? 'sn' : 'si'}`;
+function wordTag(w) {
+  if (w.pos === 'động từ' && verbBase(w)) return '<span class="ab">n3 | si | ht</span>';
+  const k = declKey(w); if (k && G.declensions[k]) return `<span class="ab">${esc(G.declensions[k].title.replace(/^Danh từ /, 'DT '))}</span>`;
+  return '';
+}
 const declKey = w => w.pos === 'danh từ' ? (w.decl || { a: 'nam_a', i: 'nam_i' }[w.stem] || null) : null;
 function setSem(id) {
   if (!ALL[id]) return; SEM = id; store.set('sem', id);
@@ -151,7 +169,7 @@ function lesson(id) {
     ${texts.map(t => `<a class="card" href="#/read/${t.id}"><b>📜 ${esc(t.title)}</b><div class="pali muted">${esc(t.lines[0].pali)}</div></a>`).join('')}
     ${sents.length ? `<div class="card"><h3>Câu ví dụ</h3>${sents.map(s => `<p class="pali verse">${sp(s.pali)} ${esc(s.pali)}</p><p class="vi">${esc(s.vi)}</p>`).join('')}</div>` : ''}
     ${words.length ? `<div class="card"><h3>Từ vựng (${words.length})</h3><div class="row" style="margin-bottom:8px"><a class="btn" href="#/vocab/${l.id}">🃏 Học bằng thẻ</a><a class="btn ghost" href="#/practice/vocab-${l.id}">Trắc nghiệm</a></div>
-      <table>${words.map(w => `<tr><td class="pali">${sp(w.pali)}<b>${esc(w.pali)}</b></td><td>${esc(w.vi)}</td></tr>`).join('')}</table></div>` : ''}
+      <table>${words.map(w => `<tr><td class="pali">${sp(w.pali)}<b>${esc(w.pali)}</b></td><td>${esc(w.vi)}<div>${wordTag(w)}</div></td></tr>`).join('')}</table></div>` : ''}
     ${ex ? `<a class="card" href="#/practice/${l.id}"><b>✍️ Làm bài tập (${ex.length} câu)</b></a>` : ''}`;
   view.querySelectorAll('.video').forEach(v => v.querySelector('button').onclick = () =>
     v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}" allow="encrypted-media; picture-in-picture" allowfullscreen title="Video bài giảng"></iframe>`);
@@ -203,7 +221,7 @@ function vocab(filter) {
     if (!deck.length) return;
     const w = deck[i % deck.length];
     if (store.get('autoSay', false) && !reverse) Speech.say(w.pali);
-    const front = `<div class="big pali">${esc(w.pali)}</div><div class="muted">${esc(w.pos)}</div>`;
+    const front = `<div class="big pali">${esc(w.pali)}</div><div class="muted">${esc(w.pos)}</div><div>${wordTag(w)}</div>`;
     const back = `<div class="big" style="font-size:1.4rem">${esc(w.vi)}</div><div class="muted pali">${esc(w.pali)} · ${esc(w.pos)} · ${esc(lessonLabel(String(w.lesson)))}</div>`;
     setTimeout(() => { $('.front', card).innerHTML = reverse ? back.replace(/<div class="muted pali">.*<\/div>/, `<div class="muted">${esc(w.pos)}</div>`) : front; $('.back', card).innerHTML = reverse ? front + `<div class="muted">${esc(w.vi)}</div>` : back; }, 150);
   };
@@ -217,6 +235,7 @@ function vocab(filter) {
 function grammar() {
   setTitle('Ngữ pháp'); setTab('grammar');
   view.innerHTML = `
+    <div class="card"><h3>Ký hiệu rút gọn</h3><p class="muted"><span class="ab">c1</span>…<span class="ab">c8</span> cách 1–8 (Chủ, Đối, Sử dụng, Chỉ định, Xuất xứ, Sở hữu, Định sở, Hô cách) · <span class="ab">n1</span><span class="ab">n2</span><span class="ab">n3</span> ngôi 1–3 · <span class="ab">si</span> số ít · <span class="ab">sn</span> số nhiều · <span class="ab">ht</span> hiện tại · <span class="ab">tl</span> tương lai · <span class="ab">qk</span> quá khứ.<br>Ví dụ: buddhassa = <span class="ab">c6 | si</span>; gacchanti = <span class="ab">n3 | sn | ht</span>; paciṃsu = <span class="ab">n3 | sn | qk</span>.</p></div>
     <a class="card" href="#/alphabet"><b>🔤 Mẫu tự & cách phát âm</b><div class="muted">Học kỳ 1 · Bài 3</div></a>
     ${Object.entries(G.declensions).map(([k, d]) => `<a class="card" href="#/grammar/decl/${k}"><b>📐 Biến cách: ${esc(d.title)}</b><div class="muted">${esc(semName(d.semester))} · mẫu: ${esc(d.model)} (${esc(d.modelVi)})</div></a>`).join('')}
     ${Object.keys(TENSES).filter(t => G.conjugation[t]).map(t => `<a class="card" href="#/grammar/conj/${t}"><b>📐 Chia động từ: ${esc(G.conjugation[t].title)}</b><div class="muted">${esc(semName(G.conjugation[t].semester))}</div></a>`).join('')}
@@ -231,13 +250,13 @@ function declTable(key) {
   if (!nouns.some(w => w.pali === d.model)) nouns.unshift(model0);
   const model = nouns.find(w => w.pali === d.model);
   view.innerHTML = `<div class="card"><h2>${esc(d.title)}</h2>${d.note ? `<div class="note">${esc(d.note)}</div>` : ''}
-    <div class="scroll"><table><tr><th>Cách</th><th class="hide-sm">Cách dùng</th><th>Số ít</th><th>Số nhiều</th></tr>
-    ${d.rows.map((r, i) => `<tr><td><b>${i + 1}. ${esc(r.case)}</b><div class="muted">${esc(r.pali)} · ${r.en}</div>${r.mean ? `<div class="muted show-sm">“${esc(r.mean)}”</div>` : ''}</td><td class="hide-sm">${esc(r.use)}${r.mean ? `<div class="muted">“${esc(r.mean)}”</div>` : ''}</td><td class="pali">-${r.sg.map(esc).join(', -')}</td><td class="pali">-${r.pl.map(esc).join(', -')}</td></tr>`).join('')}</table></div></div>
+    <div class="scroll"><table><tr><th>Cách</th><th class="hide-sm">Cách dùng</th><th>Số ít (si)</th><th>Số nhiều (sn)</th></tr>
+    ${d.rows.map((r, i) => `<tr><td><span class="ab">c${i + 1}</span> <b>${esc(r.case)}</b><div class="muted">${esc(r.pali)} · ${r.en}</div>${r.mean ? `<div class="muted show-sm">“${esc(r.mean)}”</div>` : ''}</td><td class="hide-sm">${esc(r.use)}${r.mean ? `<div class="muted">“${esc(r.mean)}”</div>` : ''}</td><td class="pali">-${r.sg.map(esc).join(', -')}</td><td class="pali">-${r.pl.map(esc).join(', -')}</td></tr>`).join('')}</table></div></div>
     <div class="card"><div class="muted">Chạm vào một dạng để nghe.</div><div class="row"><b>Biến cách từ:</b><select id="n">${nouns.map(w => `<option value="${esc(w.pali)}" ${w.pali === model.pali ? 'selected' : ''}>${esc(w.pali)} – ${esc(w.vi)}</option>`).join('')}</select></div><div id="t" class="scroll" style="margin-top:8px"></div></div>
     <a class="btn" href="#/practice/decl-${key}">Luyện điền biến cách</a>`;
   const draw = name => {
     const w = nouns.find(x => x.pali === name) || model;
-    $('#t').innerHTML = `<table><tr><th>Cách</th><th>Số ít</th><th>Số nhiều</th></tr>${decline(w).map((r, i) => `<tr><td>${i + 1}. ${esc(r.case)}</td><td class="pali">${r.sgF.map(f => `<span class="word" data-say="${esc(f)}">${esc(f)}</span>`).join(', ')}</td><td class="pali">${r.plF.map(f => `<span class="word" data-say="${esc(f)}">${esc(f)}</span>`).join(', ')}</td></tr>`).join('')}</table>`;
+    $('#t').innerHTML = `<table><tr><th>Cách</th><th>Số ít (si)</th><th>Số nhiều (sn)</th></tr>${decline(w).map((r, i) => `<tr><td><span class="ab">c${i + 1}</span> ${esc(r.case)}</td><td class="pali">${r.sgF.map(f => `<span class="word" data-say="${esc(f)}">${esc(f)}</span>`).join(', ')}</td><td class="pali">${r.plF.map(f => `<span class="word" data-say="${esc(f)}">${esc(f)}</span>`).join(', ')}</td></tr>`).join('')}</table>`;
   };
   $('#n').onchange = e => draw(e.target.value); draw(model.pali);
 }
@@ -246,9 +265,9 @@ function conjTable(t) {
   const c = G.conjugation[t]; if (!c) return grammar();
   setTitle('Chia động từ', true); setTab('grammar');
   const P = G.conjugation.persons;
-  const tbl = f => `<table><tr><th>Ngôi</th><th>Số ít</th><th>Số nhiều</th></tr>${P.map((p, i) => `<tr><td>${p.label}<div class="muted">${esc(p.vi)}</div></td><td class="pali">${say1(f.sg[i])}</td><td class="pali">${say1(f.pl[i])}</td></tr>`).join('')}</table>`;
+  const tbl = f => `<table><tr><th>Ngôi</th><th>Số ít (si)</th><th>Số nhiều (sn)</th></tr>${P.map((p, i) => `<tr><td><span class="ab">n${i + 1}</span> ${p.label}<div class="muted">${esc(p.vi)}</div></td><td class="pali">${say1(f.sg[i])}</td><td class="pali">${say1(f.pl[i])}</td></tr>`).join('')}</table>`;
   const verbs = G.vocab.filter((w, i, a) => w.pos === 'động từ' && verbBase(w) && a.findIndex(x => x.pali === w.pali) === i);
-  view.innerHTML = `<div class="card"><h2>${esc(c.title)}</h2><h3>Vĩ ngữ</h3>${tbl({ sg: c.endings.sg.map(e => '-' + e), pl: c.endings.pl.map(e => '-' + e) })}
+  view.innerHTML = `<div class="card"><h2>${esc(c.title)} <span class="ab">${TCODE[t]}</span></h2><h3>Vĩ ngữ</h3>${tbl({ sg: c.endings.sg.map(e => '-' + e), pl: c.endings.pl.map(e => '-' + e) })}
     <div class="note">${c.note ? esc(c.note) : 'Động từ = (tiếp đầu ngữ) + ngữ căn + động từ tướng + vĩ ngữ. Ví dụ: āharati = ā + √har + a + ti.'}</div></div>
     ${c.examples.map(e => `<div class="card"><h3 class="pali">${esc(e.base.toUpperCase())} <span class="muted">(${esc(e.vi)})</span></h3>${tbl(e.forms)}</div>`).join('')}
     ${c.list ? `<div class="card"><h3>Các động từ chia tương tự</h3><table>${c.list.map(x => `<tr><td class="pali">${sp(x[0])}${esc(x[0])}</td><td>${esc(x[1])}</td></tr>`).join('')}</table></div>` : ''}
@@ -265,7 +284,7 @@ function analyze() {
   const q = $('#q'); $('#k').append(keypad(q));
   const run = () => { const k = norm(q.value); if (!k) return $('#r').innerHTML = '';
     const hits = FORMS.get(k) || [...FORMS.entries()].filter(([f]) => loose(f) === loose(k)).flatMap(([, v]) => v);
-    $('#r').innerHTML = hits.length ? hits.map(h => `<p>${sp(q.value)}<b class="pali">${esc(h.w.pali)}</b> – ${esc(h.w.vi)}<br><span class="muted">${esc(h.info)} · ${esc(h.w.sem ? semName(h.w.sem) + ', ' : '')}${esc(lessonLabel(String(h.w.lesson)))}</span></p>`).join('') : '<p class="muted">Chưa có trong dữ liệu của app.</p>'; };
+    $('#r').innerHTML = hits.length ? hits.map(h => `<p>${sp(q.value)}<b class="pali">${esc(h.w.pali)}</b> – ${esc(h.w.vi)}<br>${abH(h.info)}<span class="muted">${esc(h.info)} · ${esc(h.w.sem ? semName(h.w.sem) + ', ' : '')}${esc(lessonLabel(String(h.w.lesson)))}</span></p>`).join('') : '<p class="muted">Chưa có trong dữ liệu của app.</p>'; };
   q.oninput = run; $('#k').onclick = () => setTimeout(run);
 }
 
@@ -306,7 +325,7 @@ function readText(id) {
   view.querySelectorAll('.word').forEach(s => s.onclick = () => {
     view.querySelectorAll('.word.sel').forEach(x => x.classList.remove('sel')); s.classList.add('sel');
     const k = norm(s.dataset.w); const hits = FORMS.get(k) || []; Speech.say(s.dataset.w);
-    $('#g').innerHTML = `<b class="pali">${esc(s.dataset.w.replace(/[.,!?;:“”"]/g, ''))}</b> ` + (hits.length ? hits.slice(0, 3).map(h => `→ <b class="pali">${esc(h.w.pali)}</b>: ${esc(h.w.vi)} <span class="muted">(${esc(h.info)})</span>`).join('<br>') : '<span class="muted">chưa có trong từ điển của app</span>');
+    $('#g').innerHTML = `<b class="pali">${esc(s.dataset.w.replace(/[.,!?;:“”"]/g, ''))}</b> ` + (hits.length ? hits.slice(0, 3).map(h => `→ <b class="pali">${esc(h.w.pali)}</b>: ${esc(h.w.vi)} ${abH(h.info)}<span class="muted">(${esc(h.info)})</span>`).join('<br>') : '<span class="muted">chưa có trong từ điển của app</span>');
   });
 }
 
@@ -339,7 +358,7 @@ function makeGenerated(kind) {
     if (!nouns.length) nouns = G.vocab.filter(w => declKey(w));
     for (let i = 0; i < 12; i++) {
       const w = pick(nouns), rows = decline(w), r = pick(rows), pl = Math.random() < .5;
-      out.push({ type: 'fill', q: `${w.pali} (${w.vi}) → ${r.case}, ${pl ? 'số nhiều' : 'số ít'}${r.mean ? ` (“${r.mean.split(',')[0]}”)` : ''}`, hint: '', answer: (pl ? r.plF : r.sgF).join(' / ') });
+      out.push({ type: 'fill', q: `${w.pali} (${w.vi}) → ${caseAb(rows.indexOf(r), pl ? 'pl' : 'sg')} (${r.case}, ${pl ? 'số nhiều' : 'số ít'})${r.mean ? ` (“${r.mean.split(',')[0]}”)` : ''}`, hint: '', answer: (pl ? r.plF : r.sgF).join(' / ') });
     }
   } else if (kind.startsWith('conj')) {
     const t0 = kind.split('-')[1];
@@ -348,7 +367,7 @@ function makeGenerated(kind) {
     const subj = G.conjugation.pronouns, ts = tensesFor(SEM);
     for (let i = 0; i < 12; i++) {
       const w = pick(verbs), t = t0 || pick(ts), s = pick(subj), f = conjugate(w, t);
-      out.push({ type: 'fill', q: `${s[0]} … (${w.pali} – ${w.vi}) · ${TENSES[t]}`, hint: `${s[1]}`, answer: f[s[3]][s[2]] });
+      out.push({ type: 'fill', q: `${s[0]} … (${w.pali} – ${w.vi}) · n${s[2] + 1} | ${s[3] === 'pl' ? 'sn' : 'si'} | ${TCODE[t]} (${TENSES[t]})`, hint: `${s[1]}`, answer: f[s[3]][s[2]] });
     }
   }
   return out;

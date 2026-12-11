@@ -100,3 +100,5 @@ details summary{cursor:pointer;margin-top:10px;color:var(--accent)}
 .tools .btn{text-align:center;justify-content:center}
 .opt-row{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
 .opt-row input{margin-top:5px}
+.ab{display:inline-block;font:600 .78rem/1.5 ui-monospace,Menlo,Consolas,monospace;padding:0 6px;border-radius:6px;background:color-mix(in srgb,var(--accent2) 18%,var(--card));color:var(--accent);margin-right:3px;white-space:nowrap}
+@media print{.ab{background:none;border:1px solid #999;color:#000}}
