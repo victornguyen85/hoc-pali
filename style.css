@@ -102,3 +102,7 @@ details summary{cursor:pointer;margin-top:10px;color:var(--accent)}
 .opt-row input{margin-top:5px}
 .ab{display:inline-block;font:600 .78rem/1.5 ui-monospace,Menlo,Consolas,monospace;padding:0 6px;border-radius:6px;background:color-mix(in srgb,var(--accent2) 18%,var(--card));color:var(--accent);margin-right:3px;white-space:nowrap}
 @media print{.ab{background:none;border:1px solid #999;color:#000}}
+.pa{font:italic .85rem/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted);font-weight:400}
+small.pa{font-size:.75rem}
+.flash .pa{font-size:1rem;margin-top:4px}
+@media print{.pa{color:#333}}

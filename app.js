@@ -10,6 +10,11 @@ const store = {
   set(k, v) { localStorage.setItem('pali.' + k, JSON.stringify(v)); }
 };
 const sp = t => `<button type="button" class="speak" data-say="${esc(t)}" aria-label="Nghe phát âm" title="Nghe">🔊</button>`;
+// Phiên âm "đọc như tiếng Việt" (theo Bài 3, HK1); bật/tắt trong Luyện đọc hoặc Giọng đọc
+const showPA = () => store.get('showPA', true);
+const paT = t => Speech.toViet(String(t).replace(/^-/, '')).replace(/[\s,.;:!?]+$/, '');
+const pa = t => showPA() ? `<div class="pa">[${esc(paT(t))}]</div>` : '';
+const paI = t => showPA() ? ` <small class="pa">[${esc(paT(t))}]</small>` : '';
 const PALI_KEYS = ['ā', 'ī', 'ū', 'ṃ', 'ṅ', 'ñ', 'ṭ', 'ḍ', 'ṇ', 'ḷ'];
 // So sánh câu trả lời: bỏ dấu câu, chữ hoa; "loose" bỏ luôn dấu Pāli
 const norm = s => s.normalize('NFC').toLowerCase().replace(/[.,!?;:“”"'‘’()\[\]–-]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -172,9 +177,9 @@ function lesson(id) {
     ${tablesHtml(l.tables)}
     ${tense ? `<a class="card" href="#/grammar/conj/${tense}"><b>📐 ${esc(D.conjugation[tense].title)}</b></a>` : ''}
     ${texts.map(t => `<a class="card" href="#/read/${t.id}"><b>📜 ${esc(t.title)}</b><div class="pali muted">${esc(t.lines[0].pali)}</div></a>`).join('')}
-    ${sents.length ? `<div class="card"><h3>Câu ví dụ</h3>${sents.map(s => `<p class="pali verse">${sp(s.pali)} ${esc(s.pali)}</p><p class="vi">${esc(s.vi)}</p>`).join('')}</div>` : ''}
+    ${sents.length ? `<div class="card"><h3>Câu ví dụ</h3>${sents.map(s => `<p class="pali verse">${sp(s.pali)} ${esc(s.pali)}${pa(s.pali)}</p><p class="vi">${esc(s.vi)}</p>`).join('')}</div>` : ''}
     ${words.length ? `<div class="card"><h3>Từ vựng (${words.length})</h3><div class="row" style="margin-bottom:8px"><a class="btn" href="#/vocab/${l.id}">🃏 Học bằng thẻ</a><a class="btn ghost" href="#/practice/vocab-${l.id}">Trắc nghiệm</a></div>
-      <table>${words.map(w => `<tr><td class="pali">${sp(w.pali)}<b>${esc(w.pali)}</b></td><td>${esc(w.vi)}<div>${wordTag(w)}</div></td></tr>`).join('')}</table></div>` : ''}
+      <table>${words.map(w => `<tr><td class="pali">${sp(w.pali)}<b>${esc(w.pali)}</b>${pa(w.pali)}</td><td>${esc(w.vi)}<div>${wordTag(w)}</div></td></tr>`).join('')}</table></div>` : ''}
     ${ex ? `<a class="card" href="#/practice/${l.id}"><b>✍️ Làm bài tập (${ex.length} câu)</b></a>` : ''}`;
   view.querySelectorAll('.video').forEach(v => v.querySelector('button').onclick = () =>
     v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}" allow="encrypted-media; picture-in-picture" allowfullscreen title="Video bài giảng"></iframe>`);
@@ -226,7 +231,7 @@ function vocab(filter) {
     if (!deck.length) return;
     const w = deck[i % deck.length];
     if (store.get('autoSay', false) && !reverse) Speech.say(w.pali);
-    const front = `<div class="big pali">${esc(w.pali)}</div><div class="muted">${esc(w.pos)}</div><div>${wordTag(w)}</div>`;
+    const front = `<div class="big pali">${esc(w.pali)}</div>${pa(w.pali)}<div class="muted">${esc(w.pos)}</div><div>${wordTag(w)}</div>`;
     const back = `<div class="big" style="font-size:1.4rem">${esc(w.vi)}</div><div class="muted pali">${esc(w.pali)} · ${esc(w.pos)} · ${esc(lessonLabel(String(w.lesson)))}</div>`;
     setTimeout(() => { $('.front', card).innerHTML = reverse ? back.replace(/<div class="muted pali">.*<\/div>/, `<div class="muted">${esc(w.pos)}</div>`) : front; $('.back', card).innerHTML = reverse ? front + `<div class="muted">${esc(w.vi)}</div>` : back; }, 150);
   };
@@ -261,11 +266,11 @@ function declTable(key) {
     <a class="btn" href="#/practice/decl-${key}">Luyện điền biến cách</a>`;
   const draw = name => {
     const w = nouns.find(x => x.pali === name) || model;
-    $('#t').innerHTML = `<table><tr><th>Cách</th><th>Số ít (si)</th><th>Số nhiều (sn)</th></tr>${decline(w).map((r, i) => `<tr><td><span class="ab">c${i + 1}</span> ${esc(r.case)}</td><td class="pali">${r.sgF.map(f => `<span class="word" data-say="${esc(f)}">${esc(f)}</span>`).join(', ')}</td><td class="pali">${r.plF.map(f => `<span class="word" data-say="${esc(f)}">${esc(f)}</span>`).join(', ')}</td></tr>`).join('')}</table>`;
+    $('#t').innerHTML = `<table><tr><th>Cách</th><th>Số ít (si)</th><th>Số nhiều (sn)</th></tr>${decline(w).map((r, i) => `<tr><td><span class="ab">c${i + 1}</span> ${esc(r.case)}</td><td class="pali">${r.sgF.map(f => `<span class="word" data-say="${esc(f)}">${esc(f)}</span>${paI(f)}`).join(', ')}</td><td class="pali">${r.plF.map(f => `<span class="word" data-say="${esc(f)}">${esc(f)}</span>${paI(f)}`).join(', ')}</td></tr>`).join('')}</table>`;
   };
   $('#n').onchange = e => draw(e.target.value); draw(model.pali);
 }
-const say1 = f => /^-/.test(f) ? esc(f) : f.split(' / ').map(x => `<span class="word" data-say="${esc(x)}">${esc(x)}</span>`).join(' / ');
+const say1 = f => /^-/.test(f) ? esc(f) : f.split(' / ').map(x => `<span class="word" data-say="${esc(x)}">${esc(x)}</span>${paI(x)}`).join(' / ');
 function conjTable(t) {
   const c = G.conjugation[t]; if (!c) return grammar();
   setTitle('Chia động từ', true); setTab('grammar');
@@ -275,7 +280,7 @@ function conjTable(t) {
   view.innerHTML = `<div class="card"><h2>${esc(c.title)} <span class="ab">${TCODE[t]}</span></h2><h3>Vĩ ngữ</h3>${tbl({ sg: c.endings.sg.map(e => '-' + e), pl: c.endings.pl.map(e => '-' + e) })}
     <div class="note">${c.note ? esc(c.note) : 'Động từ = (tiếp đầu ngữ) + ngữ căn + động từ tướng + vĩ ngữ. Ví dụ: āharati = ā + √har + a + ti.'}</div></div>
     ${c.examples.map(e => `<div class="card"><h3 class="pali">${esc(e.base.toUpperCase())} <span class="muted">(${esc(e.vi)})</span></h3>${tbl(e.forms)}</div>`).join('')}
-    ${c.list ? `<div class="card"><h3>Các động từ chia tương tự</h3><table>${c.list.map(x => `<tr><td class="pali">${sp(x[0])}${esc(x[0])}</td><td>${esc(x[1])}</td></tr>`).join('')}</table></div>` : ''}
+    ${c.list ? `<div class="card"><h3>Các động từ chia tương tự</h3><table>${c.list.map(x => `<tr><td class="pali">${sp(x[0])}${esc(x[0])}${pa(x[0])}</td><td>${esc(x[1])}</td></tr>`).join('')}</table></div>` : ''}
     <div class="card"><div class="row"><b>Chia thử:</b><select id="v">${verbs.map(w => `<option>${esc(w.pali)}</option>`).join('')}</select></div><div id="t" style="margin-top:8px"></div>
     <div class="muted">Bảng chia thử do app tự sinh theo quy tắc, có thể có ngoại lệ.</div></div>
     <a class="btn" href="#/practice/conj-${t}">Luyện chia động từ</a>`;
@@ -289,7 +294,7 @@ function analyze() {
   const q = $('#q'); $('#k').append(keypad(q));
   const run = () => { const k = norm(q.value); if (!k) return $('#r').innerHTML = '';
     const hits = FORMS.get(k) || [...FORMS.entries()].filter(([f]) => loose(f) === loose(k)).flatMap(([, v]) => v);
-    $('#r').innerHTML = hits.length ? hits.map(h => `<p>${sp(q.value)}<b class="pali">${esc(h.w.pali)}</b> – ${esc(h.w.vi)}<br>${abH(h.info)}<span class="muted">${esc(h.info)} · ${esc(h.w.sem ? semName(h.w.sem) + ', ' : '')}${esc(lessonLabel(String(h.w.lesson)))}</span></p>`).join('') : '<p class="muted">Chưa có trong dữ liệu của app.</p>'; };
+    $('#r').innerHTML = hits.length ? hits.map(h => `<p>${sp(q.value)}<b class="pali">${esc(h.w.pali)}</b> – ${esc(h.w.vi)}${paI(q.value)}<br>${abH(h.info)}<span class="muted">${esc(h.info)} · ${esc(h.w.sem ? semName(h.w.sem) + ', ' : '')}${esc(lessonLabel(String(h.w.lesson)))}</span></p>`).join('') : '<p class="muted">Chưa có trong dữ liệu của app.</p>'; };
   q.oninput = run; $('#k').onclick = () => setTimeout(run);
 }
 
@@ -311,12 +316,13 @@ function readText(id) {
   if (!t) return readList();
   setTitle(t.title, true); setTab('read');
   const hide = store.get('hideVi', false);
-  view.innerHTML = `<div class="card"><div class="row"><label class="muted"><input type="checkbox" id="h" ${hide ? 'checked' : ''}> Ẩn nghĩa tiếng Việt (tự dịch trước)</label></div>
+  view.innerHTML = `<div class="card"><div class="row"><label class="muted"><input type="checkbox" id="h" ${hide ? 'checked' : ''}> Ẩn nghĩa tiếng Việt (tự dịch trước)</label><label class="muted"><input type="checkbox" id="pa" ${showPA() ? 'checked' : ''}> Hiện phiên âm</label></div>
     <div class="gloss note" id="g">Chạm vào một từ Pāli để nghe, xem nghĩa và phân tích.</div>
     <div class="row"><button id="all">▶ Nghe cả bài</button><button class="ghost" id="stop">■ Dừng</button></div></div>
-    <div class="card">${t.lines.map((l, n) => `<p class="pali verse" data-n="${n}">${sp(l.pali)}<button type="button" class="speak micbtn" data-line="${n}" aria-label="Tự đọc và chấm điểm">🎤</button> ${wordsHtml(l.pali)}</p><p class="vi" ${hide ? 'style="filter:blur(5px)"' : ''} onclick="this.style.filter=''">${esc(l.vi)}</p>`).join('')}
+    <div class="card">${t.lines.map((l, n) => `<p class="pali verse" data-n="${n}">${sp(l.pali)}<button type="button" class="speak micbtn" data-line="${n}" aria-label="Tự đọc và chấm điểm">🎤</button> ${wordsHtml(l.pali)}${pa(l.pali)}</p><p class="vi" ${hide ? 'style="filter:blur(5px)"' : ''} onclick="this.style.filter=''">${esc(l.vi)}</p>`).join('')}
     ${t.poem ? `<div class="note">${esc(t.poem).replace(/ \/ /g, '<br>')}</div>` : ''}${t.credit ? `<div class="muted">(${esc(t.credit)})</div>` : ''}</div>`;
   $('#h').onchange = e => { store.set('hideVi', e.target.checked); readText(id); };
+  $('#pa').onchange = e => { store.set('showPA', e.target.checked); readText(id); };
   const lines = [...view.querySelectorAll('.verse')];
   const playFrom = n => { lines.forEach(x => x.classList.remove('playing')); if (n >= t.lines.length) return; lines[n].classList.add('playing');
     Speech.say(t.lines[n].pali, { onend: () => setTimeout(() => lines[n].classList.contains('playing') && playFrom(n + 1), 400) }); };
@@ -404,7 +410,7 @@ function practice(set, o = {}) {
     const it = items[i];
     const head = `<div class="muted">${end ? `<b id="timer">⏱ ${fmt(end - Date.now())}</b> · ` : ''}Câu ${i + 1}/${items.length} · đúng ${score}${it.answerSource && it.answerSource.includes('cần duyệt') ? ' · <span class="tag">đáp án cần duyệt</span>' : ''}</div><div class="progress"><i style="width:${i / items.length * 100}%"></i></div>`;
     if (it.type === 'mcq') {
-      view.innerHTML = `<div class="card">${head}<h3 class="${it.pali ? 'pali' : ''}" style="font-size:1.2rem">${it.say ? sp(it.say) : ''}${esc(it.q)}</h3><div class="opts">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${'abcd'[k]}. ${esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
+      view.innerHTML = `<div class="card">${head}<h3 class="${it.pali ? 'pali' : ''}" style="font-size:1.2rem">${it.say ? sp(it.say) : ''}${esc(it.q)}${it.say ? pa(it.say) : ''}</h3><div class="opts">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${'abcd'[k]}. ${esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
       view.querySelectorAll('.opt').forEach(b => b.onclick = () => {
         const k = +b.dataset.k; view.querySelectorAll('.opt').forEach(x => x.disabled = true);
         view.querySelectorAll('.opt')[it.answer].classList.add('ok');
@@ -489,6 +495,7 @@ function settings() {
     view.innerHTML = `<div class="card"><h2>Giọng đọc Pāli</h2>
       <p class="muted">App dùng giọng đọc có sẵn trên máy (nghe được cả khi không có mạng). Pāli không có giọng đọc riêng, nên chọn một trong ba kiểu đọc:</p>
       ${MODES.map(([k, n, d]) => `<label class="opt-row"><input type="radio" name="m" value="${k}" ${k === mode ? 'checked' : ''}> <span><b>${n}</b><br><span class="muted">${d}</span></span></label>`).join('')}
+      <p><label><input type="checkbox" id="pa" ${showPA() ? 'checked' : ''}> Hiện phiên âm dưới từ và câu Pāli (vd. Buddhassa [bút đát xa])</label></p>
       <p>Đang dùng: <b>${cur ? esc(cur.name + ' (' + cur.lang + ')') : 'giọng mặc định của máy cho ' + esc(Speech.LANG[mode] || 'vi-VN')}</b></p>
       ${vs.length > 1 ? `<label>Chọn giọng cụ thể <select id="v"><option value="">Tự chọn</option>${vs.map(v => `<option value="${esc(Speech.voiceKey(v))}" ${P.voice === Speech.voiceKey(v) ? 'selected' : ''}>${esc(v.name)} – ${esc(v.lang)}</option>`).join('')}</select></label>` : ''}
       ${!vs.length ? `<div class="note">Chưa thấy giọng ${({ vi: 'tiếng Việt', hi: 'tiếng Hindi', id: 'tiếng Indonesia' })[mode]} trên máy. Máy sẽ thử dùng giọng mặc định của ngôn ngữ này; nếu vẫn đọc giọng khác, hãy tải giọng: ${esc(help[mode])}</div>` : ''}
@@ -498,6 +505,7 @@ function settings() {
     view.querySelectorAll('input[name=m]').forEach(r => r.onchange = () => { Speech.setPref('mode', r.value); Speech.setPref('voice', ''); draw(); Speech.say('Namo tassa bhagavato arahato sammāsambuddhassa'); });
     if ($('#v')) $('#v').onchange = e => { Speech.setPref('voice', e.target.value); draw(); };
     $('#r').oninput = e => { $('#rv').textContent = e.target.value; Speech.setPref('rate', +e.target.value); };
+    $('#pa').onchange = e => store.set('showPA', e.target.checked);
   };
   draw(); Speech.ready().then(() => location.hash === '#/settings' && draw());
 }

@@ -150,7 +150,7 @@ const Study = (() => {
     const it = src[i];
     const toks = it.pali.split(/\s+/);
     view.innerHTML = `<div class="card"><div class="muted">Câu ${i + 1}/${src.length} · ${esc(it.from)}</div>
-      <p class="pali" style="font-size:1.35rem;margin:.4em 0">${sp(it.pali)} ${esc(it.pali)}</p><p class="vi" id="vi" style="filter:blur(5px)">${esc(it.vi)}</p>
+      <p class="pali" style="font-size:1.35rem;margin:.4em 0">${sp(it.pali)} ${esc(it.pali)}${pa(it.pali)}</p><p class="vi" id="vi" style="filter:blur(5px)">${esc(it.vi)}</p>
       <p class="muted">Với mỗi từ bên dưới, chọn cách – số (danh từ, vd. c1 | si) hoặc ngôi – số – thì (động từ, vd. n3 | sn | ht), rồi bấm Kiểm tra. Chạm vào nghĩa tiếng Việt để xem.</p></div>
       <div class="card" id="ws">${toks.map((t, k) => { const h = analysable(t); if (!h.length) return '';
         const isV = h.some(x => VERB_RE.test(x.info)), isN = h.some(x => NOUN_RE.test(x.info));
@@ -221,7 +221,7 @@ const Study = (() => {
       <div class="row">${[['vocab', 'Từ vựng'], ['decl', 'Bảng biến cách'], ['conj', 'Chia động từ']].map(([k, n]) => `<label><input type="checkbox" data-o="${k}" ${P[k] ? 'checked' : ''}> ${n}</label>`).join('')}</div>
       <div class="row" style="margin-top:8px"><button id="pr">🖨 In / Lưu PDF</button></div></div>
       <div class="printable"><h1 class="ponly">Cổ ngữ Pāli – ${esc(semName(SEM))}</h1>
-      ${P.vocab ? `<section><h2>Từ vựng</h2>${byL.map(l => `<h3>${esc(lessonLabel(l))}: ${esc(lessonTitle(l))}</h3><table class="ptable">${d.vocab.filter(w => String(w.lesson) === l).map(w => `<tr><td class="pali"><b>${esc(w.pali)}</b></td><td>${esc(w.vi)}</td><td class="muted">${esc(w.pos)} ${wordTag(w)}</td></tr>`).join('')}</table>`).join('')}</section>` : ''}
+      ${P.vocab ? `<section><h2>Từ vựng</h2>${byL.map(l => `<h3>${esc(lessonLabel(l))}: ${esc(lessonTitle(l))}</h3><table class="ptable">${d.vocab.filter(w => String(w.lesson) === l).map(w => `<tr><td class="pali"><b>${esc(w.pali)}</b><div class="pa">[${esc(Speech.toViet(w.pali))}]</div></td><td>${esc(w.vi)}</td><td class="muted">${esc(w.pos)} ${wordTag(w)}</td></tr>`).join('')}</table>`).join('')}</section>` : ''}
       ${P.decl ? `<section><h2>Bảng biến cách</h2>${decls.map(([k, x]) => { const m = d.vocab.find(w => w.pali === x.model) || { pali: x.model, vi: x.modelVi, pos: 'danh từ', decl: k };
         return `<div class="keep"><h3>${esc(x.title)} – mẫu: ${esc(x.model)} (${esc(x.modelVi)})</h3><table class="ptable"><tr><th>Cách</th><th>Vĩ ngữ si</th><th>Vĩ ngữ sn</th><th>${esc(x.model)} – si</th><th>${esc(x.model)} – sn</th></tr>
         ${decline(m).map((r, i) => `<tr><td>c${i + 1}. ${esc(r.case)}${r.mean ? `<div class="muted">${esc(r.mean)}</div>` : ''}</td><td class="pali">-${r.sg.map(esc).join(', -')}</td><td class="pali">-${r.pl.map(esc).join(', -')}</td><td class="pali">${r.sgF.map(esc).join(', ')}</td><td class="pali">${r.plF.map(esc).join(', ')}</td></tr>`).join('')}</table>${x.note ? `<p class="muted">${esc(x.note)}</p>` : ''}</div>`; }).join('') || '<p class="muted">Học kỳ này không có bảng biến cách mới.</p>'}</section>` : ''}
