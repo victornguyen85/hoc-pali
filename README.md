@@ -29,3 +29,28 @@ Mở app một lần khi có mạng, sau đó dùng được khi không có mạ
 - `sw.js` – lưu app để dùng ngoại tuyến. **Mỗi lần sửa nội dung, tăng `VERSION` trong `sw.js`.**
 
 Nội dung đang ở dạng bản nháp, chờ duyệt. Đáp án bài tập có nhãn “cần duyệt” do người soạn app làm.
+
+## Tài khoản người học (Firebase, không bắt buộc)
+
+Khi `firebase-config.js` để `null`, app chạy như cũ (không có đăng nhập). Để bật:
+
+1. Vào https://console.firebase.google.com → **Create a project** (tắt Google Analytics cũng được).
+2. **Build → Authentication → Get started** → tab *Sign-in method*: bật **Google** và **Email/Password**.
+   Tab *Settings → Authorized domains* → **Add domain**: `victornguyen85.github.io`.
+3. **Build → Firestore Database → Create database** (chọn vùng `asia-southeast1`, chế độ *production*). Tab **Rules**, dán và **Publish**:
+
+   ```
+   rules_version = '2';
+   service cloud.firestore {
+     match /databases/{database}/documents {
+       match /users/{uid} {
+         allow read, write: if request.auth != null && request.auth.uid == uid;
+       }
+     }
+   }
+   ```
+4. **Project settings (⚙️) → Your apps → Web (</>)** → đặt tên, **Register app** → chép khối `firebaseConfig`
+   và dán vào `firebase-config.js`: `window.FIREBASE_CONFIG = { apiKey: "...", authDomain: "...", projectId: "...", ... };`
+5. Tăng `VERSION` trong `sw.js` và `?v=` trong `index.html`, rồi đẩy lên GitHub.
+
+Dữ liệu lưu ở `users/{uid}`: toàn bộ khóa `pali.*` trong trình duyệt (giọng đọc, tốc độ, phiên âm, ôn tập, sổ câu sai, điểm thi, điểm đọc, chuỗi ngày học). Khi đăng nhập ở máy mới: tùy chọn lấy theo tài khoản, tiến độ được gộp hai bên.

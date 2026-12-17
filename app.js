@@ -152,6 +152,7 @@ function home() {
       <div class="note">${SEM === 'hk3' ? 'Học kỳ 3 đang học: app sẽ thêm bài mới khi có tài liệu. ' : ''}Bản thử nghiệm: nội dung đang chờ duyệt. Đáp án có nhãn “cần duyệt” do người soạn app tự làm.</div>
     </div>
     ${typeof Study !== 'undefined' ? Study.homeCard() : ''}
+    ${typeof Account !== 'undefined' && Account.enabled && !Account.user() ? `<a class="card" href="#/account"><b>🔑 Đăng nhập (không bắt buộc)</b><div class="muted">Lưu giọng đọc, tốc độ và tiến độ học vào tài khoản để dùng trên mọi máy.</div></a>` : ''}
     <div class="row" style="margin-bottom:12px"><a class="btn" href="#/alphabet">🔤 Mẫu tự & phát âm</a><a class="btn ghost" href="#/vocab">🃏 Ôn từ vựng</a><a class="btn ghost" href="#/speak">🎤 Luyện đọc & chấm điểm</a><a class="btn ghost" href="#/settings">🔊 Giọng đọc</a></div>
     <div class="tools"><a class="btn ghost" href="#/mistakes">📕 Sổ câu sai</a><a class="btn ghost" href="#/exam">📝 Thi thử</a><a class="btn ghost" href="#/parse">🧩 Phân tích câu</a><a class="btn ghost" href="#/progress">📊 Tiến độ</a><a class="btn ghost" href="#/print">🖨 In bảng</a></div>
     ${D.lessons.map(l => `<a class="card" href="#/lesson/${l.id}"><div class="row"><span class="num">${esc(l.id === '4b' ? '4' : l.id)}</span><div style="flex:1"><b>${esc(l.title)}</b>
@@ -555,6 +556,7 @@ function route() {
     case 'exam': return Study.exam(h[1]);
     case 'parse': return Study.parse(h[1]);
     case 'progress': return Study.progress();
+    case 'account': return Account.page();
     case 'print': return Study.print();
     case 'settings': return settings();
     case 'speak': return speakPractice(h[1]);

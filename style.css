@@ -112,3 +112,7 @@ small.pa{font-size:.75rem}
 .player input[type=range]{width:100%}
 .loopbtn.on{background:var(--accent2);color:#fff;border-radius:8px}
 .player label:first-child{grid-column:1/-1;flex-direction:row;align-items:center;gap:8px}
+.acct{font-size:1.3rem;text-decoration:none}
+.gbtn{width:100%;background:#fff;color:#3c4043;border:1px solid #dadce0;font-weight:600}
+.or{text-align:center;color:var(--muted);margin:12px 0 4px;font-size:.85rem}
+#view input[type=email],#view input[type=password]{width:100%;margin-top:8px}
