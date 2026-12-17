@@ -3,7 +3,7 @@
   "id": "hk3",
   "course": "Cổ ngữ Pāli – Học kỳ 3",
   "author": "NS. Hiếu Liên",
-  "source": "Bài 1–2 HK3 (06/12 và 11/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
+  "source": "Bài 1–3 HK3 (06/12 – 13/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
   "status": "đang cập nhật – các bài tiếp theo sẽ được bổ sung"
  },
  "lessons": [
@@ -136,6 +136,48 @@
    "tables": [],
    "summary": [
     "Dịch câu Việt ⇄ Pāli dùng danh từ vĩ ngữ ‘ū’, thì tương lai, quá khứ và trạng từ thời gian."
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Mệnh lệnh cách & bài tập",
+   "kind": "verb",
+   "tense": "imperative",
+   "summary": [
+    "Mệnh lệnh cách diễn tả mệnh lệnh, yêu cầu, khuyên bảo, đề nghị, hướng dẫn hoặc nhắc nhở; sắc thái mạnh hay nhẹ tùy ngữ cảnh.",
+    "Vĩ ngữ: -(ā)mi, -(ā)ma (ngôi 1); -a / -(ā)hi, -tha (ngôi 2); -tu, -ntu (ngôi 3). Ví dụ: Gaccha! (Hãy đi!), Suṇātha! (Hãy lắng nghe!), Mā karohi! (Chớ làm!), Dhammaṃ desetu! (Hãy thuyết giảng Chánh pháp!).",
+    "Dịch: Hãy / Để / Mong + động từ. ‘Mā’ + mệnh lệnh cách = đừng, chớ."
+   ],
+   "tables": [
+    {
+     "title": "Ví dụ trong bài",
+     "head": [
+      "Pāli",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Gaccha!",
+       "Hãy đi!"
+      ],
+      [
+       "Suṇātha!",
+       "Hãy lắng nghe!"
+      ],
+      [
+       "Mā karohi!",
+       "Chớ làm!"
+      ],
+      [
+       "Dhammaṃ desetu!",
+       "Hãy thuyết giảng Chánh pháp!"
+      ],
+      [
+       "Mā gaccha.",
+       "Đừng đi."
+      ]
+     ]
+    }
    ]
   }
  ],
@@ -298,6 +340,173 @@
    "vi": "sống, cư ngụ",
    "pos": "động từ",
    "lesson": 2
+  },
+  {
+   "pali": "hoti",
+   "vi": "là, có, trở thành",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "pivati",
+   "vi": "uống",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "jayati",
+   "vi": "chinh phục, thắng trận",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "rakkhati",
+   "vi": "hộ trì, bảo vệ",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "ṭhapeti",
+   "vi": "giữ, cầm, nắm; đặt, để",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "bhavati",
+   "vi": "là, trở thành",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "gacchati",
+   "vi": "đi",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "bhāsati",
+   "vi": "nói",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "pakkhipati",
+   "vi": "đặt vào trong",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "pacati",
+   "vi": "nấu",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "suṇāti",
+   "vi": "nghe",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "kiṇāti",
+   "vi": "mua",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "karoti",
+   "vi": "làm",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "deseti",
+   "vi": "thuyết giảng",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "āmasati",
+   "vi": "sờ, chạm",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "ḍasati",
+   "vi": "cắn",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "labhati",
+   "vi": "nhận được",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "ussahati",
+   "vi": "cố gắng",
+   "pos": "động từ",
+   "lesson": 3
+  },
+  {
+   "pali": "bhūpāla",
+   "vi": "nhà vua",
+   "pos": "danh từ",
+   "lesson": 3,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "sugata",
+   "vi": "Đức Thiện Thệ",
+   "pos": "danh từ",
+   "lesson": 3,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "sunakha",
+   "vi": "con chó",
+   "pos": "danh từ",
+   "lesson": 3,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "sāvaka",
+   "vi": "đệ tử, thinh văn",
+   "pos": "danh từ",
+   "lesson": 3,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "dāna",
+   "vi": "vật bố thí, sự bố thí",
+   "pos": "danh từ",
+   "lesson": 3,
+   "gender": "trung"
+  },
+  {
+   "pali": "cīvara",
+   "vi": "y (áo của chư Tăng)",
+   "pos": "danh từ",
+   "lesson": 3,
+   "gender": "trung"
+  },
+  {
+   "pali": "kusalakamma",
+   "vi": "thiện nghiệp",
+   "pos": "danh từ",
+   "lesson": 3,
+   "gender": "trung"
+  },
+  {
+   "pali": "katuṃ",
+   "vi": "để làm (động từ nguyên mẫu)",
+   "pos": "bất biến từ",
+   "lesson": 3
   }
  ],
  "declensions": {
@@ -424,7 +633,144 @@
    "semester": "hk3"
   }
  },
- "conjugation": {},
+ "conjugation": {
+  "imperative": {
+   "title": "Mệnh lệnh cách (Pañcamī)",
+   "endings": {
+    "sg": [
+     "(ā)mi",
+     "a, (ā)hi",
+     "tu"
+    ],
+    "pl": [
+     "(ā)ma",
+     "tha",
+     "ntu"
+    ]
+   },
+   "note": "Diễn tả mệnh lệnh, sai bảo, cầu khẩn, khuyên bảo hay ước vọng. Dịch: Hãy, Để, Mong + nghĩa động từ (pacatu: hãy nấu; gacchatu: để nó đi). ‘Mā’ đứng trước động từ mệnh lệnh cách diễn tả sự ngăn cấm: Mā gaccha (đừng đi).",
+   "examples": [
+    {
+     "base": "paca",
+     "vi": "nấu (√pac – gốc tận cùng ‘a’)",
+     "forms": {
+      "sg": [
+       "pacāmi",
+       "paca / pacāhi",
+       "pacatu"
+      ],
+      "pl": [
+       "pacāma",
+       "pacatha",
+       "pacantu"
+      ]
+     }
+    },
+    {
+     "base": "suṇā, suṇo",
+     "vi": "nghe (√su – đệ tứ: no, nu, uṇā)",
+     "forms": {
+      "sg": [
+       "suṇāmi / suṇomi",
+       "suṇa / suṇāhi / suṇohi",
+       "suṇātu / suṇotu"
+      ],
+      "pl": [
+       "suṇāma / suṇoma",
+       "suṇātha / suṇotha",
+       "suṇantu / suṇontu"
+      ]
+     }
+    },
+    {
+     "base": "kiṇā",
+     "vi": "mua (√kī – đệ ngũ: ṇā)",
+     "forms": {
+      "sg": [
+       "kiṇāmi",
+       "kiṇa / kiṇāhi",
+       "kiṇātu"
+      ],
+      "pl": [
+       "kiṇāma",
+       "kiṇatha / kiṇātha",
+       "kiṇantu"
+      ]
+     }
+    },
+    {
+     "base": "karo",
+     "vi": "làm (√kar – đệ lục: o, yira)",
+     "forms": {
+      "sg": [
+       "karomi",
+       "karohi",
+       "karotu"
+      ],
+      "pl": [
+       "karoma",
+       "karotha",
+       "karontu"
+      ]
+     }
+    },
+    {
+     "base": "dese",
+     "vi": "giảng (√dis > des – đệ thất: e, aya)",
+     "forms": {
+      "sg": [
+       "desemi",
+       "desehi",
+       "desetu"
+      ],
+      "pl": [
+       "desema",
+       "desetha",
+       "desentu"
+      ]
+     }
+    }
+   ],
+   "list": [
+    [
+     "hotu",
+     "để sự ấy như vậy"
+    ],
+    [
+     "pivatu",
+     "để nó uống"
+    ],
+    [
+     "jayatu",
+     "để nó chinh phục, thắng trận"
+    ],
+    [
+     "rakkhatu",
+     "để nó hộ trì"
+    ],
+    [
+     "ṭhapetu",
+     "để nó giữ, cầm, nắm; đặt, để"
+    ],
+    [
+     "bhavatu",
+     "để nó là"
+    ],
+    [
+     "gacchantu",
+     "để họ đi"
+    ],
+    [
+     "bhāsatu",
+     "để nó nói"
+    ],
+    [
+     "pakkhipatu",
+     "để nó đặt vào trong"
+    ]
+   ]
+  }
+ },
  "pronounForms": [],
  "texts": [],
  "sentences": [
@@ -477,6 +823,51 @@
    "pali": "Tesaṃ pitaro mattaññuno honti.",
    "vi": "Những người cha của họ là những người có tiết độ.",
    "lesson": 2
+  },
+  {
+   "pali": "Gaccha!",
+   "vi": "Hãy đi!",
+   "lesson": 3
+  },
+  {
+   "pali": "Suṇātha!",
+   "vi": "Hãy lắng nghe!",
+   "lesson": 3
+  },
+  {
+   "pali": "Mā karohi!",
+   "vi": "Chớ làm!",
+   "lesson": 3
+  },
+  {
+   "pali": "Dhammaṃ desetu!",
+   "vi": "Hãy thuyết giảng Chánh pháp!",
+   "lesson": 3
+  },
+  {
+   "pali": "Bhūpālo dhammena purise rakkhatu.",
+   "vi": "Mong nhà vua hộ trì dân chúng bằng Chánh pháp.",
+   "lesson": 3
+  },
+  {
+   "pali": "Sugato dhammaṃ desetu.",
+   "vi": "Mong Đức Thiện Thệ thuyết giảng Chánh pháp.",
+   "lesson": 3
+  },
+  {
+   "pali": "Mā tvaṃ sunakhaṃ āmasāhi, so taṃ ḍasissati.",
+   "vi": "Bạn chớ sờ con chó, nó sẽ cắn bạn.",
+   "lesson": 3
+  },
+  {
+   "pali": "Buddhassa sāvakā dānāni ca cīvarāni ca labhantu.",
+   "vi": "Mong các đệ tử của Đức Phật nhận được các vật bố thí và các y.",
+   "lesson": 3
+  },
+  {
+   "pali": "Tumhe kusalakammāni katuṃ ussahatha.",
+   "vi": "Các bạn hãy cố gắng làm các thiện nghiệp.",
+   "lesson": 3
   }
  ],
  "exercises": {
@@ -971,6 +1362,222 @@
     "dir": "vp",
     "q": "Những người cha của họ là những người có tiết độ.",
     "answer": "Tesaṃ pitaro mattaññuno honti.",
+    "answerSource": "Claude soạn – cần duyệt"
+   }
+  ],
+  "3": [
+   {
+    "type": "mcq",
+    "q": "Vĩ ngữ mệnh lệnh cách ngôi 3 số ít là:",
+    "options": [
+     "-ti",
+     "-tu",
+     "-ntu",
+     "-hi"
+    ],
+    "answer": 1,
+    "answerSource": "theo bài giảng"
+   },
+   {
+    "type": "mcq",
+    "q": "“Mā gaccha” nghĩa là:",
+    "options": [
+     "Hãy đi",
+     "Đừng đi",
+     "Sẽ đi",
+     "Đã đi"
+    ],
+    "answer": 1,
+    "answerSource": "theo bài giảng"
+   },
+   {
+    "type": "mcq",
+    "q": "“Pacatu” dịch là:",
+    "options": [
+     "nó nấu",
+     "nó đã nấu",
+     "hãy nấu / để nó nấu",
+     "nó sẽ nấu"
+    ],
+    "answer": 2,
+    "answerSource": "theo bài giảng"
+   },
+   {
+    "type": "mcq",
+    "q": "Ngôi 2 số ít mệnh lệnh cách của karo là:",
+    "options": [
+     "karosi",
+     "karohi",
+     "karotu",
+     "karotha"
+    ],
+    "answer": 1,
+    "answerSource": "theo bài giảng"
+   },
+   {
+    "type": "mcq",
+    "q": "Ngôi 2 số nhiều mệnh lệnh cách có vĩ ngữ:",
+    "options": [
+     "-tha",
+     "-ma",
+     "-ntu",
+     "-hi"
+    ],
+    "answer": 0,
+    "answerSource": "theo bài giảng"
+   },
+   {
+    "type": "fill",
+    "q": "Paca (nấu) → n1 | si | ml",
+    "hint": "",
+    "answer": "pacāmi",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Paca (nấu) → n2 | si | ml",
+    "hint": "",
+    "answer": "paca / pacāhi",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Paca (nấu) → n3 | sn | ml",
+    "hint": "",
+    "answer": "pacantu",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Suṇā (nghe) → n2 | sn | ml",
+    "hint": "",
+    "answer": "suṇātha / suṇotha",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Kiṇā (mua) → n3 | si | ml",
+    "hint": "",
+    "answer": "kiṇātu",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Kiṇā (mua) → n2 | sn | ml",
+    "hint": "",
+    "answer": "kiṇatha / kiṇātha",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Karo (làm) → n2 | si | ml",
+    "hint": "",
+    "answer": "karohi",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Karo (làm) → n3 | sn | ml",
+    "hint": "",
+    "answer": "karontu",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Dese (giảng) → n3 | si | ml",
+    "hint": "",
+    "answer": "desetu",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Dese (giảng) → n1 | sn | ml",
+    "hint": "",
+    "answer": "desema",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Gaccha (đi) → n3 | sn | ml (để họ đi)",
+    "hint": "",
+    "answer": "gacchantu",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Rakkha (hộ trì) → n3 | si | ml",
+    "hint": "",
+    "answer": "rakkhatu",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Bhūpālo dhammena purise rakkhatu.",
+    "answer": "Mong nhà vua hộ trì dân chúng bằng Chánh pháp.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sugato dhammaṃ desetu.",
+    "answer": "Mong Đức Thiện Thệ thuyết giảng Chánh pháp.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Mā tvaṃ sunakhaṃ āmasāhi, so taṃ ḍasissati.",
+    "answer": "Bạn chớ sờ con chó, nó sẽ cắn bạn.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Buddhassa sāvakā dānāni ca cīvarāni ca labhantu.",
+    "answer": "Mong các đệ tử của Đức Phật nhận được các vật bố thí và các y.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Tumhe kusalakammāni katuṃ ussahatha.",
+    "answer": "Các bạn hãy cố gắng làm các thiện nghiệp.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Mong tôi được nghe bài nói chuyện của người con gái tại cuộc họp.",
+    "answer": "Ahaṃ sabhāyaṃ dhītuyā kathaṃ suṇāmi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Chúng ta hãy nói những lời nói bằng lưỡi của chúng ta.",
+    "answer": "Mayaṃ amhākaṃ jivhāya vācā bhāsāma.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Mong rằng những vật cúng dường của chúng tôi được dâng đến những bậc hiền trí.",
+    "answer": "Amhākaṃ pūjā paṇḍitānaṃ dīyantu.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Bạn hãy nấu cơm, tôi sẽ cho người đàn bà thức ăn.",
+    "answer": "Tvaṃ odanaṃ paca, ahaṃ itthiyā āhāraṃ dassāmi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Cầu mong chư thiên che chở cho con và cháu của chúng tôi.",
+    "answer": "Devā amhākaṃ puttaṃ ca nattāraṃ ca rakkhantu.",
     "answerSource": "Claude soạn – cần duyệt"
    }
   ]

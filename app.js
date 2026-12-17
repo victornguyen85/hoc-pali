@@ -28,15 +28,15 @@ let SEM = store.get('sem', 'hk1');
 const FORMS = new Map(); // dạng biến đổi -> phân tích
 const semName = id => (SEMS.find(x => x.id === id) || {}).name || id;
 const doneKey = id => SEM === 'hk1' ? String(id) : SEM + ':' + id;
-const TENSES = { present: 'hiện tại', future: 'tương lai', past: 'quá khứ' };
+const TENSES = { present: 'hiện tại', future: 'tương lai', past: 'quá khứ', imperative: 'mệnh lệnh' };
 // Ký hiệu rút gọn (theo cách ghi của Ni Sư): c1–c8 = cách; n1–n3 = ngôi; si/sn = số ít/số nhiều; ht/tl/qk = thì
-const TAB = { 'hiện tại': 'ht', 'tương lai': 'tl', 'quá khứ': 'qk' }, TCODE = { present: 'ht', future: 'tl', past: 'qk' };
+const TAB = { 'hiện tại': 'ht', 'tương lai': 'tl', 'quá khứ': 'qk', 'mệnh lệnh': 'ml' }, TCODE = { present: 'ht', future: 'tl', past: 'qk', imperative: 'ml' };
 const CASES = ['Chủ cách', 'Đối cách', 'Sử dụng cách', 'Chỉ định cách', 'Xuất xứ cách', 'Sở hữu cách', 'Định sở cách', 'Hô cách'];
 const numAb = n => /nhiều|pl/.test(n) ? 'sn' : 'si';
 function ab(info) {
   let m = /^(.+ cách), (số ít|số nhiều)$/.exec(info);
   if (m && CASES.includes(m[1])) return `c${CASES.indexOf(m[1]) + 1} | ${numAb(m[2])}`;
-  m = /^(hiện tại|tương lai|quá khứ), ngôi (\d) (số ít|số nhiều)$/.exec(info);
+  m = /^(hiện tại|tương lai|quá khứ|mệnh lệnh), ngôi (\d) (số ít|số nhiều)$/.exec(info);
   if (m) return `n${m[2]} | ${numAb(m[3])} | ${TAB[m[1]]}`;
   return '';
 }
@@ -77,6 +77,11 @@ function verbBase(v) {
 function conjugate(v, tense) {
   const b = verbBase(v); if (!b) return null;
   const last = b.slice(-1), stem = b.slice(0, -1);
+  if (tense === 'imperative') {
+    if (last === 'a') return { sg: [stem + 'āmi', b + ' / ' + stem + 'āhi', b + 'tu'], pl: [stem + 'āma', b + 'tha', b + 'ntu'] };
+    if (last === 'ā') return { sg: [b + 'mi', stem + 'a / ' + b + 'hi', b + 'tu'], pl: [b + 'ma', stem + 'atha / ' + b + 'tha', stem + 'antu'] };
+    return { sg: [b + 'mi', b + 'hi', b + 'tu'], pl: [b + 'ma', b + 'tha', b + 'ntu'] }; // tận cùng o, e
+  }
   if (tense === 'past') {
     if (last === 'e') { const r = stem + 'ay';
       return { sg: [b + 'siṃ / ' + r + 'iṃ', r + 'o', b + 'si / ' + r + 'i'], pl: [r + 'imha / ' + r + 'imhā', r + 'ittha', b + 'suṃ / ' + r + 'uṃ / ' + r + 'iṃsu'] }; }
@@ -113,7 +118,7 @@ function buildForms() {
   if (past && past.list) for (const [f, vi] of past.list) add(f, { w: { pali: f, vi, pos: 'động từ', lesson: 1, sem: past.semester }, info: 'quá khứ, ngôi 3 số ít' });
   for (const d of Object.values(G.declensions)) if (d.model) { const m = { pali: d.model, vi: d.modelVi, pos: 'danh từ', decl: Object.keys(G.declensions).find(k => G.declensions[k] === d), sem: d.semester };
     if (!G.vocab.some(w => w.pali === m.pali)) for (const r of decline(m)) { r.sgF.forEach(f => add(f, { w: m, info: `${r.case}, số ít` })); r.plF.forEach(f => add(f, { w: m, info: `${r.case}, số nhiều` })); } }
-  function add(f, a) { const k = norm(f); if (!FORMS.has(k)) FORMS.set(k, []); const l = FORMS.get(k); if (!l.some(x => x.w === a.w && x.info === a.info)) l.push(a); }
+  function add(f, a) { const k = norm(f); if (!FORMS.has(k)) FORMS.set(k, []); const l = FORMS.get(k); if (!l.some(x => (x.w === a.w || x.w.pali === a.w.pali) && x.info === a.info)) l.push(a); }
 }
 
 /* ---------- Khung ---------- */
@@ -235,7 +240,7 @@ function vocab(filter) {
 function grammar() {
   setTitle('Ngữ pháp'); setTab('grammar');
   view.innerHTML = `
-    <div class="card"><h3>Ký hiệu rút gọn</h3><p class="muted"><span class="ab">c1</span>…<span class="ab">c8</span> cách 1–8 (Chủ, Đối, Sử dụng, Chỉ định, Xuất xứ, Sở hữu, Định sở, Hô cách) · <span class="ab">n1</span><span class="ab">n2</span><span class="ab">n3</span> ngôi 1–3 · <span class="ab">si</span> số ít · <span class="ab">sn</span> số nhiều · <span class="ab">ht</span> hiện tại · <span class="ab">tl</span> tương lai · <span class="ab">qk</span> quá khứ.<br>Ví dụ: buddhassa = <span class="ab">c6 | si</span>; gacchanti = <span class="ab">n3 | sn | ht</span>; paciṃsu = <span class="ab">n3 | sn | qk</span>.</p></div>
+    <div class="card"><h3>Ký hiệu rút gọn</h3><p class="muted"><span class="ab">c1</span>…<span class="ab">c8</span> cách 1–8 (Chủ, Đối, Sử dụng, Chỉ định, Xuất xứ, Sở hữu, Định sở, Hô cách) · <span class="ab">n1</span><span class="ab">n2</span><span class="ab">n3</span> ngôi 1–3 · <span class="ab">si</span> số ít · <span class="ab">sn</span> số nhiều · <span class="ab">ht</span> hiện tại · <span class="ab">tl</span> tương lai · <span class="ab">qk</span> quá khứ · <span class="ab">ml</span> mệnh lệnh cách.<br>Ví dụ: buddhassa = <span class="ab">c6 | si</span>; gacchanti = <span class="ab">n3 | sn | ht</span>; paciṃsu = <span class="ab">n3 | sn | qk</span>.</p></div>
     <a class="card" href="#/alphabet"><b>🔤 Mẫu tự & cách phát âm</b><div class="muted">Học kỳ 1 · Bài 3</div></a>
     ${Object.entries(G.declensions).map(([k, d]) => `<a class="card" href="#/grammar/decl/${k}"><b>📐 Biến cách: ${esc(d.title)}</b><div class="muted">${esc(semName(d.semester))} · mẫu: ${esc(d.model)} (${esc(d.modelVi)})</div></a>`).join('')}
     ${Object.keys(TENSES).filter(t => G.conjugation[t]).map(t => `<a class="card" href="#/grammar/conj/${t}"><b>📐 Chia động từ: ${esc(G.conjugation[t].title)}</b><div class="muted">${esc(semName(G.conjugation[t].semester))}</div></a>`).join('')}

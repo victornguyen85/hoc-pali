@@ -93,10 +93,69 @@ sentences = [dict(pali=p, vi=v, lesson=2) for p, v in A] + [dict(pali=p, vi=v, l
 for p, vi in [("sotar", "người nghe, thính chúng"), ("vasati", "sống, cư ngụ")]:
     vocab.append(V(p, vi, "danh từ" if p == "sotar" else "động từ", 2))
 
+# ---------------- Bài 3: Mệnh lệnh cách (13/12/2026) ----------------
+for p, vi in [("hoti", "là, có, trở thành"), ("pivati", "uống"), ("jayati", "chinh phục, thắng trận"), ("rakkhati", "hộ trì, bảo vệ"),
+              ("ṭhapeti", "giữ, cầm, nắm; đặt, để"), ("bhavati", "là, trở thành"), ("gacchati", "đi"), ("bhāsati", "nói"),
+              ("pakkhipati", "đặt vào trong"), ("pacati", "nấu"), ("suṇāti", "nghe"), ("kiṇāti", "mua"), ("karoti", "làm"), ("deseti", "thuyết giảng"),
+              ("āmasati", "sờ, chạm"), ("ḍasati", "cắn"), ("labhati", "nhận được"), ("ussahati", "cố gắng")]:
+    vocab.append(V(p, vi, "động từ", 3))
+for p, vi in [("bhūpāla", "nhà vua"), ("sugata", "Đức Thiện Thệ"), ("sunakha", "con chó"), ("sāvaka", "đệ tử, thinh văn")]:
+    vocab.append(V(p, vi, "danh từ", 3, gender="nam", stem="a"))
+for p, vi in [("dāna", "vật bố thí, sự bố thí"), ("cīvara", "y (áo của chư Tăng)"), ("kusalakamma", "thiện nghiệp")]:
+    vocab.append(V(p, vi, "danh từ", 3, gender="trung"))
+vocab.append(V("katuṃ", "để làm (động từ nguyên mẫu)", "bất biến từ", 3))
+
+conjugation = {"imperative": dict(
+    title="Mệnh lệnh cách (Pañcamī)",
+    endings={"sg": ["(ā)mi", "a, (ā)hi", "tu"], "pl": ["(ā)ma", "tha", "ntu"]},
+    note="Diễn tả mệnh lệnh, sai bảo, cầu khẩn, khuyên bảo hay ước vọng. Dịch: Hãy, Để, Mong + nghĩa động từ (pacatu: hãy nấu; gacchatu: để nó đi). ‘Mā’ đứng trước động từ mệnh lệnh cách diễn tả sự ngăn cấm: Mā gaccha (đừng đi).",
+    examples=[
+        dict(base="paca", vi="nấu (√pac – gốc tận cùng ‘a’)", forms={"sg": ["pacāmi", "paca / pacāhi", "pacatu"], "pl": ["pacāma", "pacatha", "pacantu"]}),
+        dict(base="suṇā, suṇo", vi="nghe (√su – đệ tứ: no, nu, uṇā)", forms={"sg": ["suṇāmi / suṇomi", "suṇa / suṇāhi / suṇohi", "suṇātu / suṇotu"], "pl": ["suṇāma / suṇoma", "suṇātha / suṇotha", "suṇantu / suṇontu"]}),
+        dict(base="kiṇā", vi="mua (√kī – đệ ngũ: ṇā)", forms={"sg": ["kiṇāmi", "kiṇa / kiṇāhi", "kiṇātu"], "pl": ["kiṇāma", "kiṇatha / kiṇātha", "kiṇantu"]}),
+        dict(base="karo", vi="làm (√kar – đệ lục: o, yira)", forms={"sg": ["karomi", "karohi", "karotu"], "pl": ["karoma", "karotha", "karontu"]}),
+        dict(base="dese", vi="giảng (√dis > des – đệ thất: e, aya)", forms={"sg": ["desemi", "desehi", "desetu"], "pl": ["desema", "desetha", "desentu"]}),
+    ],
+    list=[["hotu", "để sự ấy như vậy"], ["pivatu", "để nó uống"], ["jayatu", "để nó chinh phục, thắng trận"], ["rakkhatu", "để nó hộ trì"],
+          ["ṭhapetu", "để nó giữ, cầm, nắm; đặt, để"], ["bhavatu", "để nó là"], ["gacchantu", "để họ đi"], ["bhāsatu", "để nó nói"],
+          ["pakkhipatu", "để nó đặt vào trong"]])}
+
+lessons.append(dict(id=3, title="Mệnh lệnh cách & bài tập", kind="verb", tense="imperative",
+    summary=["Mệnh lệnh cách diễn tả mệnh lệnh, yêu cầu, khuyên bảo, đề nghị, hướng dẫn hoặc nhắc nhở; sắc thái mạnh hay nhẹ tùy ngữ cảnh.",
+             "Vĩ ngữ: -(ā)mi, -(ā)ma (ngôi 1); -a / -(ā)hi, -tha (ngôi 2); -tu, -ntu (ngôi 3). Ví dụ: Gaccha! (Hãy đi!), Suṇātha! (Hãy lắng nghe!), Mā karohi! (Chớ làm!), Dhammaṃ desetu! (Hãy thuyết giảng Chánh pháp!).",
+             "Dịch: Hãy / Để / Mong + động từ. ‘Mā’ + mệnh lệnh cách = đừng, chớ."],
+    tables=[dict(title="Ví dụ trong bài", head=["Pāli", "Nghĩa"], rows=[["Gaccha!", "Hãy đi!"], ["Suṇātha!", "Hãy lắng nghe!"], ["Mā karohi!", "Chớ làm!"], ["Dhammaṃ desetu!", "Hãy thuyết giảng Chánh pháp!"], ["Mā gaccha.", "Đừng đi."]])]))
+
+SRC3 = "Claude soạn – cần duyệt"
+A3 = [("Bhūpālo dhammena purise rakkhatu.", "Mong nhà vua hộ trì dân chúng bằng Chánh pháp."),
+      ("Sugato dhammaṃ desetu.", "Mong Đức Thiện Thệ thuyết giảng Chánh pháp."),
+      ("Mā tvaṃ sunakhaṃ āmasāhi, so taṃ ḍasissati.", "Bạn chớ sờ con chó, nó sẽ cắn bạn."),
+      ("Buddhassa sāvakā dānāni ca cīvarāni ca labhantu.", "Mong các đệ tử của Đức Phật nhận được các vật bố thí và các y."),
+      ("Tumhe kusalakammāni katuṃ ussahatha.", "Các bạn hãy cố gắng làm các thiện nghiệp.")]
+B3 = [("Mong tôi được nghe bài nói chuyện của người con gái tại cuộc họp.", "Ahaṃ sabhāyaṃ dhītuyā kathaṃ suṇāmi."),
+      ("Chúng ta hãy nói những lời nói bằng lưỡi của chúng ta.", "Mayaṃ amhākaṃ jivhāya vācā bhāsāma."),
+      ("Mong rằng những vật cúng dường của chúng tôi được dâng đến những bậc hiền trí.", "Amhākaṃ pūjā paṇḍitānaṃ dīyantu."),
+      ("Bạn hãy nấu cơm, tôi sẽ cho người đàn bà thức ăn.", "Tvaṃ odanaṃ paca, ahaṃ itthiyā āhāraṃ dassāmi."),
+      ("Cầu mong chư thiên che chở cho con và cháu của chúng tôi.", "Devā amhākaṃ puttaṃ ca nattāraṃ ca rakkhantu.")]
+F3 = [("Paca (nấu) → n1 | si | ml", "pacāmi"), ("Paca (nấu) → n2 | si | ml", "paca / pacāhi"), ("Paca (nấu) → n3 | sn | ml", "pacantu"),
+      ("Suṇā (nghe) → n2 | sn | ml", "suṇātha / suṇotha"), ("Kiṇā (mua) → n3 | si | ml", "kiṇātu"), ("Kiṇā (mua) → n2 | sn | ml", "kiṇatha / kiṇātha"),
+      ("Karo (làm) → n2 | si | ml", "karohi"), ("Karo (làm) → n3 | sn | ml", "karontu"), ("Dese (giảng) → n3 | si | ml", "desetu"),
+      ("Dese (giảng) → n1 | sn | ml", "desema"), ("Gaccha (đi) → n3 | sn | ml (để họ đi)", "gacchantu"), ("Rakkha (hộ trì) → n3 | si | ml", "rakkhatu")]
+M3 = [("Vĩ ngữ mệnh lệnh cách ngôi 3 số ít là:", ["-ti", "-tu", "-ntu", "-hi"], 1),
+      ("“Mā gaccha” nghĩa là:", ["Hãy đi", "Đừng đi", "Sẽ đi", "Đã đi"], 1),
+      ("“Pacatu” dịch là:", ["nó nấu", "nó đã nấu", "hãy nấu / để nó nấu", "nó sẽ nấu"], 2),
+      ("Ngôi 2 số ít mệnh lệnh cách của karo là:", ["karosi", "karohi", "karotu", "karotha"], 1),
+      ("Ngôi 2 số nhiều mệnh lệnh cách có vĩ ngữ:", ["-tha", "-ma", "-ntu", "-hi"], 0)]
+ex3 = [dict(type="mcq", q=q, options=o, answer=a, answerSource="theo bài giảng") for q, o, a in M3]
+ex3 += [dict(type="fill", q=q, hint="", answer=a, answerSource="tài liệu") for q, a in F3]
+ex3 += [dict(type="translate", dir="pv", q=p, answer=v, answerSource=SRC3) for p, v in A3]
+ex3 += [dict(type="translate", dir="vp", q=v, answer=p, answerSource=SRC3) for v, p in B3]
+sentences += [dict(pali=p, vi=v, lesson=3) for p, v in [("Gaccha!", "Hãy đi!"), ("Suṇātha!", "Hãy lắng nghe!"), ("Mā karohi!", "Chớ làm!"), ("Dhammaṃ desetu!", "Hãy thuyết giảng Chánh pháp!")] + A3]
+
 out = dict(meta=dict(id="hk3", course="Cổ ngữ Pāli – Học kỳ 3", author="NS. Hiếu Liên",
-                     source="Bài 1–2 HK3 (06/12 và 11/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
+                     source="Bài 1–3 HK3 (06/12 – 13/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
                      status="đang cập nhật – các bài tiếp theo sẽ được bổ sung"),
-           lessons=lessons, videos=[], vocab=vocab, declensions=declensions, conjugation={}, pronounForms=[],
-           texts=[], sentences=sentences, exercises={"1": ex1, "2": ex2})
+           lessons=lessons, videos=[], vocab=vocab, declensions=declensions, conjugation=conjugation, pronounForms=[],
+           texts=[], sentences=sentences, exercises={"1": ex1, "2": ex2, "3": ex3})
 json.dump(out, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(len(vocab), "vocab;", len(ex1) + len(ex2), "exercises")
+print(len(vocab), "vocab;", len(ex1) + len(ex2) + len(ex3), "exercises")
