@@ -116,3 +116,6 @@ small.pa{font-size:.75rem}
 .gbtn{width:100%;background:#fff;color:#3c4043;border:1px solid #dadce0;font-weight:600}
 .or{text-align:center;color:var(--muted);margin:12px 0 4px;font-size:.85rem}
 #view input[type=email],#view input[type=password]{width:100%;margin-top:8px}
+.grade-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:420px;margin:0 auto}
+.grade{background:var(--card);color:var(--ink);border:2px solid var(--line);font-weight:600;padding:.75em}
+@media (hover:hover){#no.grade:hover{border-color:var(--bad);color:var(--bad)}#yes.grade:hover{border-color:var(--ok);color:var(--ok)}}

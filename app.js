@@ -219,7 +219,8 @@ function vocab(filter) {
     <label class="muted"><input type="checkbox" id="rev" ${reverse ? 'checked' : ''}> Việt → Pāli</label></div>
     <div class="muted" style="margin-top:6px">Đã thuộc ${known}/${deck.length} từ</div><div class="progress"><i style="width:${deck.length ? known / deck.length * 100 : 0}%"></i></div></div>
     <div class="flash" id="card"><div class="inner"><div class="face front"></div><div class="face back"></div></div></div>
-    <div class="row" style="justify-content:center"><button class="ghost" id="no">Chưa nhớ</button><button id="yes">Đã nhớ ✓</button></div>
+    <div class="grade-row"><button class="grade" id="no">✗ Chưa nhớ</button><button class="grade" id="yes">✓ Đã nhớ</button></div>
+    <p class="muted" style="text-align:center;margin:4px 0 0">Tự đánh giá: chọn một trong hai để sang từ tiếp theo</p>
     <div id="micbox"></div><p class="muted" style="text-align:center">Chạm vào thẻ để lật · <button class="ghost" id="say">🔊 Nghe</button> <button class="ghost" id="mic">🎤 Tự đọc</button> <label><input type="checkbox" id="auto" ${store.get('autoSay', false) ? 'checked' : ''}> tự đọc</label></p>`;
   $('#say').onclick = () => deck.length && Speech.say(deck[i % deck.length].pali);
   $('#mic').onclick = () => { const m = $('#micbox'); if (m.firstChild) return m.innerHTML = ''; const w = deck[i % deck.length]; m.append(micPanel(w.pali, sc => saveBest(w.pali, sc))); };
@@ -238,7 +239,7 @@ function vocab(filter) {
   };
   card.onclick = () => card.classList.toggle('flip');
   const grade = ok => { const w = deck[i % deck.length]; srs[w.pali] = ok ? Math.min((srs[w.pali] || 0) + 1, 5) : 0; store.set('srs', srs); i++; show(); };
-  $('#yes').onclick = () => grade(true); $('#no').onclick = () => grade(false);
+  $('#yes').onclick = e => { e.currentTarget.blur(); grade(true); }; $('#no').onclick = e => { e.currentTarget.blur(); grade(false); };
   show();
 }
 
