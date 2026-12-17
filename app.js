@@ -316,23 +316,51 @@ function readText(id) {
   if (!t) return readList();
   setTitle(t.title, true); setTab('read');
   const hide = store.get('hideVi', false);
+  const PL = { rep: 1, gap: 1, loop: false, ...store.get('player', {}) };
   view.innerHTML = `<div class="card"><div class="row"><label class="muted"><input type="checkbox" id="h" ${hide ? 'checked' : ''}> Ẩn nghĩa tiếng Việt (tự dịch trước)</label><label class="muted"><input type="checkbox" id="pa" ${showPA() ? 'checked' : ''}> Hiện phiên âm</label></div>
     <div class="gloss note" id="g">Chạm vào một từ Pāli để nghe, xem nghĩa và phân tích.</div>
-    <div class="row"><button id="all">▶ Nghe cả bài</button><button class="ghost" id="stop">■ Dừng</button></div></div>
-    <div class="card">${t.lines.map((l, n) => `<p class="pali verse" data-n="${n}">${sp(l.pali)}<button type="button" class="speak micbtn" data-line="${n}" aria-label="Tự đọc và chấm điểm">🎤</button> ${wordsHtml(l.pali)}${pa(l.pali)}</p><p class="vi" ${hide ? 'style="filter:blur(5px)"' : ''} onclick="this.style.filter=''">${esc(l.vi)}</p>`).join('')}
+    <div class="player">
+      <label>Tốc độ <input type="range" id="rate" min="0.4" max="1.3" step="0.05" value="${Speech.prefs().rate || 0.8}"> <b id="rateV">${Speech.prefs().rate || 0.8}×</b></label>
+      <label>Lặp mỗi câu <select id="rep">${[1, 2, 3, 5, 10].map(k => `<option value="${k}" ${k === PL.rep ? 'selected' : ''}>${k} lần</option>`).join('')}</select></label>
+      <label>Nghỉ để đọc theo <select id="gap">${[0, 1, 2, 3, 5, 8].map(k => `<option value="${k}" ${k === PL.gap ? 'selected' : ''}>${k ? k + ' giây' : 'không nghỉ'}</option>`).join('')}</select></label>
+      <label><input type="checkbox" id="loop" ${PL.loop ? 'checked' : ''}> Lặp lại cả bài</label>
+    </div>
+    <div class="row"><button id="all">▶ Nghe cả bài</button><button class="ghost" id="stop">■ Dừng</button><span class="muted" id="pst"></span></div></div>
+    <div class="card">${t.lines.map((l, n) => `<p class="pali verse" data-n="${n}">${sp(l.pali)}<button type="button" class="speak loopbtn" data-line="${n}" aria-label="Lặp lại câu này" title="Lặp lại câu này">🔁</button><button type="button" class="speak micbtn" data-line="${n}" aria-label="Tự đọc và chấm điểm">🎤</button> ${wordsHtml(l.pali)}${pa(l.pali)}</p><p class="vi" ${hide ? 'style="filter:blur(5px)"' : ''} onclick="this.style.filter=''">${esc(l.vi)}</p>`).join('')}
     ${t.poem ? `<div class="note">${esc(t.poem).replace(/ \/ /g, '<br>')}</div>` : ''}${t.credit ? `<div class="muted">(${esc(t.credit)})</div>` : ''}</div>`;
   $('#h').onchange = e => { store.set('hideVi', e.target.checked); readText(id); };
   $('#pa').onchange = e => { store.set('showPA', e.target.checked); readText(id); };
   const lines = [...view.querySelectorAll('.verse')];
-  const playFrom = n => { lines.forEach(x => x.classList.remove('playing')); if (n >= t.lines.length) return; lines[n].classList.add('playing');
-    Speech.say(t.lines[n].pali, { onend: () => setTimeout(() => lines[n].classList.contains('playing') && playFrom(n + 1), 400) }); };
-  $('#all').onclick = () => playFrom(0);
+  // Trình phát: lặp mỗi câu N lần, nghỉ giữa các lần để người học đọc theo, có thể lặp cả bài hoặc lặp mãi một câu
+  let run = 0;
+  const savePL = () => store.set('player', PL);
+  const stopAll = () => { run++; clearTimeout(playFrom.t); lines.forEach(x => x.classList.remove('playing')); view.querySelectorAll('.loopbtn.on').forEach(b => b.classList.remove('on')); $('#pst').textContent = ''; Speech.stop(); };
+  function playFrom(n, rep = 0, only = null) {
+    const my = run;
+    lines.forEach(x => x.classList.remove('playing'));
+    if (n >= t.lines.length) { if (PL.loop && only === null) n = 0; else { $('#pst').textContent = ''; return; } }
+    lines[n].classList.add('playing'); lines[n].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    $('#pst').textContent = only !== null ? `Đang lặp câu ${n + 1}…` : `Câu ${n + 1}/${t.lines.length}${PL.rep > 1 ? ` · lần ${rep + 1}/${PL.rep}` : ''}`;
+    const next = () => { if (my !== run) return;
+      playFrom.t = setTimeout(() => { if (my !== run) return;
+        if (only !== null) playFrom(n, rep + 1, only); else if (rep + 1 < PL.rep) playFrom(n, rep + 1); else playFrom(n + 1); }, 300 + PL.gap * 1000); };
+    Speech.say(t.lines[n].pali, { onend: next, onerror: next });
+  }
+  $('#all').onclick = () => { stopAll(); setTimeout(() => playFrom(0), 150); };
+  $('#rate').oninput = e => { $('#rateV').textContent = e.target.value + '×'; Speech.setPref('rate', +e.target.value); };
+  $('#rep').onchange = e => { PL.rep = +e.target.value; savePL(); };
+  $('#gap').onchange = e => { PL.gap = +e.target.value; savePL(); };
+  $('#loop').onchange = e => { PL.loop = e.target.checked; savePL(); };
+  view.querySelectorAll('.loopbtn').forEach(b => b.onclick = e => { e.stopPropagation();
+    const on = b.classList.contains('on'); stopAll(); if (on) return;
+    b.classList.add('on'); const n = +b.dataset.line; setTimeout(() => playFrom(n, 0, n), 150); });
   view.querySelectorAll('.micbtn').forEach(b => b.onclick = () => {
     const p = b.closest('.verse'), nx = p.nextElementSibling;
     if (nx && nx.classList.contains('mic')) return nx.remove();
     const n = +b.dataset.line; p.after(micPanel(t.lines[n].pali, sc => saveBest(t.lines[n].pali, sc)));
   });
-  $('#stop').onclick = () => { lines.forEach(x => x.classList.remove('playing')); Speech.stop(); };
+  $('#stop').onclick = stopAll;
+  addEventListener('hashchange', stopAll, { once: true });
   view.querySelectorAll('.word').forEach(s => s.onclick = () => {
     view.querySelectorAll('.word.sel').forEach(x => x.classList.remove('sel')); s.classList.add('sel');
     const k = norm(s.dataset.w); const hits = FORMS.get(k) || []; Speech.say(s.dataset.w);

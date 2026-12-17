@@ -106,3 +106,9 @@ details summary{cursor:pointer;margin-top:10px;color:var(--accent)}
 small.pa{font-size:.75rem}
 .flash .pa{font-size:1rem;margin-top:4px}
 @media print{.pa{color:#333}}
+.player{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin:10px 0;font-size:.9rem}
+.player label{display:flex;flex-direction:column;gap:2px;color:var(--muted)}
+.player label:has(input[type=checkbox]){flex-direction:row;align-items:center;gap:6px}
+.player input[type=range]{width:100%}
+.loopbtn.on{background:var(--accent2);color:#fff;border-radius:8px}
+.player label:first-child{grid-column:1/-1;flex-direction:row;align-items:center;gap:8px}
