@@ -3,7 +3,7 @@
   "id": "hk3",
   "course": "Cổ ngữ Pāli – Học kỳ 3",
   "author": "NS. Hiếu Liên",
-  "source": "Bài 1–3 HK3 (06/12 – 13/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
+  "source": "Bài 1–5 HK3 (06/12 – 20/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
   "status": "đang cập nhật – các bài tiếp theo sẽ được bổ sung"
  },
  "lessons": [
@@ -178,6 +178,63 @@
       ]
      ]
     }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Khả năng cách & bài tập",
+   "kind": "verb",
+   "tense": "optative",
+   "summary": [
+    "Khả năng cách diễn tả chủ từ có khả năng làm một việc: “có thể”, “có khả năng”. Cũng dùng để sai bảo, ước mong, cầu nguyện, hy vọng, khuyên nhủ.",
+    "Vĩ ngữ: -eyyāmi, -eyyāma (ngôi 1); -eyyāsi, -eyyātha (ngôi 2); -eyya, -eyyuṃ (ngôi 3). Ví dụ: paca → paceyya, kiṇā → kiṇeyya, karo → kareyya, dese → deseyya."
+   ],
+   "tables": [
+    {
+     "title": "Bất biến từ dùng với khả năng cách",
+     "head": [
+      "Pāli",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Sace / Yadi",
+       "nếu"
+      ],
+      [
+       "Ca",
+       "và"
+      ],
+      [
+       "Pi",
+       "cũng"
+      ],
+      [
+       "Na",
+       "không"
+      ],
+      [
+       "Viya",
+       "giống nhau, tương tự"
+      ],
+      [
+       "Vā",
+       "hoặc, hay là"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Điều kiện cách & bài tập",
+   "kind": "verb",
+   "tense": "conditional",
+   "tables": [],
+   "summary": [
+    "Điều kiện cách (câu điều kiện) diễn tả một sự việc xảy ra với điều kiện một sự việc khác xảy ra: “Nếu có cái này thì sẽ có cái kia”.",
+    "Vĩ ngữ: -(i)ssaṃ, -(i)ssamhā (ngôi 1); -(i)sse, -(i)ssatha (ngôi 2); -(i)ssā / -(i)ssa, -(i)ssaṃsu (ngôi 3). Đôi khi thêm ‘a’ ở trước: apacissā.",
+    "Mệnh đề điều kiện (thường mở đầu bằng Sace) đứng trước, dùng điều kiện cách; mệnh đề kết quả đứng sau, dùng điều kiện cách, khả năng cách hoặc tương lai."
    ]
   }
  ],
@@ -507,6 +564,219 @@
    "vi": "để làm (động từ nguyên mẫu)",
    "pos": "bất biến từ",
    "lesson": 3
+  },
+  {
+   "pali": "sace",
+   "vi": "nếu",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "yadi",
+   "vi": "nếu",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "ca",
+   "vi": "và",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "pi",
+   "vi": "cũng",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "na",
+   "vi": "không",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "viya",
+   "vi": "giống như, tương tự",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "vā",
+   "vi": "hoặc, hay là",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "bhavituṃ",
+   "vi": "để trở thành (động từ nguyên mẫu)",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "gāyituṃ",
+   "vi": "để hát (động từ nguyên mẫu)",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "vasituṃ",
+   "vi": "để sống (động từ nguyên mẫu)",
+   "pos": "bất biến từ",
+   "lesson": 4
+  },
+  {
+   "pali": "katheti",
+   "vi": "nói",
+   "pos": "động từ",
+   "lesson": 4
+  },
+  {
+   "pali": "bhuñjati",
+   "vi": "ăn",
+   "pos": "động từ",
+   "lesson": 4
+  },
+  {
+   "pali": "sakkoti",
+   "vi": "có thể",
+   "pos": "động từ",
+   "lesson": 4
+  },
+  {
+   "pali": "parivajjeti",
+   "vi": "tránh xa, từ bỏ",
+   "pos": "động từ",
+   "lesson": 4
+  },
+  {
+   "pali": "icchati",
+   "vi": "muốn",
+   "pos": "động từ",
+   "lesson": 4
+  },
+  {
+   "pali": "ocināti",
+   "vi": "hái, lượm",
+   "pos": "động từ",
+   "lesson": 4
+  },
+  {
+   "pali": "pūjeti",
+   "vi": "cúng dường, tôn kính",
+   "pos": "động từ",
+   "lesson": 4
+  },
+  {
+   "pali": "uggaṇhāti",
+   "vi": "học",
+   "pos": "động từ",
+   "lesson": 4
+  },
+  {
+   "pali": "gāyati",
+   "vi": "hát",
+   "pos": "động từ",
+   "lesson": 4
+  },
+  {
+   "pali": "pāpamitta",
+   "vi": "bạn xấu, ác hữu",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "sappurisa",
+   "vi": "người tốt, bậc thiện nhân",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "kumāra",
+   "vi": "cậu bé, đứa bé trai",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "putta",
+   "vi": "con trai",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "bhatta",
+   "vi": "cơm",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "trung"
+  },
+  {
+   "pali": "pāpa",
+   "vi": "điều ác",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "trung"
+  },
+  {
+   "pali": "paduma",
+   "vi": "hoa sen",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "trung"
+  },
+  {
+   "pali": "gīta",
+   "vi": "bài hát",
+   "pos": "danh từ",
+   "lesson": 4,
+   "gender": "trung"
+  },
+  {
+   "pali": "tatra",
+   "vi": "ở đó, đến đó",
+   "pos": "bất biến từ",
+   "lesson": 5
+  },
+  {
+   "pali": "ce",
+   "vi": "nếu",
+   "pos": "bất biến từ",
+   "lesson": 5
+  },
+  {
+   "pali": "labhati",
+   "vi": "được, có được",
+   "pos": "động từ",
+   "lesson": 5
+  },
+  {
+   "pali": "āgacchati",
+   "vi": "đến, trở về",
+   "pos": "động từ",
+   "lesson": 5
+  },
+  {
+   "pali": "sevaka",
+   "vi": "người giúp việc",
+   "pos": "danh từ",
+   "lesson": 5,
+   "gender": "nam",
+   "stem": "a"
+  },
+  {
+   "pali": "yāna",
+   "vi": "xe, phương tiện",
+   "pos": "danh từ",
+   "lesson": 5,
+   "gender": "trung"
   }
  ],
  "declensions": {
@@ -769,9 +1039,271 @@
      "để nó đặt vào trong"
     ]
    ]
+  },
+  "optative": {
+   "title": "Khả năng cách",
+   "endings": {
+    "sg": [
+     "eyyāmi",
+     "eyyāsi",
+     "eyya"
+    ],
+    "pl": [
+     "eyyāma",
+     "eyyātha",
+     "eyyuṃ"
+    ]
+   },
+   "note": "Diễn tả khả năng (có thể); cũng dùng để sai bảo, ước mong, cầu nguyện, hy vọng, khuyên nhủ (tương đương May, Might, Can, Could, Should, Would). Gốc động từ bỏ nguyên âm cuối rồi thêm vĩ ngữ. Thường đi với Sace / Yadi (nếu), ca, pi, na, viya, vā.",
+   "examples": [
+    {
+     "base": "paca",
+     "vi": "nấu – gốc tận cùng ‘a’",
+     "forms": {
+      "sg": [
+       "paceyyāmi",
+       "paceyyāsi",
+       "paceyya"
+      ],
+      "pl": [
+       "paceyyāma",
+       "paceyyātha",
+       "paceyyuṃ"
+      ]
+     }
+    },
+    {
+     "base": "kiṇā",
+     "vi": "mua – gốc tận cùng ‘ā’",
+     "forms": {
+      "sg": [
+       "kiṇeyyāmi",
+       "kiṇeyyāsi",
+       "kiṇeyya"
+      ],
+      "pl": [
+       "kiṇeyyāma",
+       "kiṇeyyātha",
+       "kiṇeyyuṃ"
+      ]
+     }
+    },
+    {
+     "base": "karo",
+     "vi": "làm – gốc tận cùng ‘o’",
+     "forms": {
+      "sg": [
+       "kareyyāmi",
+       "kareyyāsi",
+       "kareyya"
+      ],
+      "pl": [
+       "kareyyāma",
+       "kareyyātha",
+       "kareyyuṃ"
+      ]
+     }
+    },
+    {
+     "base": "dese",
+     "vi": "giảng – gốc tận cùng ‘e’",
+     "forms": {
+      "sg": [
+       "deseyyāmi",
+       "deseyyāsi",
+       "deseyya"
+      ],
+      "pl": [
+       "deseyyāma",
+       "deseyyātha",
+       "deseyyuṃ"
+      ]
+     }
+    }
+   ]
+  },
+  "conditional": {
+   "title": "Điều kiện cách",
+   "endings": {
+    "sg": [
+     "(i)ssaṃ",
+     "(i)sse",
+     "(i)ssā, -(i)ssa"
+    ],
+    "pl": [
+     "(i)ssamhā",
+     "(i)ssatha",
+     "(i)ssaṃsu"
+    ]
+   },
+   "note": "Diễn tả một sự việc xảy ra với điều kiện một sự việc khác xảy ra (Nếu có cái này thì sẽ có cái kia). Đôi khi thêm ‘a’ trước động từ: pacissā / apacissā. Câu điều kiện có 2 mệnh đề: mệnh đề điều kiện đứng trước (động từ ở điều kiện cách), mệnh đề kết quả đứng sau (điều kiện cách, khả năng cách hoặc tương lai).",
+   "examples": [
+    {
+     "base": "paca",
+     "vi": "nấu – gốc tận cùng ‘a’",
+     "forms": {
+      "sg": [
+       "pacissaṃ / apacissaṃ",
+       "pacisse / apacisse",
+       "pacissā / apacissā / pacissa / apacissa"
+      ],
+      "pl": [
+       "pacissamhā / apacissamhā",
+       "pacissatha / apacissatha",
+       "pacissaṃsu / apacissaṃsu"
+      ]
+     }
+    },
+    {
+     "base": "bhava",
+     "vi": "thì, là, ở (√bhū)",
+     "forms": {
+      "sg": [
+       "bhavissaṃ / abhavissaṃ",
+       "bhavisse / abhavisse",
+       "bhavissā / abhavissā / bhavissa / abhavissa"
+      ],
+      "pl": [
+       "bhavissamhā / abhavissamhā",
+       "bhavissatha / abhavissatha",
+       "bhavissaṃsu / abhavissaṃsu"
+      ]
+     }
+    },
+    {
+     "base": "kiṇā",
+     "vi": "mua – gốc tận cùng ‘ā’",
+     "forms": {
+      "sg": [
+       "kiṇissaṃ / akiṇissaṃ",
+       "kiṇisse / akiṇisse",
+       "kiṇissā / akiṇissā / kiṇissa / akiṇissa"
+      ],
+      "pl": [
+       "kiṇissamhā / akiṇissamhā",
+       "kiṇissatha / akiṇissatha",
+       "kiṇissaṃsu / akiṇissaṃsu"
+      ]
+     }
+    },
+    {
+     "base": "karo",
+     "vi": "làm – gốc tận cùng ‘o’",
+     "forms": {
+      "sg": [
+       "karissaṃ / akarissaṃ",
+       "karisse / akarisse",
+       "karissā / akarissā / karissa / akarissa"
+      ],
+      "pl": [
+       "karissamhā / akarissamhā",
+       "karissatha / akarissatha",
+       "karissaṃsu / akarissaṃsu"
+      ]
+     }
+    },
+    {
+     "base": "dese",
+     "vi": "giảng – gốc tận cùng ‘e’",
+     "forms": {
+      "sg": [
+       "desessaṃ / adesessaṃ",
+       "desesse / adesesse",
+       "desessā / adesessā / desessa / adesessa"
+      ],
+      "pl": [
+       "desessamhā / adesessamhā",
+       "desessatha / adesessatha",
+       "desessaṃsu / adesessaṃsu"
+      ]
+     }
+    }
+   ]
   }
  },
  "pronounForms": [],
+ "extraForms": [
+  [
+   "bhattaṃ",
+   "bhatta",
+   "cơm",
+   "danh từ",
+   "trung tánh, đối cách số ít",
+   4
+  ],
+  [
+   "pāpaṃ",
+   "pāpa",
+   "điều ác",
+   "danh từ",
+   "trung tánh, đối cách số ít",
+   4
+  ],
+  [
+   "yānaṃ",
+   "yāna",
+   "xe, phương tiện",
+   "danh từ",
+   "trung tánh, đối cách số ít",
+   5
+  ],
+  [
+   "padumāni",
+   "paduma",
+   "hoa sen",
+   "danh từ",
+   "trung tánh, chủ / đối cách số nhiều",
+   4
+  ],
+  [
+   "gītāni",
+   "gīta",
+   "bài hát",
+   "danh từ",
+   "trung tánh, chủ / đối cách số nhiều",
+   4
+  ],
+  [
+   "dānāni",
+   "dāna",
+   "vật bố thí, sự bố thí",
+   "danh từ",
+   "trung tánh, chủ / đối cách số nhiều",
+   3
+  ],
+  [
+   "cīvarāni",
+   "cīvara",
+   "y (áo của chư Tăng)",
+   "danh từ",
+   "trung tánh, chủ / đối cách số nhiều",
+   3
+  ],
+  [
+   "kusalakammāni",
+   "kusalakamma",
+   "thiện nghiệp",
+   "danh từ",
+   "trung tánh, chủ / đối cách số nhiều",
+   3
+  ],
+  [
+   "tāni",
+   "ta",
+   "chúng, những cái ấy",
+   "đại từ",
+   "trung tánh, chủ / đối cách số nhiều",
+   4
+  ],
+  [
+   "aham",
+   "ahaṃ",
+   "tôi",
+   "đại từ",
+   "ahaṃ đứng trước pi: aham pi (tôi cũng)",
+   4
+  ]
+ ],
  "texts": [],
  "sentences": [
   {
@@ -868,6 +1400,61 @@
    "pali": "Tumhe kusalakammāni katuṃ ussahatha.",
    "vi": "Các bạn hãy cố gắng làm các thiện nghiệp.",
    "lesson": 3
+  },
+  {
+   "pali": "Yadi so katheyya, aham pi katheyyāmi.",
+   "vi": "Nếu anh ấy có thể nói, tôi cũng có thể nói.",
+   "lesson": 4
+  },
+  {
+   "pali": "Sace so bhattaṃ paceyya, ahaṃ bhuñjeyyāmi.",
+   "vi": "Nếu anh ta có thể nấu cơm, tôi có thể ăn.",
+   "lesson": 4
+  },
+  {
+   "pali": "Sace tvaṃ dhammaṃ suṇeyyāsi, dhammena vasituṃ sakkissasi.",
+   "vi": "Nếu bạn có thể nghe giáo Pháp, bạn sẽ sống theo Pháp.",
+   "lesson": 4
+  },
+  {
+   "pali": "Yadi tvaṃ pāpamitte parivajjeyyāsi, tvaṃ sappuriso bhavissasi.",
+   "vi": "Nếu bạn có thể tránh xa bạn xấu, bạn sẽ trở thành người tốt.",
+   "lesson": 4
+  },
+  {
+   "pali": "Yadi tumhe sappurisā bhavituṃ iccheyyātha, tumhe pāpaṃ parivajjeyyātha.",
+   "vi": "Nếu các bạn muốn trở thành người tốt, các bạn nên tránh xa điều ác.",
+   "lesson": 4
+  },
+  {
+   "pali": "Sace tumhe padumāni ocineyyātha, kumārā tāni Buddhassa pūjeyyuṃ.",
+   "vi": "Nếu các bạn hái những hoa sen, các cậu bé có thể cúng dường chúng đến Đức Phật.",
+   "lesson": 4
+  },
+  {
+   "pali": "Sace mayaṃ sappurisā bhaveyyāma, puttā pi sappurisā bhaveyyuṃ.",
+   "vi": "Nếu chúng ta là người tốt, các con cũng có thể là người tốt.",
+   "lesson": 4
+  },
+  {
+   "pali": "Yadi te gītāni gāyituṃ uggaṇheyyuṃ, ahaṃ pi uggaṇheyyāmi.",
+   "vi": "Nếu họ có thể học hát các bài hát, tôi cũng có thể học.",
+   "lesson": 4
+  },
+  {
+   "pali": "Sace so agamissā, aham pi tatra agamissaṃ.",
+   "vi": "Nếu anh ta đi đến đó, thì tôi cũng muốn đi.",
+   "lesson": 5
+  },
+  {
+   "pali": "So ce yānaṃ labhissā, āgacchissā.",
+   "vi": "Nếu anh ta có xe, thì (anh ta) đến rồi.",
+   "lesson": 5
+  },
+  {
+   "pali": "Sace te bhattaṃ apacissaṃsu, amhākaṃ sevakā bhuñjissanti.",
+   "vi": "Nếu họ nấu cơm, thì những người giúp việc của chúng tôi sẽ ăn.",
+   "lesson": 5
   }
  ],
  "exercises": {
@@ -1579,6 +2166,510 @@
     "q": "Cầu mong chư thiên che chở cho con và cháu của chúng tôi.",
     "answer": "Devā amhākaṃ puttaṃ ca nattāraṃ ca rakkhantu.",
     "answerSource": "Claude soạn – cần duyệt"
+   }
+  ],
+  "4": [
+   {
+    "type": "fill",
+    "q": "Paca (nấu) → n1 | si | kn",
+    "hint": "",
+    "answer": "paceyyāmi",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Paca (nấu) → n3 | sn | kn",
+    "hint": "",
+    "answer": "paceyyuṃ",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Kiṇā (mua) → n2 | si | kn",
+    "hint": "",
+    "answer": "kiṇeyyāsi",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Kiṇā (mua) → n1 | sn | kn",
+    "hint": "",
+    "answer": "kiṇeyyāma",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Karo (làm) → n3 | si | kn",
+    "hint": "",
+    "answer": "kareyya",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Karo (làm) → n2 | sn | kn",
+    "hint": "",
+    "answer": "kareyyātha",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Dese (giảng) → n1 | si | kn",
+    "hint": "",
+    "answer": "deseyyāmi",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Dese (giảng) → n3 | sn | kn",
+    "hint": "",
+    "answer": "deseyyuṃ",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Yadi so katheyya, aham pi ___. (katheti – nói, n1 | si | kn)",
+    "hint": "",
+    "answer": "katheyyāmi",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "fill",
+    "q": "Sace so bhattaṃ ___, ahaṃ bhuñjeyyāmi. (pacati – nấu, n3 | si | kn)",
+    "hint": "",
+    "answer": "paceyya",
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Yadi tvaṃ pāpamitte parivajjeyyāsi, tvaṃ sappuriso bhavissasi.",
+    "answer": "Nếu bạn có thể tránh xa bạn xấu, bạn sẽ trở thành người tốt.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Yadi tumhe sappurisā bhavituṃ iccheyyātha, tumhe pāpaṃ parivajjeyyātha.",
+    "answer": "Nếu các bạn muốn trở thành người tốt, các bạn nên tránh xa điều ác.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sace tumhe padumāni ocineyyātha, kumārā tāni Buddhassa pūjeyyuṃ.",
+    "answer": "Nếu các bạn hái những hoa sen, các cậu bé có thể cúng dường chúng đến Đức Phật.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Sace mayaṃ sappurisā bhaveyyāma, puttā pi sappurisā bhaveyyuṃ.",
+    "answer": "Nếu chúng ta là người tốt, các con cũng có thể là người tốt.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "pv",
+    "q": "Yadi te gītāni gāyituṃ uggaṇheyyuṃ, ahaṃ pi uggaṇheyyāmi.",
+    "answer": "Nếu họ có thể học hát các bài hát, tôi cũng có thể học.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Nếu các bạn kính trọng những bậc thiện trí, các bạn sẽ học được Chánh pháp.",
+    "answer": "Sace tumhe paṇḍite pūjeyyātha, tumhe saddhammaṃ uggaṇhissatha.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Nếu người con trai có thể học chăm chỉ, anh ấy có thể trở thành người thông thái.",
+    "answer": "Sace putto ussāhena uggaṇheyya, so paṇḍito bhaveyya.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Nếu chúng ta bố thí thức ăn cho các vị Tỳ-kheo, các vị ấy có thể chúc phúc cho chúng ta.",
+    "answer": "Sace mayaṃ bhikkhūnaṃ āhāraṃ dadeyyāma, te amhākaṃ maṅgalaṃ vadeyyuṃ.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Nếu những người đàn ông từ bỏ điều ác, họ có thể sống an vui.",
+    "answer": "Sace purisā pāpaṃ parivajjeyyuṃ, te sukhena vaseyyuṃ.",
+    "answerSource": "Claude soạn – cần duyệt"
+   },
+   {
+    "type": "translate",
+    "dir": "vp",
+    "q": "Nếu tôi có thể học tiếng Pāli, tôi cũng có thể đọc những bài kinh của Đức Phật.",
+    "answer": "Sace ahaṃ Pālibhāsaṃ uggaṇheyyāmi, ahaṃ pi Buddhassa suttāni paṭheyyāmi.",
+    "answerSource": "Claude soạn – cần duyệt"
+   }
+  ],
+  "5": [
+   {
+    "type": "mcq",
+    "q": "Điều kiện cách chủ yếu diễn tả điều gì?",
+    "options": [
+     "Một mệnh lệnh cần được thực hiện",
+     "Một sự việc xảy ra với điều kiện một sự việc khác xảy ra",
+     "Một hành động đang diễn ra ở hiện tại",
+     "Một hành động đã hoàn tất trong quá khứ"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Trong câu điều kiện thường có những thành phần nào?",
+    "options": [
+     "Một mệnh đề nguyên nhân và một mệnh đề nhượng bộ",
+     "Một mệnh đề hỏi và một mệnh đề đáp",
+     "Một mệnh đề điều kiện và một mệnh đề kết quả",
+     "Một mệnh đề chính và một lời cảm thán"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Từ nào thường được dùng để mở đầu mệnh đề điều kiện trong bài học?",
+    "options": [
+     "Sace",
+     "Atha",
+     "Eva",
+     "Ca"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Theo bài học, động từ trong mệnh đề điều kiện thường được chia ở cách nào?",
+    "options": [
+     "Chỉ hiện tại",
+     "Chỉ mệnh lệnh cách",
+     "Điều kiện cách",
+     "Chỉ quá khứ"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Mệnh đề kết quả trong câu điều kiện có thể sử dụng hình thức động từ nào?",
+    "options": [
+     "Điều kiện cách",
+     "Điều kiện cách, khả năng cách hoặc tương lai",
+     "Mệnh lệnh cách",
+     "Thì hiện tại"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Vĩ ngữ điều kiện cách ngôi thứ nhất số ít là hình thức nào?",
+    "options": [
+     "-issaṃ",
+     "-isse",
+     "-issā",
+     "-issaṃsu"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Vĩ ngữ điều kiện cách ngôi thứ nhất số nhiều là hình thức nào?",
+    "options": [
+     "-issatha",
+     "-issamhā",
+     "-issaṃsu",
+     "-isse"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Vĩ ngữ điều kiện cách ngôi thứ hai số ít là hình thức nào?",
+    "options": [
+     "-issaṃ",
+     "-issā",
+     "-isse",
+     "-issamhā"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Vĩ ngữ điều kiện cách ngôi thứ hai số nhiều là hình thức nào?",
+    "options": [
+     "-issatha",
+     "-issamhā",
+     "-issaṃsu",
+     "-issaṃ"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức nào sau đây có thể là vĩ ngữ điều kiện cách ngôi thứ ba số ít?",
+    "options": [
+     "-issamhā",
+     "-issatha",
+     "-issā",
+     "-issaṃsu"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Vĩ ngữ điều kiện cách ngôi thứ ba số nhiều là hình thức nào?",
+    "options": [
+     "-issaṃsu",
+     "-issaṃ",
+     "-isse",
+     "-issamhā"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Động từ căn √Pac có nghĩa là gì?",
+    "options": [
+     "Đi",
+     "Nấu",
+     "Mua",
+     "Giảng"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ nhất số ít của động từ paca?",
+    "options": [
+     "Pacisse",
+     "Pacissaṃ",
+     "Pacissatha",
+     "Pacissaṃsu"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ hai số nhiều của động từ paca?",
+    "options": [
+     "Pacissamhā",
+     "Pacissā",
+     "Pacissatha",
+     "Pacissaṃsu"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ ba số nhiều của động từ paca?",
+    "options": [
+     "Pacissaṃsu",
+     "Pacissaṃ",
+     "Pacisse",
+     "Pacissamhā"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Động từ căn √Bhū có nghĩa là gì?",
+    "options": [
+     "Thì, là, ở",
+     "Mua",
+     "Làm",
+     "Thấy"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ nhất số nhiều của bhava?",
+    "options": [
+     "Bhavisse",
+     "Bhavissamhā",
+     "Bhavissatha",
+     "Bhavissaṃsu"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ ba số ít của bhava?",
+    "options": [
+     "Bhavissatha",
+     "Bhavissamhā",
+     "Bhavissa hoặc bhavissā",
+     "Bhavissaṃsu"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Động từ cơ bản kiṇā được hình thành từ căn √Kī, có nghĩa là gì?",
+    "options": [
+     "Nấu",
+     "Mua",
+     "Giảng",
+     "Làm"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ nhất số ít của kiṇā?",
+    "options": [
+     "Akiṇisse",
+     "Akiṇissaṃ",
+     "Akiṇissatha",
+     "Akiṇissaṃsu"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ hai số nhiều của kiṇā?",
+    "options": [
+     "Akiṇissamhā",
+     "Akiṇissā",
+     "Akiṇissatha",
+     "Akiṇissaṃsu"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Động từ cơ bản karo thuộc nhóm gốc động từ tận cùng bằng âm nào?",
+    "options": [
+     "A",
+     "Ā",
+     "O",
+     "E"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ nhất số ít của karo?",
+    "options": [
+     "Akarissaṃ",
+     "Akarisse",
+     "Akarissatha",
+     "Akarissaṃsu"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ ba số nhiều của karo?",
+    "options": [
+     "Akarissā",
+     "Akarisse",
+     "Akarissaṃsu",
+     "Akarissamhā"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Động từ dese có nghĩa là gì?",
+    "options": [
+     "Mua",
+     "Giảng",
+     "Nấu",
+     "Ở"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ nhất số ít của dese?",
+    "options": [
+     "Adesesse",
+     "Adesessaṃ",
+     "Adesessatha",
+     "Adesessaṃsu"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức điều kiện cách ngôi thứ hai số ít của dese?",
+    "options": [
+     "Adesessaṃ",
+     "Adesessamhā",
+     "Adesesse",
+     "Adesessā"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Trong ví dụ “Sace so agamissā, ahampi tatra agamissaṃ”, từ agamissā được xác định là hình thức nào?",
+    "options": [
+     "Điều kiện cách, ngôi thứ ba số ít",
+     "Điều kiện cách, ngôi thứ nhất số ít",
+     "Khả năng cách, ngôi thứ ba số ít",
+     "Tương lai, ngôi thứ ba số ít"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Trong câu “Sace te bhattaṃ apacissaṃsu, amhākaṃ sevakā bhuñjissanti”, động từ apacissaṃsu có chủ ngữ là ai?",
+    "options": [
+     "Tôi",
+     "Bạn",
+     "Họ",
+     "Những người giúp việc"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Theo ví dụ trong bài, “Sace so yānaṃ labhissā, āgacchissā” diễn tả ý nghĩa nào?",
+    "options": [
+     "Nếu anh ta có xe thì anh ta sẽ/đã đến",
+     "Anh ta có xe và đang đi",
+     "Vì anh ta có xe nên anh ta đã nấu cơm",
+     "Anh ta hãy mua xe rồi đi"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
    }
   ]
  }

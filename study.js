@@ -134,7 +134,7 @@ const Study = (() => {
   }
 
   /* ---------- phân tích câu ---------- */
-  const NOUN_RE = /^(.+ cách), (số ít|số nhiều)$/, VERB_RE = /^(hiện tại|tương lai|quá khứ|mệnh lệnh), ngôi \d (số ít|số nhiều)$/;
+  const NOUN_RE = /^(.+ cách), (số ít|số nhiều)$/, VERB_RE = /^(hiện tại|tương lai|quá khứ|mệnh lệnh|khả năng|điều kiện), ngôi \d (số ít|số nhiều)$/;
   function parseSources() {
     const s = D.sentences.map(x => ({ ...x, from: lessonLabel(String(x.lesson)) }));
     return SEM === 'hk1' ? s.concat(G.texts.flatMap(t => t.lines.map(l => ({ ...l, from: t.title })))) : s;
@@ -228,7 +228,7 @@ const Study = (() => {
       ${P.conj ? `<section><h2>Chia động từ</h2>${tenses.map(t => { const c = G.conjugation[t];
         return `<div class="keep"><h3>${esc(c.title)} (${TCODE[t]})</h3><table class="ptable"><tr><th>Ngôi</th><th>si</th><th>sn</th></tr>${P3.map((p, i) => `<tr><td>n${i + 1} (${esc(p.vi)})</td><td class="pali">-${esc(c.endings.sg[i])}</td><td class="pali">-${esc(c.endings.pl[i])}</td></tr>`).join('')}</table>
         ${c.examples.map(e => `<p class="pali"><b>${esc(e.base)}</b> (${esc(e.vi)}): ${esc(e.forms.sg.join(', '))} | ${esc(e.forms.pl.join(', '))}</p>`).join('')}</div>`; }).join('') || '<p class="muted">Học kỳ này không có thì động từ mới.</p>'}</section>` : ''}
-      <p class="muted">Ký hiệu: c1–c8 = cách 1–8; n1–n3 = ngôi; si = số ít; sn = số nhiều; ht/tl/qk/ml = hiện tại/tương lai/quá khứ/mệnh lệnh.</p><p class="muted ponly">Theo tài liệu của NS. Hiếu Liên · victornguyen85.github.io/hoc-pali</p></div>`;
+      <p class="muted">Ký hiệu: c1–c8 = cách 1–8; n1–n3 = ngôi; si = số ít; sn = số nhiều; ht/tl/qk/ml/kn/dk = hiện tại/tương lai/quá khứ/mệnh lệnh/khả năng/điều kiện.</p><p class="muted ponly">Theo tài liệu của NS. Hiếu Liên · victornguyen85.github.io/hoc-pali</p></div>`;
     view.querySelectorAll('[data-o]').forEach(c => c.onchange = () => { P[c.dataset.o] = c.checked; store.set('printOpt', P); print(); });
     $('#pr').onclick = () => window.print();
   }
