@@ -61,7 +61,7 @@ guide("tu-loai", "hk1", "Từ loại: xếp các từ Pāli vào nhóm",
          tip="Gặp *ca* (và), *vā* (hoặc), *na* (không), *ajja* (hôm nay): cứ dịch ngay, không cần tra bảng.")],
       [("Từ nào **không** đổi hình trong mọi câu?", ["*nara* (người đàn ông)", "*ajja* (hôm nay)", "*gacchati* (đi)"], 1, "*Ajja* là trạng từ, thuộc nhóm bất biến từ."),
        ("*Harati* là mang đi. Vậy *āharati* là:", ["mang lại", "không mang", "đã mang"], 0, "Tiếp đầu ngữ *ā-* làm hướng của hành động đổi về phía người nói.")],
-      video=[("kLx2Jy2sInU", "18:38", "Từ loại tiếng Pāli", K11)], lessons=["hk1:4b"])
+      video=[("kLx2Jy2sInU", "15:35", "Từ loại tiếng Pāli", K11)], lessons=["hk1:4b"])
 
 guide("nen-tang", "hk1", "Biến cách là gì? Bốn khái niệm phải nắm trước",
       "Tánh, số, vĩ ngữ, cách. Nắm bốn chữ này thì mọi bảng biến cách đều đọc được.",
@@ -155,7 +155,7 @@ guide("nam-i", "hk1", "Nam tánh vĩ ngữ “i”: so với bảng “a”",
              ("Dīpayo girimhi vasanti.", "Những con báo sống trên núi.", "*dīpayo* là số nhiều, nên động từ là *vasanti*; *girimhi* [c7]")])],
       [("“Những vị tu sĩ” làm chủ từ, từ *muni*, là:", ["munino", "munayo", "muninā"], 1, "Cách 1 số nhiều: *munī* hoặc *munayo*."),
        ("“Của nhà vua”, từ *bhūpati*, là:", ["bhūpatino", "bhūpatiṃ", "bhūpatayo"], 0, "Cách 6 số ít: *-ino* hoặc *-issa*.")],
-      video=[("gWGUgCby8xI", "47:42", "Nam tánh vĩ ngữ “i”, cách 1 đến 4", K11), ("C_HvWjHzTPM", "0:00", "Nam tánh vĩ ngữ “i”, cách 5 đến 8", K11)],
+      video=[("gWGUgCby8xI", "47:42", "Nam tánh vĩ ngữ “i”, cách 1 đến 4", K11), ("C_HvWjHzTPM", "59:56", "Nam tánh vĩ ngữ “i”, cách 5 đến 8", K11)],
       decl=["nam_i"], lessons=["hk1:11", "hk1:12"])
 
 guide("nam-ii", "hk2", "Nam tánh vĩ ngữ “ī”: chỉ khác bảng “i” vài ô",
@@ -260,7 +260,7 @@ guide("nu-aa", "hk3", "Nữ tánh vĩ ngữ “ā”: một đuôi dùng cho nă
       [("*Sālāyaṃ* nghĩa là:", ["của giảng đường", "ở trong giảng đường", "từ giảng đường"], 1, "Đuôi *-āyaṃ* chỉ có ở cách 7."),
        ("“Hỡi cô gái!”, từ *kaññā*, là:", ["kaññe", "kaññaṃ", "kaññāya"], 0, "Hô cách số ít của nữ tánh “ā” là *-e*."),
        ("*Bhariyānaṃ* là cách nào?", ["Cách 1 hoặc 2 số nhiều", "Cách 4 hoặc 6 số nhiều", "Cách 7 số nhiều"], 1, "Đuôi *-ānaṃ*: cho, của những người vợ.")],
-      video=[("yQ2DMEtn4ao", "0:00", "Danh từ nữ tánh vĩ ngữ “ā”", K11), ("T_ZEH9LIVkI", "8:40", "Nữ tánh vĩ ngữ “ā”", K8)], decl=["nu_aa"], lessons=["hk3:6"])
+      video=[("yQ2DMEtn4ao", "1:28", "Danh từ nữ tánh vĩ ngữ “ā”", K11)], decl=["nu_aa"], lessons=["hk3:6"])
 
 # ==================== ĐỘNG TỪ ====================
 guide("dong-tu", "hk1", "Động từ Pāli được ghép từ những phần nào?",
@@ -383,7 +383,7 @@ guide("kha-nang", "hk3", "Khả năng cách: có thể, nên",
              ("Yadi so katheyya, aham pi katheyyāmi.", "Nếu anh ấy có thể nói, tôi cũng có thể nói.", "")])],
       [("“Bạn có thể nghe” (*suṇāti*) là:", ["suṇāsi", "suṇeyyāsi", "suṇeyya"], 1, "Ngôi 2 số ít: *-eyyāsi*."),
        ("*Bhaveyyuṃ* là ngôi nào?", ["Ngôi 1 số nhiều", "Ngôi 3 số nhiều", "Ngôi 3 số ít"], 1, "*-eyyuṃ*: họ có thể trở thành.")],
-      video=[("DD8OxmF5xNQ", "1:05:28", "Khả năng cách", K11)], conj=["optative"], lessons=["hk3:4"])
+      video=[("DD8OxmF5xNQ", "1:05:40", "Khả năng cách", K11)], conj=["optative"], lessons=["hk3:4"])
 
 guide("dieu-kien", "hk3", "Điều kiện cách: nếu có cái này thì có cái kia",
       "Một câu, hai vế: vế điều kiện và vế kết quả.",
@@ -447,8 +447,91 @@ guide("dai-tu", "hk2", "Đại từ nhân xưng: tôi, bạn, anh ấy",
        ("Từ nào không thể đứng đầu câu?", ["mayaṃ", "vo", "amhākaṃ"], 1, "*Me, te* (bạn), *no, vo* là dạng ngắn, không đứng đầu câu.")],
       video=[("yT-FmolNItc", "3:08", "Đại từ nhân xưng", K11)], lessons=["hk2:9"])
 
+# Các đoạn Ni Sư giảng trong video, dùng cho nút "Nghe Ni Sư giảng" ở trang bài học, bảng ngữ pháp và bài tập.
+# (học kỳ:bài, loại, video, phút bắt đầu, tên đoạn); lt = lý thuyết, bt = hướng dẫn bài tập.
+# Phút bắt đầu lấy theo phụ đề của video. Video 825koF03mS4 không có phụ đề nên mở từ đầu.
+PARTS = [
+    ("hk1:1", "lt", "btWH0ihTHVY", "5:56", "Giới thiệu tổng quan"),
+    ("hk1:1", "bt", "btWH0ihTHVY", "1:44:52", "10 câu trắc nghiệm về tổng quan"),
+    ("hk1:2", "lt", "btWH0ihTHVY", "1:55:41", "Câu niệm Phật"),
+    ("hk1:2", "lt", "btWH0ihTHVY", "2:33:28", "Kệ hồi hướng"),
+    ("hk1:3", "lt", "Nbp69hqLKzA", "37:14", "Mẫu tự, nguyên âm và phụ âm"),
+    ("hk1:3", "lt", "Nbp69hqLKzA", "46:14", "Cách phát âm"),
+    ("hk1:4b", "lt", "kLx2Jy2sInU", "15:35", "Từ loại tiếng Pāli"),
+    ("hk1:4", "lt", "nauCQTy0Kvo", "7:51", "Kệ Pháp Cú số 1"),
+    ("hk1:4", "lt", "nauCQTy0Kvo", "1:02:06", "Kệ Pháp Cú số 2"),
+    ("hk1:5", "lt", "ajbxEz69kXU", "27:35", "Tánh, số, cách"),
+    ("hk1:5", "lt", "ajbxEz69kXU", "53:49", "Bảng biến cách vĩ ngữ “a”"),
+    ("hk1:5", "lt", "ajbxEz69kXU", "1:05:39", "Cách 1 đến cách 4"),
+    ("hk1:5,hk1:7", "bt", "ajbxEz69kXU", "1:36:25", "Vĩ ngữ “a”, cách 1 đến 4"),
+    ("hk1:6", "lt", "ajbxEz69kXU", "2:08:39", "Cách 5 đến cách 8"),
+    ("hk1:6,hk1:7", "bt", "ajbxEz69kXU", "2:30:50", "Vĩ ngữ “a”, cách 5 đến 8"),
+    ("hk1:8", "lt", "xsYNBJAnLaw", "8:12", "Ôn khái quát bài 1 đến 7"),
+    ("hk1:8", "bt", "CbezFtgFyjw", "24:47", "Ôn thi giữa kỳ 1"),
+    ("hk1:8", "bt", "kLx2Jy2sInU", "51:11", "Sửa bài thi giữa kỳ 1"),
+    ("hk1:9", "lt", "sOJakf5WEXA", "21:57", "Các thành phần của động từ"),
+    ("hk1:9", "lt", "sOJakf5WEXA", "35:23", "Chia động từ thì hiện tại"),
+    ("hk1:9,hk1:10", "bt", "sOJakf5WEXA", "1:16:48", "Phân tích và dịch, thì hiện tại"),
+    ("hk1:9,hk1:10", "bt", "CbezFtgFyjw", "0:49", "Phân tích và dịch, thì hiện tại (tiếp)"),
+    ("hk1:11", "lt", "gWGUgCby8xI", "47:42", "Vĩ ngữ “i”, cách 1 đến 4"),
+    ("hk1:11,hk1:13", "bt", "gWGUgCby8xI", "1:49:56", "Vĩ ngữ “i”: biến cách và trắc nghiệm"),
+    ("hk1:11,hk1:13", "bt", "gWGUgCby8xI", "2:35:58", "Vĩ ngữ “i”: dịch câu 1 đến 3"),
+    ("hk1:11,hk1:13", "bt", "C_HvWjHzTPM", "19:17", "Vĩ ngữ “i”: dịch câu 4 đến 10"),
+    ("hk1:12", "lt", "C_HvWjHzTPM", "59:56", "Vĩ ngữ “i”, cách 5 đến 8"),
+    ("hk1:12,hk1:13", "bt", "C_HvWjHzTPM", "1:46:23", "Vĩ ngữ “i”, cách 5 đến 8: biến cách và từ vựng"),
+    ("hk1:12,hk1:13", "bt", "C_HvWjHzTPM", "1:59:52", "Vĩ ngữ “i”, cách 5 đến 8: dịch câu"),
+    ("hk1:14", "lt", "h9Ut2Rm3AsA", "52:36", "Chia động từ thì tương lai"),
+    ("hk1:14", "lt", "lOW_0riKd1Y", "0:14", "Nhắc lại cách chia thì tương lai"),
+    ("hk1:14,hk1:15", "bt", "lOW_0riKd1Y", "9:42", "Động từ thì tương lai"),
+    ("hk1:16", "bt", "lOW_0riKd1Y", "25:59", "Ôn thi cuối kỳ 1"),
+    ("hk2:1", "lt", "PmcNItiepWo", "55:05", "Động từ thì quá khứ"),
+    ("hk2:1,hk2:2", "bt", "PmcNItiepWo", "1:26:44", "Chia động từ sang quá khứ"),
+    ("hk2:1,hk2:2", "bt", "PmcNItiepWo", "2:02:42", "Phân tích và dịch, thì quá khứ"),
+    ("hk2:3", "lt", "KcLgfHAfLUQ", "16:22", "Các loại động từ Pāli"),
+    ("hk2:3", "bt", "KcLgfHAfLUQ", "59:31", "Chia các nhóm động từ"),
+    ("hk2:3", "bt", "KcLgfHAfLUQ", "1:04:32", "Dịch động từ sang tiếng Việt"),
+    ("hk2:4", "lt", "c3wtSswbDiQ", "12:33", "Nam tánh vĩ ngữ “ī”"),
+    ("hk2:4,hk2:5", "bt", "AtqlFY_SID4", "22:55", "Vĩ ngữ “ī”: biến cách"),
+    ("hk2:4,hk2:5", "bt", "AtqlFY_SID4", "30:25", "Vĩ ngữ “ī”: điền vào chỗ trống"),
+    ("hk2:4,hk2:5", "bt", "AtqlFY_SID4", "41:51", "Vĩ ngữ “ī”: dịch câu"),
+    ("hk2:6", "lt", "SKPnhC5J1uE", "1:47", "Cú pháp và cách dịch nghĩa câu"),
+    ("hk2:6,hk2:7", "bt", "-eju3wcuUqY", "9:03", "Tìm chủ từ, túc từ, động từ"),
+    ("hk2:6,hk2:7", "bt", "-eju3wcuUqY", "53:08", "Cú pháp: dịch câu"),
+    ("hk2:8", "bt", "-eju3wcuUqY", "1:21:30", "Ôn thi giữa kỳ 2"),
+    ("hk2:9", "lt", "yT-FmolNItc", "3:08", "Đại từ nhân xưng"),
+    ("hk2:9,hk2:10", "bt", "tX8SqyGd4Ho", "19:50", "Đại từ: dịch Pāli sang Việt"),
+    ("hk2:9,hk2:10", "bt", "tX8SqyGd4Ho", "1:00:39", "Đại từ: dịch Việt sang Pāli"),
+    ("hk2:11", "lt", "825koF03mS4", "0:00", "Nam tánh vĩ ngữ “u”"),
+    ("hk2:12", "lt", "Y-piiIjQXk0", "8:34", "Danh từ vĩ ngữ “u” dị biệt"),
+    ("hk2:12", "bt", "Y-piiIjQXk0", "1:04:21", "Dị biệt ngữ: 25 câu trắc nghiệm"),
+    ("hk2:11,hk2:12,hk2:13", "bt", "d2Awf4tMXB4", "1:58", "Vĩ ngữ “u”: dịch Pāli sang Việt"),
+    ("hk2:11,hk2:12,hk2:13", "bt", "d2Awf4tMXB4", "44:54", "Vĩ ngữ “u”: dịch Việt sang Pāli"),
+    ("hk2:14", "lt", "-xzrfY0lMWs", "8:36", "Nam tánh vĩ ngữ “vantu, mantu”"),
+    ("hk2:14", "bt", "-xzrfY0lMWs", "1:07:06", "Vantu, mantu: 30 câu trắc nghiệm"),
+    ("hk2:14,hk2:15", "bt", "yoAChA9iwtY", "7:28", "Vantu, mantu: điền dạng đúng"),
+    ("hk2:14,hk2:15", "bt", "yoAChA9iwtY", "28:17", "Vantu, mantu: phân tích và dịch"),
+    ("hk2:16", "lt", "xmEzg0dWvpc", "1:13", "Ôn lý thuyết học kỳ 2"),
+    ("hk2:16", "bt", "xmEzg0dWvpc", "51:26", "Ôn thi cuối kỳ 2: phân tích và dịch"),
+    ("hk3:1", "lt", "xxea5pO2it8", "39:08", "Nam tánh vĩ ngữ “ū”"),
+    ("hk3:1", "lt", "xxea5pO2it8", "1:10:34", "Trạng từ chỉ thời gian"),
+    ("hk3:1", "bt", "xxea5pO2it8", "1:00:11", "Vĩ ngữ “ū”: 20 câu trắc nghiệm"),
+    ("hk3:1,hk3:2", "bt", "MzBTzwY-Mpo", "6:30", "Vĩ ngữ “ū”: dịch Pāli sang Việt"),
+    ("hk3:1,hk3:2", "bt", "MzBTzwY-Mpo", "47:11", "Vĩ ngữ “ū”: dịch Việt sang Pāli"),
+    ("hk3:3", "lt", "7-Q-GCGqOiY", "4:57", "Mệnh lệnh cách"),
+    ("hk3:3", "bt", "7-Q-GCGqOiY", "47:04", "Mệnh lệnh cách: dịch Pāli sang Việt"),
+    ("hk3:3", "bt", "DD8OxmF5xNQ", "7:36", "Mệnh lệnh cách: dịch Việt sang Pāli"),
+    ("hk3:4", "lt", "DD8OxmF5xNQ", "1:05:40", "Khả năng cách"),
+    ("hk3:4", "bt", "uWL2lXuq2xw", "1:04:25", "Khả năng cách: dịch Pāli sang Việt"),
+    ("hk3:5", "lt", "uWL2lXuq2xw", "10:56", "Điều kiện cách"),
+    ("hk3:5", "bt", "uWL2lXuq2xw", "49:28", "Điều kiện cách: 30 câu trắc nghiệm"),
+    ("hk3:6", "lt", "yQ2DMEtn4ao", "1:28", "Nữ tánh vĩ ngữ “ā”"),
+    ("hk3:6", "bt", "yQ2DMEtn4ao", "58:35", "Nữ tánh “ā”: trắc nghiệm nhận dạng cách"),
+    ("hk3:6", "bt", "yQ2DMEtn4ao", "1:08:55", "Nữ tánh “ā”: trắc nghiệm nghĩa của từ"),
+]
+parts = [dict(lessons=a.split(","), kind=k, id=v, t=T(t), title=n) for a, k, v, t, n in PARTS]
+
 ORDER = ["tu-loai", "nen-tang", "tam-cach", "nam-a", "dong-tu", "hien-tai", "nam-i", "tuong-lai", "qua-khu", "bay-nhom", "nam-ii", "cu-phap", "dai-tu", "nam-u", "nam-u-di-biet", "vantu", "nam-uu", "menh-lenh", "kha-nang", "dieu-kien", "nu-aa"]
 G.sort(key=lambda g: ORDER.index(g["id"]))
-json.dump(dict(source="Soạn lại theo tài liệu PDF và video bài giảng của NS. Hiếu Liên; mẹo nhớ và câu hỏi thử do người soạn app viết, cần duyệt.", guides=G),
+json.dump(dict(source="Soạn lại theo tài liệu PDF và video bài giảng của NS. Hiếu Liên; mẹo nhớ và câu hỏi thử do người soạn app viết, cần duyệt.", guides=G, parts=parts),
           open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(len(G), "mục;", sum(len(g["steps"]) for g in G), "phần;", sum(len(g["quiz"]) for g in G), "câu hỏi thử")

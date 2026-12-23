@@ -86,7 +86,7 @@ const Lecture = (() => {
     let k = 0;
     const say = text => { const el = 'ls' + k++; cut(text.replace(/([.?!])\.+/g, '$1')).forEach(t => P.items.push({ el, text: t })); return el; };
     const head = `<div class="card"><h2>${esc(g.title)}</h2><p class="lshort" id="${say(plainVi(g.title.replace(/\?$/, '')) + '. ' + plainVi(g.short))}">${mk(g.short)}</p>
-      ${g.video.map((v, n) => `<button type="button" class="lteach" data-v="${n}">🎙 Nghe Ni Sư giảng${g.video.length > 1 ? ': ' + esc(v.title) + (v.khoa === 'Khóa XI' ? '' : ' (' + esc(v.khoa) + ')') : ''}</button>`).join('')}
+      ${Teach.buttons(g.video.map(v => ({ ...v, title: v.title + (v.khoa === 'Khóa XI' ? '' : ' (' + v.khoa + ')') })))}
       <div class="row"><button type="button" class="ghost" id="lplay">▶ Máy đọc bài</button><button type="button" class="ghost" id="lagain" hidden>⏮ Từ đầu</button>
       <label class="muted">Tốc độ <select id="lrate">${[0.8, 1, 1.2, 1.4].map(r => `<option value="${r}" ${r === store.get('lrate', 1) ? 'selected' : ''}>${String(r).replace('.', ',')}×</option>`).join('')}</select></label></div>
       ${Speech.available() ? '' : '<div class="note">Trình duyệt này không đọc thành tiếng được.</div>'}</div>`;
@@ -102,19 +102,10 @@ const Lecture = (() => {
       ...g.decl.map(d => [`#/practice/decl-${d}`, '✍️ Luyện điền biến cách']), ...g.conj.map(c => [`#/practice/conj-${c}`, '✍️ Luyện chia động từ'])];
     const src = g.video.length ? `<div class="card"><h3>🎬 Xem cả buổi giảng trên YouTube</h3>${g.video.map(v => `<p><a href="https://www.youtube.com/watch?v=${v.id}${v.t ? '&t=' + v.t + 's' : ''}" target="_blank" rel="noopener">${esc(v.title)} ↗</a> <span class="tag">${esc(v.khoa)}</span></p>`).join('')}<div class="muted">Mở trên YouTube, cần mạng.</div></div>` : '';
     const nx = all()[i + 1];
-    view.innerHTML = head + '<div id="lvid" hidden></div>' + steps + quiz + (links.length ? `<div class="card"><h3>Học tiếp</h3><div class="row">${links.map(([h, t]) => `<a class="btn ghost" href="${h}">${esc(t)}</a>`).join('')}</div></div>` : '') + src
+    view.innerHTML = head + steps + quiz + Teach.box(g.lessons.flatMap(l => Teach.of(l, 'bt'))) + (links.length ? `<div class="card"><h3>Học tiếp</h3><div class="row">${links.map(([h, t]) => `<a class="btn ghost" href="${h}">${esc(t)}</a>`).join('')}</div></div>` : '') + src
       + (nx ? `<a class="card" href="#/learn/${nx.id}"><span class="muted">Bài giảng tiếp theo</span><br><b>${esc(nx.title)} ›</b></a>` : '') + `<div class="muted">${esc(L.source)}</div>`;
-    // giọng thật của Ni Sư: phát video YouTube ngay trong bài, từ đúng phút giảng phần này
-    const closeVid = () => { const d = $('#lvid'); d.hidden = true; d.innerHTML = ''; };
-    view.querySelectorAll('.lteach').forEach(b => b.onclick = () => {
-      if (!navigator.onLine) return toast('Nghe Ni Sư giảng cần có mạng. Khi không có mạng, bạn dùng nút Máy đọc bài.');
-      if (P.on) pause();
-      const v = g.video[b.dataset.v], d = $('#lvid');
-      d.innerHTML = `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}?start=${v.t}&autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Ni Sư giảng: ${esc(v.title)}"></iframe></div><button type="button" class="ghost" id="lvx">✕ Đóng video</button>`;
-      d.hidden = false; $('#lvx').onclick = closeVid; d.scrollIntoView({ block: 'nearest' });
-    });
-    $('#lplay').onclick = () => { if (P.on) return pause(); closeVid(); play(); };
-    $('#lagain').onclick = () => { closeVid(); P.i = 0; play(); };
+    $('#lplay').onclick = () => { if (P.on) return pause(); Teach.close(); play(); };
+    $('#lagain').onclick = () => { Teach.close(); P.i = 0; play(); };
     $('#lrate').onchange = e => { store.set('lrate', +e.target.value); if (P.on) play(); };
     let left = g.quiz.length;
     view.querySelectorAll('.lq').forEach(el => { const q = g.quiz[el.dataset.q];
@@ -130,5 +121,48 @@ const Lecture = (() => {
   const forLesson = (sem, id) => all().filter(g => g.lessons.includes(sem + ':' + id)).map(card).join('');
   const forTable = (kind, key) => all().filter(g => g[kind].includes(key)).map(card).join('');
   const homeCard = () => all().length ? `<a class="card" href="#/learn"><b>🎓 Lời giảng ngữ pháp dễ hiểu</b><div class="muted">${all().length} bài ngắn, có nghe giảng, ví dụ và câu hỏi thử · đã học ${all().filter(g => read()[g.id]).length}</div></a>` : '';
-  return { load, list, page, forLesson, forTable, homeCard, all, plainVi, _p: P };
+  const parts = () => L ? L.parts || [] : [];
+  const playing = () => P.on;
+  return { load, list, page, parts, playing, pause, toast, forLesson, forTable, homeCard, all, plainVi, _p: P };
+})();
+
+/* Giọng thật của Ni Sư: phát video YouTube ngay trong app, từ đúng phút giảng phần đang học.
+   Khung video nằm ngoài #view nên vẫn phát khi chuyển câu bài tập hoặc cuộn trang. */
+const Teach = (() => {
+  const box0 = document.createElement('div'); box0.id = 'lvid'; box0.hidden = true;
+  $('#view').before(box0);
+  const uniq = a => a.filter((x, i) => a.findIndex(y => y.id === x.id && y.t === x.t) === i);
+  // lesson: 'hk1:7'; kind: 'lt' = giảng lý thuyết, 'bt' = hướng dẫn bài tập
+  const of = (lesson, kind) => Lecture.parts().filter(p => p.lessons.includes(lesson) && (!kind || p.kind === kind));
+  const attrs = v => `data-yt="${esc(v.id)}" data-t="${v.t}" data-title="${esc(v.title)}"`;
+  const buttons = l => uniq(l).map(v => `<button type="button" class="lteach" ${attrs(v)}>🎙 Nghe Ni Sư giảng${l.length > 1 ? ': ' + esc(v.title) : ''}</button>`).join('');
+  // danh sách gọn: tiêu đề nhóm + mỗi đoạn một dòng
+  const rows = l => uniq(l).map(v => `<button type="button" class="lteach lrowb" ${attrs(v)}>▶ ${esc(v.title)}</button>`).join('');
+  const LT = '🎙 Nghe Ni Sư giảng', BT = '✍️ Nghe Ni Sư hướng dẫn bài tập';
+  const box = l => {
+    const lt = l.filter(v => v.kind !== 'bt'), bt = l.filter(v => v.kind === 'bt');
+    if (!l.length) return '';
+    return `<div class="card tbox">${lt.length ? `<h3>${LT}</h3>${rows(lt)}` : ''}${!bt.length ? '' : lt.length ? `<details class="tdrop"><summary>${BT} (${uniq(bt).length})</summary>${rows(bt)}</details>` : `<h3>${BT}</h3>${rows(bt)}`}
+      <div class="muted">Video phát ngay trong app, cần có mạng.</div></div>`;
+  };
+  // bảng biến cách, chia động từ: lấy phần lý thuyết và bài tập của các bài học cùng chủ đề
+  const forTable = (kind, key) => { const gs = Lecture.all().filter(g => g[kind].includes(key));
+    return box([...gs.flatMap(g => g.video), ...gs.flatMap(g => g.lessons.flatMap(l => of(l, 'bt')))]); };
+  // trang làm bài: phần hướng dẫn bài tập; bài nào Ni Sư không sửa riêng thì phần lý thuyết
+  const forPractice = set => {
+    const m = /^(decl|conj)-(.+)$/.exec(set);
+    const l = m ? Lecture.all().filter(g => g[m[1]].includes(m[2])).flatMap(g => g.video) : [of(SEM + ':' + set, 'bt'), of(SEM + ':' + set)].find(x => x.length) || [];
+    return l.length ? `<details class="tdrop"><summary>${l[0].kind === 'bt' ? BT : '🎙 Nghe Ni Sư giảng lại phần này'}</summary>${rows(l)}</details>` : '';
+  };
+  const close = () => { box0.hidden = true; box0.innerHTML = ''; };
+  function open(id, t, title) {
+    if (!navigator.onLine) return Lecture.toast('Nghe Ni Sư giảng cần có mạng. Khi không có mạng, bạn dùng nút Máy đọc bài trong phần Lời giảng.');
+    if (Lecture.playing()) Lecture.pause();
+    box0.innerHTML = `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${id}?start=${t}&autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Ni Sư giảng: ${esc(title)}"></iframe></div>
+      <div class="row"><button type="button" class="ghost" id="lvx">✕ Đóng video</button><a class="muted" href="https://www.youtube.com/watch?v=${id}&t=${t}s" target="_blank" rel="noopener">Mở trên YouTube ↗</a></div>`;
+    box0.hidden = false; $('#lvx').onclick = close;
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('.lteach'); if (b) open(b.dataset.yt, +b.dataset.t || 0, b.dataset.title); });
+  addEventListener('hashchange', close);
+  return { of, buttons, box, forTable, forPractice, open, close };
 })();

@@ -175,7 +175,6 @@ function home() {
 function lesson(id) {
   const l = D.lessons.find(x => String(x.id) === id); if (!l) return home();
   setTitle(lessonLabel(l.id), true); setTab('home');
-  const vids = D.videos.filter(v => v.lessons.map(String).includes(String(l.id)));
   const words = D.vocab.filter(w => String(w.lesson) === String(l.id));
   const texts = D.texts.filter(t => String(t.lesson) === String(l.id));
   const sents = D.sentences.filter(s => String(s.lesson) === String(l.id));
@@ -184,9 +183,7 @@ function lesson(id) {
   const tense = l.tense || (SEM === 'hk1' && { 9: 'present', 14: 'future' }[l.id]);
   view.innerHTML = `<div class="card"><h2>${esc(l.title)}</h2>${(l.summary || []).map(s => `<p>${esc(s)}</p>`).join('')}</div>
     ${Lecture.forLesson(SEM, l.id)}
-    ${vids.map(v => `<div class="card"><h3>🎬 Video bài giảng: ${esc(v.title)}</h3>
-      <div class="video" data-yt="${v.youtube}"><button class="ghost" style="position:absolute;inset:0;margin:auto;width:max-content;height:max-content;background:#fff">▶ Xem video (cần mạng)</button></div>
-      <a class="muted" href="https://www.youtube.com/watch?v=${v.youtube}" target="_blank" rel="noopener">Mở trên YouTube ↗</a></div>`).join('')}
+    ${Teach.box(Teach.of(SEM + ':' + l.id))}
     ${l.kind === 'alphabet' ? `<a class="card" href="#/alphabet"><b>🔤 Bảng mẫu tự và cách phát âm</b><div class="muted">41 mẫu tự: 8 nguyên âm, 33 phụ âm</div></a>` : ''}
     ${[decl, l.decl2].filter(Boolean).map(k => `<a class="card" href="#/grammar/decl/${k}"><b>📐 Bảng biến cách: ${esc(D.declensions[k].title)}</b><div class="muted">mẫu: ${esc(D.declensions[k].model)} (${esc(D.declensions[k].modelVi)})</div></a>`).join('')}
     ${tablesHtml(l.tables)}
@@ -198,16 +195,14 @@ function lesson(id) {
     ${ex ? `<a class="card" href="#/practice/${l.id}"><b>✍️ Làm bài tập (${ex.length} câu)</b></a>` : ''}`;
   // chỉ hiện nút khi bài có đủ từ có hình rõ nghĩa
   if ($('#picbtns')) Pics.load().then(() => { const s = $('#picbtns'); if (s && Pics.enough(l.id)) s.innerHTML = `<a class="btn ghost" href="#/match/${l.id}">🖼 Ghép từ với hình</a><a class="btn ghost" href="#/practice/pic-${l.id}">🔎 Trắc nghiệm hình</a>`; }).catch(() => {});
-  view.querySelectorAll('.video').forEach(v => v.querySelector('button').onclick = () =>
-    v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}" allow="encrypted-media; picture-in-picture" allowfullscreen title="Video bài giảng"></iframe>`);
 }
 
 /* ---------- Mẫu tự ---------- */
 function alphabet() {
   setTitle('Mẫu tự & phát âm', true); setTab('grammar');
-  const A = D.alphabet;
+  const A = ALL.hk1.alphabet;
   const cell = (l, ex, mean, how) => `<button class="letter" data-i="${esc(`${l}|${how}|${ex}|${mean}`)}"><b>${esc(l)}</b></button>`;
-  view.innerHTML = `<div class="card"><h2>41 mẫu tự Pāli</h2><div class="muted">8 nguyên âm (sara) và 33 phụ âm (byañjana). Chạm vào một chữ để xem cách đọc.</div>
+  view.innerHTML = `${Teach.box(Teach.of('hk1:3'))}<div class="card"><h2>41 mẫu tự Pāli</h2><div class="muted">8 nguyên âm (sara) và 33 phụ âm (byañjana). Chạm vào một chữ để xem cách đọc.</div>
     <div id="info" class="note" style="min-height:3em">Chọn một chữ…</div></div>
     <div class="card"><h3>8 nguyên âm</h3><div class="letters">${A.vowels.map(v => cell(v[0], v[3], v[4], `${v[1]} · ${v[2]}`)).join('')}</div></div>
     ${A.groups.map(g => `<div class="card"><h3>${esc(g.name)}</h3>${g.how ? `<div class="muted">${esc(g.how)}</div>` : ''}<div class="letters" style="margin-top:6px">${g.letters.map(x => cell(x[0], x[2], x[3], x[1])).join('')}</div></div>`).join('')}`;
@@ -278,7 +273,7 @@ function declTable(key) {
   const nouns = G.vocab.filter(w => declKey(w) === key);
   if (!nouns.some(w => w.pali === d.model)) nouns.unshift(model0);
   const model = nouns.find(w => w.pali === d.model);
-  view.innerHTML = `${Lecture.forTable('decl', key)}<div class="card"><h2>${esc(d.title)}</h2>${d.note ? `<div class="note">${esc(d.note)}</div>` : ''}
+  view.innerHTML = `${Lecture.forTable('decl', key)}${Teach.forTable('decl', key)}<div class="card"><h2>${esc(d.title)}</h2>${d.note ? `<div class="note">${esc(d.note)}</div>` : ''}
     <div class="scroll"><table><tr><th>Cách</th><th class="hide-sm">Cách dùng</th><th>Số ít (si)</th><th>Số nhiều (sn)</th></tr>
     ${d.rows.map((r, i) => `<tr><td><span class="ab">c${i + 1}</span> <b>${esc(r.case)}</b><div class="muted">${esc(r.pali)} · ${r.en}</div>${r.mean ? `<div class="muted show-sm">“${esc(r.mean)}”</div>` : ''}</td><td class="hide-sm">${esc(r.use)}${r.mean ? `<div class="muted">“${esc(r.mean)}”</div>` : ''}</td><td class="pali">-${r.sg.map(esc).join(', -')}</td><td class="pali">-${r.pl.map(esc).join(', -')}</td></tr>`).join('')}</table></div></div>
     <div class="card"><div class="muted">Chạm vào một dạng để nghe.</div><div class="row"><b>Biến cách từ:</b><select id="n">${nouns.map(w => `<option value="${esc(w.pali)}" ${w.pali === model.pali ? 'selected' : ''}>${esc(w.pali)} – ${esc(w.vi)}</option>`).join('')}</select></div><div id="t" class="scroll" style="margin-top:8px"></div></div>
@@ -296,7 +291,7 @@ function conjTable(t) {
   const P = G.conjugation.persons;
   const tbl = f => `<table><tr><th>Ngôi</th><th>Số ít (si)</th><th>Số nhiều (sn)</th></tr>${P.map((p, i) => `<tr><td><span class="ab">n${i + 1}</span> ${p.label}<div class="muted">${esc(p.vi)}</div></td><td class="pali">${say1(f.sg[i])}</td><td class="pali">${say1(f.pl[i])}</td></tr>`).join('')}</table>`;
   const verbs = G.vocab.filter((w, i, a) => w.pos === 'động từ' && verbBase(w) && a.findIndex(x => x.pali === w.pali) === i);
-  view.innerHTML = `${Lecture.forTable('conj', t)}<div class="card"><h2>${esc(c.title)} <span class="ab">${TCODE[t]}</span></h2><h3>Vĩ ngữ</h3>${tbl({ sg: c.endings.sg.map(e => '-' + e), pl: c.endings.pl.map(e => '-' + e) })}
+  view.innerHTML = `${Lecture.forTable('conj', t)}${Teach.forTable('conj', t)}<div class="card"><h2>${esc(c.title)} <span class="ab">${TCODE[t]}</span></h2><h3>Vĩ ngữ</h3>${tbl({ sg: c.endings.sg.map(e => '-' + e), pl: c.endings.pl.map(e => '-' + e) })}
     <div class="note">${c.note ? esc(c.note) : 'Động từ = (tiếp đầu ngữ) + ngữ căn + động từ tướng + vĩ ngữ. Ví dụ: āharati = ā + √har + a + ti.'}</div></div>
     ${c.examples.map(e => `<div class="card"><h3 class="pali">${esc(e.base.toUpperCase())} <span class="muted">(${esc(e.vi)})</span></h3>${tbl(e.forms)}</div>`).join('')}
     ${c.list ? `<div class="card"><h3>Các động từ chia tương tự</h3><table>${c.list.map(x => `<tr><td class="pali">${sp(x[0])}${esc(x[0])}${pa(x[0])}</td><td>${esc(x[1])}</td></tr>`).join('')}</table></div>` : ''}
@@ -458,7 +453,7 @@ function practice(set, o = {}) {
       $('#again').onclick = () => o.again ? o.again() : practice(set, o); return;
     }
     const it = items[i];
-    const head = `<div class="muted">${end ? `<b id="timer">⏱ ${fmt(end - Date.now())}</b> · ` : ''}Câu ${i + 1}/${items.length} · đúng ${score}${it.answerSource && it.answerSource.includes('cần duyệt') ? ' · <span class="tag">đáp án cần duyệt</span>' : ''}</div><div class="progress"><i style="width:${i / items.length * 100}%"></i></div>`;
+    const head = `<div class="muted">${end ? `<b id="timer">⏱ ${fmt(end - Date.now())}</b> · ` : ''}Câu ${i + 1}/${items.length} · đúng ${score}${it.answerSource && it.answerSource.includes('cần duyệt') ? ' · <span class="tag">đáp án cần duyệt</span>' : ''}</div><div class="progress"><i style="width:${i / items.length * 100}%"></i></div>${o.items ? '' : Teach.forPractice(set)}`;
     if (it.type === 'mcq') {
       view.innerHTML = `<div class="card">${head}<h3 class="${it.pali ? 'pali' : ''}" style="font-size:1.2rem">${it.say ? sp(it.say) : ''}${esc(it.q)}${it.say ? pa(it.say) : ''}</h3>${it.pic ? Pics.img(it.pic, 'qpic', 'hình cần đoán') : ''}<div class="opts ${it.optPics ? 'pics' : ''}">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${it.optPics ? `${Pics.img(it.optPics[k], 'opic', 'hình ' + 'abcd'[k])}<span class="ovi">${'abcd'[k]}</span>` : `${'abcd'[k]}. ${it.paliOpts ? `<span class="pali">${esc(o)}</span>` : esc(o)}`}</button>`).join('')}</div><div id="fb"></div></div>`;
       view.querySelectorAll('.opt').forEach(b => b.onclick = () => {
