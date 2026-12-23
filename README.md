@@ -26,6 +26,7 @@ Mở app một lần khi có mạng, sau đó dùng được khi không có mạ
 - `index.html`, `style.css`, `app.js`, `speech.js` – app, không cần build.
 - `data/semesters.json` – danh sách học kỳ.
 - `data/hk1.json`, `data/hk2.json`, `data/hk3.json` – nội dung từng học kỳ; sinh ra từ `tools/make_hkN.py` (vd. `python3 tools/make_hk3.py data/hk3.json`). Thêm bài HK3 mới: sửa `tools/make_hk3.py`, chạy lại, rồi tăng `VERSION` trong `sw.js`.
+- `pics.js`, `data/pics.json` – hình minh họa từ vựng và bài ghép hình; sinh từ `tools/make_pics.py` + `tools/pics_to_webp.js` (từ mới: thêm vào bảng `MAP` rồi chạy lại, xem đầu file). Hình: Microsoft Fluent Emoji (MIT) và hình tự vẽ.
 - `sw.js` – lưu app để dùng ngoại tuyến. **Mỗi lần sửa nội dung, tăng `VERSION` trong `sw.js`.**
 
 Nội dung đang ở dạng bản nháp, chờ duyệt. Đáp án bài tập có nhãn “cần duyệt” do người soạn app làm.

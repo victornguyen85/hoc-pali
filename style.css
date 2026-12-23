@@ -29,7 +29,7 @@ table{border-collapse:collapse;width:100%;font-size:.95rem}
 th,td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
 th{color:var(--muted);font-weight:600;font-size:.82rem}
 .scroll{overflow-x:auto}
-.flash{perspective:1000px;height:230px;margin:10px 0;cursor:pointer}
+.flash{perspective:1000px;height:250px;margin:10px 0;cursor:pointer}
 .flash .inner{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
 .flash.flip .inner{transform:rotateY(180deg)}
 .flash .face{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:var(--r);border:1px solid var(--line);background:var(--card);padding:16px;text-align:center}
@@ -119,3 +119,29 @@ small.pa{font-size:.75rem}
 .grade-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:420px;margin:0 auto}
 .grade{background:var(--card);color:var(--ink);border:2px solid var(--line);font-weight:600;padding:.75em}
 @media (hover:hover){#no.grade:hover{border-color:var(--bad);color:var(--bad)}#yes.grade:hover{border-color:var(--ok);color:var(--ok)}}
+/* hình minh họa */
+.pic{display:block;object-fit:contain}
+.thumb{width:44px;height:44px}
+.tpic{width:52px}
+.fpic{width:96px;height:96px;margin-bottom:6px}
+.qpic{width:150px;height:150px;margin:6px auto}
+.opts.pics{grid-template-columns:1fr 1fr}
+.opts.pics .opt{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 6px;text-align:center;font-size:.9rem}
+.opic{width:92px;height:92px}
+.opt:disabled{opacity:.75}.opt.ok:disabled,.opt.bad:disabled{opacity:1}
+.wpic{width:72px;height:72px}
+.wd{margin:0 0 12px}
+.match{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 56px}
+.match svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.mcol{display:grid;grid-auto-rows:86px;gap:8px}
+.mi{background:var(--card);color:var(--ink);border:2px solid var(--line);padding:4px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.25;overflow:hidden;min-width:0}
+.mi .pa{font-size:.78rem}
+.mi.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent2) 20%,var(--card))}
+.mi.done{opacity:1}
+.mi:not(.done) .mvi{display:none}
+.mi.done .pa{display:none}
+.mvi{font-size:.8rem;color:var(--muted)}
+.mpic{width:72px;height:72px}
+.mi.shake{border-color:var(--bad);animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@media (prefers-reduced-motion:reduce){.mi.shake{animation:none}}

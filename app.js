@@ -167,7 +167,7 @@ function home() {
     ${typeof Study !== 'undefined' ? Study.homeCard() : ''}
     ${typeof Account !== 'undefined' && Account.enabled && !Account.user() ? `<a class="card" href="#/account"><b>🔑 Đăng nhập (không bắt buộc)</b><div class="muted">Lưu giọng đọc, tốc độ và tiến độ học vào tài khoản để dùng trên mọi máy.</div></a>` : ''}
     <div class="row" style="margin-bottom:12px"><a class="btn" href="#/alphabet">🔤 Mẫu tự & phát âm</a><a class="btn ghost" href="#/vocab">🃏 Ôn từ vựng</a><a class="btn ghost" href="#/speak">🎤 Luyện đọc & chấm điểm</a><a class="btn ghost" href="#/settings">🔊 Giọng đọc</a></div>
-    <div class="tools"><a class="btn ghost" href="#/mistakes">📕 Sổ câu sai</a><a class="btn ghost" href="#/exam">📝 Thi thử</a><a class="btn ghost" href="#/parse">🧩 Phân tích câu</a><a class="btn ghost" href="#/progress">📊 Tiến độ</a><a class="btn ghost" href="#/print">🖨 In bảng</a></div>
+    <div class="tools"><a class="btn ghost" href="#/mistakes">📕 Sổ câu sai</a><a class="btn ghost" href="#/exam">📝 Thi thử</a><a class="btn ghost" href="#/match">🖼 Ghép từ với hình</a><a class="btn ghost" href="#/parse">🧩 Phân tích câu</a><a class="btn ghost" href="#/progress">📊 Tiến độ</a><a class="btn ghost" href="#/print">🖨 In bảng</a></div>
     ${D.lessons.map(l => `<a class="card" href="#/lesson/${l.id}"><div class="row"><span class="num">${esc(l.id === '4b' ? '4' : l.id)}</span><div style="flex:1"><b>${esc(l.title)}</b>
       ${done[doneKey(l.id)] ? '<div class="muted ok">✓ Đã làm bài tập</div>' : ''}</div></div></a>`).join('')}`;
   view.querySelectorAll('[data-sem]').forEach(b => b.onclick = () => { setSem(b.dataset.sem); home(); });
@@ -192,9 +192,11 @@ function lesson(id) {
     ${tense ? `<a class="card" href="#/grammar/conj/${tense}"><b>📐 ${esc(D.conjugation[tense].title)}</b></a>` : ''}
     ${texts.map(t => `<a class="card" href="#/read/${t.id}"><b>📜 ${esc(t.title)}</b><div class="pali muted">${esc(t.lines[0].pali)}</div></a>`).join('')}
     ${sents.length ? `<div class="card"><h3>Câu ví dụ</h3>${sents.map(s => `<p class="pali verse">${sp(s.pali)} ${esc(s.pali)}${pa(s.pali)}</p><p class="vi">${esc(s.vi)}</p>`).join('')}</div>` : ''}
-    ${words.length ? `<div class="card"><h3>Từ vựng (${words.length})</h3><div class="row" style="margin-bottom:8px"><a class="btn" href="#/vocab/${l.id}">🃏 Học bằng thẻ</a><a class="btn ghost" href="#/practice/vocab-${l.id}">Trắc nghiệm</a></div>
-      <table>${words.map(w => `<tr><td class="pali">${sp(w.pali)}<b>${esc(w.pali)}</b>${pa(w.pali)}</td><td>${esc(w.vi)}<div>${wordTag(w)}</div></td></tr>`).join('')}</table></div>` : ''}
+    ${words.length ? `<div class="card"><h3>Từ vựng (${words.length})</h3><div class="row" style="margin-bottom:8px"><a class="btn" href="#/vocab/${l.id}">🃏 Học bằng thẻ</a><a class="btn ghost" href="#/practice/vocab-${l.id}">Trắc nghiệm</a><span id="picbtns" class="row"></span></div>
+      <table>${words.map(w => `<tr><td class="tpic">${Pics.tag(w.pali, 'thumb')}</td><td class="pali">${sp(w.pali)}<b>${esc(w.pali)}</b>${pa(w.pali)}</td><td>${esc(w.vi)}<div>${wordTag(w)}</div></td></tr>`).join('')}</table></div>` : ''}
     ${ex ? `<a class="card" href="#/practice/${l.id}"><b>✍️ Làm bài tập (${ex.length} câu)</b></a>` : ''}`;
+  // chỉ hiện nút khi bài có đủ từ có hình rõ nghĩa
+  if ($('#picbtns')) Pics.load().then(() => { const s = $('#picbtns'); if (s && Pics.enough(l.id)) s.innerHTML = `<a class="btn ghost" href="#/match/${l.id}">🖼 Ghép từ với hình</a><a class="btn ghost" href="#/practice/pic-${l.id}">🔎 Trắc nghiệm hình</a>`; }).catch(() => {});
   view.querySelectorAll('.video').forEach(v => v.querySelector('button').onclick = () =>
     v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}" allow="encrypted-media; picture-in-picture" allowfullscreen title="Video bài giảng"></iframe>`);
 }
@@ -247,7 +249,7 @@ function vocab(filter) {
     const w = deck[i % deck.length];
     if (store.get('autoSay', false) && !reverse) Speech.say(w.pali);
     const front = `<div class="big pali">${esc(w.pali)}</div>${pa(w.pali)}<div class="muted">${esc(w.pos)}</div><div>${wordTag(w)}</div>`;
-    const back = `<div class="big" style="font-size:1.4rem">${esc(w.vi)}</div><div class="muted pali">${esc(w.pali)} · ${esc(w.pos)} · ${esc(lessonLabel(String(w.lesson)))}</div>`;
+    const back = `${Pics.tag(w.pali, 'fpic')}<div class="big" style="font-size:1.4rem">${esc(w.vi)}</div><div class="muted pali">${esc(w.pali)} · ${esc(w.pos)} · ${esc(lessonLabel(String(w.lesson)))}</div>`;
     setTimeout(() => { $('.front', card).innerHTML = reverse ? back.replace(/<div class="muted pali">.*<\/div>/, `<div class="muted">${esc(w.pos)}</div>`) : front; $('.back', card).innerHTML = reverse ? front + `<div class="muted">${esc(w.vi)}</div>` : back; }, 150);
   };
   card.onclick = () => card.classList.toggle('flip');
@@ -389,6 +391,7 @@ function practiceList() {
   const done = store.get('done', {});
   view.innerHTML = `<div class="card"><h3>Luyện theo kỹ năng</h3><div class="row">
       <a class="btn" href="#/practice/vocab-all">Trắc nghiệm từ vựng</a><a class="btn" href="#/practice/decl">Điền biến cách</a><a class="btn" href="#/practice/conj">Chia động từ</a></div>
+      <div class="row" style="margin-top:8px"><a class="btn" href="#/match">🖼 Ghép từ với hình</a><a class="btn" href="#/practice/pic-all">🔎 Trắc nghiệm hình</a></div>
       <div class="row" style="margin-top:8px"><a class="btn" href="#/review">📅 Ôn tập hôm nay</a><a class="btn ghost" href="#/exam">📝 Thi thử cuối kỳ</a><a class="btn ghost" href="#/mistakes">📕 Sổ câu sai</a><a class="btn ghost" href="#/parse">🧩 Phân tích câu</a></div>
       <div class="muted" style="margin-top:6px">Theo ${esc(semName(SEM))} (đổi học kỳ ở trang Bài học)</div></div>
     ${Object.entries(D.exercises).map(([k, v]) => `<a class="card" href="#/practice/${k}"><b>${esc(lessonLabel(k))}: ${esc(lessonTitle(k))}</b><div class="muted">${v.length} câu ${done[doneKey(k)] ? `· <span class="ok">lần gần nhất ${done[doneKey(k)]}</span>` : ''}</div></a>`).join('')}`;
@@ -396,6 +399,7 @@ function practiceList() {
 function makeGenerated(kind) {
   // sinh câu hỏi tự động: vocab-<bài>, decl(-key), conj(-tense)
   const out = [];
+  if (kind.startsWith('pic')) return Pics.questions(kind.split('-')[1] || 'all');
   if (kind.startsWith('vocab')) {
     const l = kind.split('-')[1];
     const pool = D.vocab.filter(w => l === 'all' || String(w.lesson) === l);
@@ -404,7 +408,7 @@ function makeGenerated(kind) {
       if (others.length < 3) others = others.concat(shuffle(D.vocab.filter(x => x.vi !== w.vi && !others.includes(x))).slice(0, 3 - others.length));
       others = others.map(x => x.vi);
       const opts = shuffle([w.vi, ...others]);
-      out.push({ type: 'mcq', q: `“${w.pali}” nghĩa là gì?`, options: opts, answer: opts.indexOf(w.vi), pali: true, say: w.pali });
+      out.push({ type: 'mcq', q: `“${w.pali}” nghĩa là gì?`, options: opts, answer: opts.indexOf(w.vi), pali: true, say: w.pali, w: w.pali });
     }
   } else if (kind.startsWith('decl')) {
     const key = kind.split('-')[1];
@@ -428,6 +432,7 @@ function makeGenerated(kind) {
 }
 function practice(set, o = {}) {
   const gen = !o.items && !D.exercises[set];
+  if (!Pics.ready && (gen ? set.startsWith('pic') : (o.items || []).some(x => x.pic || x.optPics))) { setTitle(o.title || 'Trắc nghiệm hình', true); return Pics.needPics(() => practice(set, o)); }
   const items = o.items || (gen ? makeGenerated(set) : D.exercises[set]);
   if (!items || !items.length) return o.empty ? o.empty() : practiceList();
   setTitle(o.title || (gen ? 'Luyện tập' : lessonLabel(set) + ' – Bài tập'), true); setTab(o.tab || 'practice');
@@ -453,13 +458,16 @@ function practice(set, o = {}) {
     const it = items[i];
     const head = `<div class="muted">${end ? `<b id="timer">⏱ ${fmt(end - Date.now())}</b> · ` : ''}Câu ${i + 1}/${items.length} · đúng ${score}${it.answerSource && it.answerSource.includes('cần duyệt') ? ' · <span class="tag">đáp án cần duyệt</span>' : ''}</div><div class="progress"><i style="width:${i / items.length * 100}%"></i></div>`;
     if (it.type === 'mcq') {
-      view.innerHTML = `<div class="card">${head}<h3 class="${it.pali ? 'pali' : ''}" style="font-size:1.2rem">${it.say ? sp(it.say) : ''}${esc(it.q)}${it.say ? pa(it.say) : ''}</h3><div class="opts">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${'abcd'[k]}. ${esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
+      view.innerHTML = `<div class="card">${head}<h3 class="${it.pali ? 'pali' : ''}" style="font-size:1.2rem">${it.say ? sp(it.say) : ''}${esc(it.q)}${it.say ? pa(it.say) : ''}</h3>${it.pic ? Pics.img(it.pic, 'qpic', 'hình cần đoán') : ''}<div class="opts ${it.optPics ? 'pics' : ''}">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${it.optPics ? `${Pics.img(it.optPics[k], 'opic', 'hình ' + 'abcd'[k])}<span class="ovi">${'abcd'[k]}</span>` : `${'abcd'[k]}. ${it.paliOpts ? `<span class="pali">${esc(o)}</span>` : esc(o)}`}</button>`).join('')}</div><div id="fb"></div></div>`;
       view.querySelectorAll('.opt').forEach(b => b.onclick = () => {
         const k = +b.dataset.k; view.querySelectorAll('.opt').forEach(x => x.disabled = true);
         view.querySelectorAll('.opt')[it.answer].classList.add('ok');
         if (k === it.answer) score++; else b.classList.add('bad');
         mark(it, k === it.answer);
-        $('#fb').innerHTML = `<p class="${k === it.answer ? 'ok' : 'bad'}">${k === it.answer ? '✓ Chính xác' : '✗ Chưa đúng'}</p><button id="n">Tiếp →</button>`;
+        if (it.optPics) view.querySelectorAll('.ovi').forEach((x, j) => { x.textContent = it.options[j]; });
+        if (it.paliOpts) Speech.say(it.options[it.answer]);
+        const wd = it.w && G.vocab.find(x => x.pali === it.w);
+        $('#fb').innerHTML = `<p class="${k === it.answer ? 'ok' : 'bad'}">${k === it.answer ? '✓ Chính xác' : '✗ Chưa đúng'}</p>${wd ? `<div class="row wd">${it.pic || it.optPics ? '' : Pics.tag(it.w, 'wpic')}<div><b class="pali">${esc(it.w)}</b> ${sp(it.w)}<div>${esc(wd.vi)}</div></div></div>` : ''}<button id="n">Tiếp →</button>`;
         $('#n').onclick = () => { i++; next(); };
       });
     } else {
@@ -571,6 +579,7 @@ function route() {
     case 'parse': return Study.parse(h[1]);
     case 'progress': return Study.progress();
     case 'account': return Account.page();
+    case 'match': return Pics.match(h[1]);
     case 'print': return Study.print();
     case 'settings': return settings();
     case 'speak': return speakPractice(h[1]);
@@ -583,6 +592,6 @@ const updOnline = () => $('#offline').hidden = navigator.onLine;
 addEventListener('online', updOnline); addEventListener('offline', updOnline);
 const getJSON = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ': ' + r.status); return r.json(); });
 getJSON('data/semesters.json').then(list => { SEMS = list; return Promise.all(list.map(x => getJSON('data/' + x.id + '.json').then(d => ALL[x.id] = d))); })
-  .then(() => { mergeAll(); setSem(ALL[SEM] ? SEM : SEMS[0].id); buildForms(); addEventListener('hashchange', route); route(); updOnline(); })
+  .then(() => { mergeAll(); setSem(ALL[SEM] ? SEM : SEMS[0].id); buildForms(); addEventListener('hashchange', route); route(); updOnline(); Pics.load().catch(() => {}); })
   .catch(e => view.innerHTML = `<div class="card bad">Không tải được dữ liệu: ${esc(e.message)}</div>`);
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});

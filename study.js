@@ -6,7 +6,7 @@ const Study = (() => {
   const DAILY = 15;
   const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
   const dayStr = n => new Date(n * 864e5).toISOString().slice(0, 10);
-  const qKey = it => norm(it.q) + '|' + String(it.answer);
+  const qKey = it => (it.key || norm(it.q)) + '|' + String(it.answer);
 
   /* ---------- chuỗi ngày học ---------- */
   function markDay() { const d = store.get('days', []), t = dayStr(today()); if (!d.includes(t)) { d.push(t); store.set('days', d.slice(-400)); } }
@@ -17,12 +17,12 @@ const Study = (() => {
 
   /* ---------- thẻ ôn tập ---------- */
   const persons = ['ngôi 1', 'ngôi 2', 'ngôi 3'];
-  function vocabQ(w, sem) {
+  function vocabQ(w, sem, noId) { // noId: chỉ ghi sổ câu sai, không đổi lịch ôn
     const pool = G.vocab.filter(x => x.vi !== w.vi);
     let others = shuffle(pool.filter(x => x.pos === w.pos)).slice(0, 3);
     if (others.length < 3) others = others.concat(shuffle(pool.filter(x => !others.includes(x))).slice(0, 3 - others.length));
     const opts = shuffle([w.vi, ...others.map(x => x.vi)]);
-    return { id: `v:${sem}:${w.pali}`, sem, type: 'mcq', q: `“${w.pali}” nghĩa là gì?`, options: opts, answer: opts.indexOf(w.vi), pali: true, say: w.pali };
+    return { ...(noId ? {} : { id: `v:${sem}:${w.pali}` }), sem, type: 'mcq', q: `“${w.pali}” nghĩa là gì?`, options: opts, answer: opts.indexOf(w.vi), pali: true, say: w.pali, w: w.pali };
   }
   function declQ(w, sem, ri, n) {
     const rows = decline(w); ri = ri ?? Math.floor(Math.random() * rows.length); n = n || (Math.random() < .5 ? 'sg' : 'pl');
@@ -233,5 +233,5 @@ const Study = (() => {
     $('#pr').onclick = () => window.print();
   }
 
-  return { answered, markDay, streak, homeCard, review, mistakes, exam, parse, progress, print };
+  return { answered, vocabQ, markDay, streak, homeCard, review, mistakes, exam, parse, progress, print };
 })();
