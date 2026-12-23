@@ -253,6 +253,68 @@ Q5 = [("Điều kiện cách chủ yếu diễn tả điều gì?", ["Một mệ
       ("Theo ví dụ trong bài, “Sace so yānaṃ labhissā, āgacchissā” diễn tả ý nghĩa nào?", ["Nếu anh ta có xe thì anh ta sẽ/đã đến", "Anh ta có xe và đang đi", "Vì anh ta có xe nên anh ta đã nấu cơm", "Anh ta hãy mua xe rồi đi"], "a")]
 ex5 = [dict(type="mcq", q=q, options=o, answer="abcd".index(a), answerSource="Claude giải theo bài giảng – cần duyệt") for q, o, a in Q5]
 
+# ---------------- Bài 6: Danh từ nữ tánh vĩ ngữ ‘ā’ (23/12/2026) ----------------
+# Tài liệu in “Sabbā – hội, đoàn thể” và “Niddhā – giấc ngủ”: sửa thành sabhā, niddā (cần duyệt)
+for p, vi in [("vanitā", "đàn bà, thiếu phụ"),
+              ("kaññā", "cô gái, thiếu nữ"), ("nāvā", "chiếc tàu"), ("gīvā", "cái cổ"), ("disā", "phương, phương hướng"),
+              ("jivhā", "cái lưỡi"), ("jaṅghā", "ống chân"), ("senā", "bộ đội, quân đội"), ("nāsā", "cái mũi"),
+              ("guhā", "cái hang, hang động"), ("pabhā", "ánh sáng"), ("dolā", "chiếc kiệu"), ("sākhā", "cành cây"),
+              ("ammā", "người mẹ"), ("khudā", "sự đói"), ("sālā", "phòng lớn, giảng đường"), ("tulā", "cái cân"),
+              ("vācā", "lời nói"), ("mañjūsā", "cái hộp"), ("pūjā", "sự cúng dường"), ("bhariyā", "người vợ"),
+              ("godhā", "con tắc kè"), ("chāyā", "bóng, bóng mát"), ("parisā", "người hầu, tùy tùng"), ("vālukā", "cát"),
+              ("kathā", "lời nói, bài giảng"), ("sabhā", "hội, đoàn thể"), ("surā", "rượu"), ("silā", "hòn sỏi"),
+              ("laṅkā", "Tích Lan"), ("latā", "dây leo"), ("sakkharā", "hòn sỏi"), ("mālā", "vòng hoa"),
+              ("niddā", "giấc ngủ, sự ngủ"), ("vaḷavā", "ngựa cái"), ("vasudhā", "đất, mặt đất"), ("visikhā", "con đường, phố"),
+              ("dārikā", "bé gái"), ("devatā", "thiên nữ"), ("paññā", "trí tuệ"), ("soṇḍā", "cái vòi (voi)"),
+              ("pipāsā", "sự khát"), ("dāṭhā", "ngà voi")]:
+    vocab.append(V(p, vi, "danh từ", 6, gender="nữ", decl="nu_aa"))
+E6 = [(["ā"], ["ā", "āyo"]), (["aṃ"], ["ā", "āyo"]), (["āya"], ["āhi", "ābhi"]), (["āya"], ["ānaṃ"]),
+      (["āya"], ["āhi", "ābhi"]), (["āya"], ["ānaṃ"]), (["āya", "āyaṃ"], ["āsu"]), (["e"], ["ā", "āyo"])]
+declensions["nu_aa"] = dict(title="Danh từ nữ tánh vĩ ngữ “ā”", model="vanitā", modelVi="đàn bà, thiếu phụ", strip=1,
+    rows=[dict(case=c, pali=p, en=en, use=u, mean=m, sg=s, pl=pl) for (c, p, en, u, m), (s, pl) in zip(C, E6)],
+    note="Số ít: năm cách 3, 4, 5, 6, 7 đều có chung dạng -āya, phải dựa vào câu để phân biệt. Số nhiều: cách 1, 2, 8 giống nhau (-ā, -āyo).",
+    semester="hk3")
+lessons.append(dict(id=6, title="Biến cách danh từ nữ tánh vĩ ngữ “ā” & bài tập", kind="declension", decl="nu_aa", tables=[],
+    summary=["Mẫu: vanitā (đàn bà, thiếu phụ). Số ít: vanitā, vanitaṃ, vanitāya, vanitāyaṃ, vanite. Số nhiều: vanitā / vanitāyo, vanitāhi / vanitābhi, vanitānaṃ, vanitāsu.",
+             "Số ít: cách 3, 4, 5, 6, 7 cùng dạng -āya; riêng cách 7 có thêm -āyaṃ, cách 8 là -e.",
+             "Số nhiều: cách 1, 2, 8 cùng dạng -ā, -āyo; cách 3 và 5 là -āhi, -ābhi; cách 4 và 6 là -ānaṃ."]))
+Q6 = {
+    "A": [
+        ("Hình thức Chủ cách số nhiều của nāvā (chiếc tàu) là:", ["nāvaṃ", "nāvāyo", "nāvāya", "nāvāsu"], "b"),
+        ("Hình thức Đối cách số ít của mālā (vòng hoa) là:", ["mālā", "mālāya", "mālaṃ", "mālāhi"], "c"),
+        ("Hình thức Sử dụng cách số ít của paññā (trí tuệ) là:", ["paññāya", "paññaṃ", "paññāyo", "paññāsu"], "a"),
+        ("Hình thức Chỉ định cách số nhiều của bhariyā (người vợ) là:", ["bhariyāhi", "bhariyāsu", "bhariyāyo", "bhariyānaṃ"], "d"),
+        ("Hình thức Xuất xứ cách số nhiều của latā (dây leo) là:", ["latānaṃ", "latāhi", "latāsu", "latāyo"], "b"),
+        ("Hình thức Sở hữu cách số ít của ammā (người mẹ) là:", ["ammaṃ", "ammāyo", "ammāya", "ammāsu"], "c"),
+        ("Hình thức Định sở cách số nhiều của guhā (cái hang) là:", ["guhānaṃ", "guhāhi", "guhāyo", "guhāsu"], "d"),
+        ("Hình thức Hô cách số ít của kaññā (cô gái) là:", ["kaññaṃ", "kaññe", "kaññāya", "kaññāyo"], "b"),
+        ("Hình thức Chủ cách số ít của pabhā (ánh sáng) là:", ["pabhaṃ", "pabhāya", "pabhā", "pabhāyo"], "c"),
+        ("Hình thức Đối cách số nhiều của dārikā (bé gái) là:", ["dārikāhi", "dārikānaṃ", "dārikāyo", "dārikāsu"], "c"),
+        ("Hình thức Sử dụng cách số nhiều của gīvā (cái cổ) là:", ["gīvāya", "gīvāhi", "gīvānaṃ", "gīvāsu"], "b"),
+        ("Hình thức Sở hữu cách số nhiều của devatā (thiên nữ) là:", ["devatāyo", "devatāhi", "devatānaṃ", "devatāsu"], "c"),
+        ("Hình thức Định sở cách số ít của sālā (giảng đường) là:", ["sālāyaṃ", "sālaṃ", "sālāhi", "sālāyo"], "a"),
+        ("Hình thức Hô cách số nhiều của bhariyā (người vợ) là:", ["bhariyāya", "bhariyānaṃ", "bhariyāyo", "bhariyāsu"], "c"),
+        ("Hình thức Đối cách số ít của jivhā (cái lưỡi) là:", ["jivhāya", "jivhaṃ", "jivhāyo", "jivhāsu"], "b")],
+    "B": [
+        ("Pūjāya có thể là hình thức của những cách nào ở số ít?", ["Chủ cách và Đối cách", "Sử dụng, Chỉ định, Xuất xứ, Sở hữu và Định sở cách", "Chủ cách và Hô cách", "Đối cách và Sử dụng cách"], "b"),
+        ("Sakkharāyo là hình thức:", ["Chủ cách số ít", "Đối cách số ít", "Chủ cách, Đối cách, Hô cách số nhiều", "Sở hữu cách số nhiều"], "c"),
+        ("Vācāhi là hình thức của:", ["Sử dụng hoặc Xuất xứ cách số nhiều", "Chủ cách số nhiều", "Đối cách số nhiều", "Định sở cách số nhiều"], "a"),
+        ("Chāyānaṃ là hình thức:", ["Sử dụng cách số nhiều", "Sở hữu hoặc Chỉ định cách số nhiều", "Đối cách số ít", "Chủ cách số nhiều"], "b"),
+        ("Vasudhāya có thể mang ý nghĩa ngữ pháp nào?", ["Chủ cách số ít", "Đối cách số ít", "Hô cách số ít", "Sử dụng, Chỉ định, Xuất xứ, Sở hữu hoặc Định sở cách số ít"], "d")],
+    "C": [
+        ("Jaṅghā có nghĩa là gì?", ["Cái cổ", "Ống chân", "Cái mũi", "Cái lưỡi"], "b"),
+        ("Soṇḍā có nghĩa là gì?", ["Ngà voi", "Cái vòi voi", "Cái cân", "Cái hộp"], "b"),
+        ("Khudā có nghĩa là gì?", ["Sự khát", "Sự ngủ", "Sự đói", "Ánh sáng"], "c"),
+        ("Mañjūsā có nghĩa là gì?", ["Chiếc kiệu", "Cái hộp", "Chiếc tàu", "Cái hang"], "b"),
+        ("Visikhā có nghĩa là gì?", ["Con đường, phố", "Cành cây", "Dây leo", "Phương hướng"], "a"),
+        ("Vaḷavā có nghĩa là gì?", ["Con ngựa đực", "Con ngựa cái", "Con tắc kè", "Thiên nữ"], "b"),
+        ("Pipāsā có nghĩa là gì?", ["Sự đói", "Sự ngủ", "Sự khát", "Sự cúng dường"], "c"),
+        ("Godhā có nghĩa là gì?", ["Con tắc kè", "Con rắn", "Con voi", "Con ngựa cái"], "a"),
+        ("Vālukā có nghĩa là gì?", ["Hòn sỏi", "Cát", "Đất", "Bóng mát"], "b"),
+        ("Dāṭhā có nghĩa là gì?", ["Cái mũi", "Cái lưỡi", "Ngà voi", "Ống chân"], "c")]}
+ex6 = [dict(type="mcq", q=q, options=o, answer="abcd".index(a), answerSource="tài liệu" if part == "C" else "Claude giải theo bài giảng – cần duyệt")
+       for part, qs in Q6.items() for q, o, a in qs]
+
 # Dạng trung tánh và dạng nối âm có trong câu mẫu (chưa học bảng trung tánh) – để chạm vào từ là tra được
 N, S, P = "danh từ", "trung tánh, đối cách số ít", "trung tánh, chủ / đối cách số nhiều"
 extra = [["bhattaṃ", "bhatta", "cơm", N, S, 4], ["pāpaṃ", "pāpa", "điều ác", N, S, 4], ["yānaṃ", "yāna", "xe, phương tiện", N, S, 5],
@@ -262,9 +324,9 @@ extra = [["bhattaṃ", "bhatta", "cơm", N, S, 4], ["pāpaṃ", "pāpa", "điề
          ["aham", "ahaṃ", "tôi", "đại từ", "ahaṃ đứng trước pi: aham pi (tôi cũng)", 4]]
 
 out = dict(meta=dict(id="hk3", course="Cổ ngữ Pāli – Học kỳ 3", author="NS. Hiếu Liên",
-                     source="Bài 1–5 HK3 (06/12 – 20/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
+                     source="Bài 1–6 HK3 (06/12 – 23/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
                      status="đang cập nhật – các bài tiếp theo sẽ được bổ sung"),
            lessons=lessons, videos=[], vocab=vocab, declensions=declensions, conjugation=conjugation, pronounForms=[], extraForms=extra,
-           texts=[], sentences=sentences, exercises={"1": ex1, "2": ex2, "3": ex3, "4": ex4, "5": ex5})
+           texts=[], sentences=sentences, exercises={"1": ex1, "2": ex2, "3": ex3, "4": ex4, "5": ex5, "6": ex6})
 json.dump(out, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(len(vocab), "vocab;", len(ex1) + len(ex2) + len(ex3) + len(ex4) + len(ex5), "exercises")
+print(len(vocab), "vocab;", len(ex1) + len(ex2) + len(ex3) + len(ex4) + len(ex5) + len(ex6), "exercises")

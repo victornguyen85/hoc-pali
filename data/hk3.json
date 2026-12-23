@@ -3,7 +3,7 @@
   "id": "hk3",
   "course": "Cổ ngữ Pāli – Học kỳ 3",
   "author": "NS. Hiếu Liên",
-  "source": "Bài 1–5 HK3 (06/12 – 20/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
+  "source": "Bài 1–6 HK3 (06/12 – 23/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
   "status": "đang cập nhật – các bài tiếp theo sẽ được bổ sung"
  },
  "lessons": [
@@ -235,6 +235,18 @@
     "Điều kiện cách (câu điều kiện) diễn tả một sự việc xảy ra với điều kiện một sự việc khác xảy ra: “Nếu có cái này thì sẽ có cái kia”.",
     "Vĩ ngữ: -(i)ssaṃ, -(i)ssamhā (ngôi 1); -(i)sse, -(i)ssatha (ngôi 2); -(i)ssā / -(i)ssa, -(i)ssaṃsu (ngôi 3). Đôi khi thêm ‘a’ ở trước: apacissā.",
     "Mệnh đề điều kiện (thường mở đầu bằng Sace) đứng trước, dùng điều kiện cách; mệnh đề kết quả đứng sau, dùng điều kiện cách, khả năng cách hoặc tương lai."
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Biến cách danh từ nữ tánh vĩ ngữ “ā” & bài tập",
+   "kind": "declension",
+   "decl": "nu_aa",
+   "tables": [],
+   "summary": [
+    "Mẫu: vanitā (đàn bà, thiếu phụ). Số ít: vanitā, vanitaṃ, vanitāya, vanitāyaṃ, vanite. Số nhiều: vanitā / vanitāyo, vanitāhi / vanitābhi, vanitānaṃ, vanitāsu.",
+    "Số ít: cách 3, 4, 5, 6, 7 cùng dạng -āya; riêng cách 7 có thêm -āyaṃ, cách 8 là -e.",
+    "Số nhiều: cách 1, 2, 8 cùng dạng -ā, -āyo; cách 3 và 5 là -āhi, -ābhi; cách 4 và 6 là -ānaṃ."
    ]
   }
  ],
@@ -777,6 +789,350 @@
    "pos": "danh từ",
    "lesson": 5,
    "gender": "trung"
+  },
+  {
+   "pali": "vanitā",
+   "vi": "đàn bà, thiếu phụ",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "kaññā",
+   "vi": "cô gái, thiếu nữ",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "nāvā",
+   "vi": "chiếc tàu",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "gīvā",
+   "vi": "cái cổ",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "disā",
+   "vi": "phương, phương hướng",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "jivhā",
+   "vi": "cái lưỡi",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "jaṅghā",
+   "vi": "ống chân",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "senā",
+   "vi": "bộ đội, quân đội",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "nāsā",
+   "vi": "cái mũi",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "guhā",
+   "vi": "cái hang, hang động",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "pabhā",
+   "vi": "ánh sáng",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "dolā",
+   "vi": "chiếc kiệu",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "sākhā",
+   "vi": "cành cây",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "ammā",
+   "vi": "người mẹ",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "khudā",
+   "vi": "sự đói",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "sālā",
+   "vi": "phòng lớn, giảng đường",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "tulā",
+   "vi": "cái cân",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "vācā",
+   "vi": "lời nói",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "mañjūsā",
+   "vi": "cái hộp",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "pūjā",
+   "vi": "sự cúng dường",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "bhariyā",
+   "vi": "người vợ",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "godhā",
+   "vi": "con tắc kè",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "chāyā",
+   "vi": "bóng, bóng mát",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "parisā",
+   "vi": "người hầu, tùy tùng",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "vālukā",
+   "vi": "cát",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "kathā",
+   "vi": "lời nói, bài giảng",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "sabhā",
+   "vi": "hội, đoàn thể",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "surā",
+   "vi": "rượu",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "silā",
+   "vi": "hòn sỏi",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "laṅkā",
+   "vi": "Tích Lan",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "latā",
+   "vi": "dây leo",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "sakkharā",
+   "vi": "hòn sỏi",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "mālā",
+   "vi": "vòng hoa",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "niddā",
+   "vi": "giấc ngủ, sự ngủ",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "vaḷavā",
+   "vi": "ngựa cái",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "vasudhā",
+   "vi": "đất, mặt đất",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "visikhā",
+   "vi": "con đường, phố",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "dārikā",
+   "vi": "bé gái",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "devatā",
+   "vi": "thiên nữ",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "paññā",
+   "vi": "trí tuệ",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "soṇḍā",
+   "vi": "cái vòi (voi)",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "pipāsā",
+   "vi": "sự khát",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
+  },
+  {
+   "pali": "dāṭhā",
+   "vi": "ngà voi",
+   "pos": "danh từ",
+   "lesson": 6,
+   "gender": "nữ",
+   "decl": "nu_aa"
   }
  ],
  "declensions": {
@@ -900,6 +1256,126 @@
     }
    ],
    "note": "Vĩ ngữ ‘u’ và ‘ū’ chỉ khác nhau ở Chủ cách, Đối cách và Hô cách; các cách còn lại hoàn toàn giống nhau.",
+   "semester": "hk3"
+  },
+  "nu_aa": {
+   "title": "Danh từ nữ tánh vĩ ngữ “ā”",
+   "model": "vanitā",
+   "modelVi": "đàn bà, thiếu phụ",
+   "strip": 1,
+   "rows": [
+    {
+     "case": "Chủ cách",
+     "pali": "Paṭhamā",
+     "en": "Nom",
+     "use": "Chủ từ trong câu",
+     "mean": "",
+     "sg": [
+      "ā"
+     ],
+     "pl": [
+      "ā",
+      "āyo"
+     ]
+    },
+    {
+     "case": "Đối cách",
+     "pali": "Dutiyā",
+     "en": "Acc",
+     "use": "Túc từ trực tiếp",
+     "mean": "",
+     "sg": [
+      "aṃ"
+     ],
+     "pl": [
+      "ā",
+      "āyo"
+     ]
+    },
+    {
+     "case": "Sử dụng cách",
+     "pali": "Tatiyā",
+     "en": "Ins",
+     "use": "Phương tiện; sự hợp tác",
+     "mean": "bằng, bởi, với",
+     "sg": [
+      "āya"
+     ],
+     "pl": [
+      "āhi",
+      "ābhi"
+     ]
+    },
+    {
+     "case": "Chỉ định cách",
+     "pali": "Catutthī",
+     "en": "Dat",
+     "use": "Túc từ gián tiếp; mục đích",
+     "mean": "cho, đến, để",
+     "sg": [
+      "āya"
+     ],
+     "pl": [
+      "ānaṃ"
+     ]
+    },
+    {
+     "case": "Xuất xứ cách",
+     "pali": "Pañcamī",
+     "en": "Abl",
+     "use": "Tách rời; nguyên nhân",
+     "mean": "từ, ra khỏi, vì",
+     "sg": [
+      "āya"
+     ],
+     "pl": [
+      "āhi",
+      "ābhi"
+     ]
+    },
+    {
+     "case": "Sở hữu cách",
+     "pali": "Chaṭṭhī",
+     "en": "Gen",
+     "use": "Quyền sở hữu",
+     "mean": "của",
+     "sg": [
+      "āya"
+     ],
+     "pl": [
+      "ānaṃ"
+     ]
+    },
+    {
+     "case": "Định sở cách",
+     "pali": "Sattamī",
+     "en": "Loc",
+     "use": "Thời gian, nơi chốn",
+     "mean": "ở, trong, trên, tại",
+     "sg": [
+      "āya",
+      "āyaṃ"
+     ],
+     "pl": [
+      "āsu"
+     ]
+    },
+    {
+     "case": "Hô cách",
+     "pali": "Ālapana",
+     "en": "Voc",
+     "use": "Gọi, xưng hô, cảm thán",
+     "mean": "",
+     "sg": [
+      "e"
+     ],
+     "pl": [
+      "ā",
+      "āyo"
+     ]
+    }
+   ],
+   "note": "Số ít: năm cách 3, 4, 5, 6, 7 đều có chung dạng -āya, phải dựa vào câu để phân biệt. Số nhiều: cách 1, 2, 8 giống nhau (-ā, -āyo).",
    "semester": "hk3"
   }
  },
@@ -2670,6 +3146,368 @@
     ],
     "answer": 0,
     "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   }
+  ],
+  "6": [
+   {
+    "type": "mcq",
+    "q": "Hình thức Chủ cách số nhiều của nāvā (chiếc tàu) là:",
+    "options": [
+     "nāvaṃ",
+     "nāvāyo",
+     "nāvāya",
+     "nāvāsu"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Đối cách số ít của mālā (vòng hoa) là:",
+    "options": [
+     "mālā",
+     "mālāya",
+     "mālaṃ",
+     "mālāhi"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Sử dụng cách số ít của paññā (trí tuệ) là:",
+    "options": [
+     "paññāya",
+     "paññaṃ",
+     "paññāyo",
+     "paññāsu"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Chỉ định cách số nhiều của bhariyā (người vợ) là:",
+    "options": [
+     "bhariyāhi",
+     "bhariyāsu",
+     "bhariyāyo",
+     "bhariyānaṃ"
+    ],
+    "answer": 3,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Xuất xứ cách số nhiều của latā (dây leo) là:",
+    "options": [
+     "latānaṃ",
+     "latāhi",
+     "latāsu",
+     "latāyo"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Sở hữu cách số ít của ammā (người mẹ) là:",
+    "options": [
+     "ammaṃ",
+     "ammāyo",
+     "ammāya",
+     "ammāsu"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Định sở cách số nhiều của guhā (cái hang) là:",
+    "options": [
+     "guhānaṃ",
+     "guhāhi",
+     "guhāyo",
+     "guhāsu"
+    ],
+    "answer": 3,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Hô cách số ít của kaññā (cô gái) là:",
+    "options": [
+     "kaññaṃ",
+     "kaññe",
+     "kaññāya",
+     "kaññāyo"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Chủ cách số ít của pabhā (ánh sáng) là:",
+    "options": [
+     "pabhaṃ",
+     "pabhāya",
+     "pabhā",
+     "pabhāyo"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Đối cách số nhiều của dārikā (bé gái) là:",
+    "options": [
+     "dārikāhi",
+     "dārikānaṃ",
+     "dārikāyo",
+     "dārikāsu"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Sử dụng cách số nhiều của gīvā (cái cổ) là:",
+    "options": [
+     "gīvāya",
+     "gīvāhi",
+     "gīvānaṃ",
+     "gīvāsu"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Sở hữu cách số nhiều của devatā (thiên nữ) là:",
+    "options": [
+     "devatāyo",
+     "devatāhi",
+     "devatānaṃ",
+     "devatāsu"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Định sở cách số ít của sālā (giảng đường) là:",
+    "options": [
+     "sālāyaṃ",
+     "sālaṃ",
+     "sālāhi",
+     "sālāyo"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Hô cách số nhiều của bhariyā (người vợ) là:",
+    "options": [
+     "bhariyāya",
+     "bhariyānaṃ",
+     "bhariyāyo",
+     "bhariyāsu"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Hình thức Đối cách số ít của jivhā (cái lưỡi) là:",
+    "options": [
+     "jivhāya",
+     "jivhaṃ",
+     "jivhāyo",
+     "jivhāsu"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Pūjāya có thể là hình thức của những cách nào ở số ít?",
+    "options": [
+     "Chủ cách và Đối cách",
+     "Sử dụng, Chỉ định, Xuất xứ, Sở hữu và Định sở cách",
+     "Chủ cách và Hô cách",
+     "Đối cách và Sử dụng cách"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Sakkharāyo là hình thức:",
+    "options": [
+     "Chủ cách số ít",
+     "Đối cách số ít",
+     "Chủ cách, Đối cách, Hô cách số nhiều",
+     "Sở hữu cách số nhiều"
+    ],
+    "answer": 2,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Vācāhi là hình thức của:",
+    "options": [
+     "Sử dụng hoặc Xuất xứ cách số nhiều",
+     "Chủ cách số nhiều",
+     "Đối cách số nhiều",
+     "Định sở cách số nhiều"
+    ],
+    "answer": 0,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Chāyānaṃ là hình thức:",
+    "options": [
+     "Sử dụng cách số nhiều",
+     "Sở hữu hoặc Chỉ định cách số nhiều",
+     "Đối cách số ít",
+     "Chủ cách số nhiều"
+    ],
+    "answer": 1,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Vasudhāya có thể mang ý nghĩa ngữ pháp nào?",
+    "options": [
+     "Chủ cách số ít",
+     "Đối cách số ít",
+     "Hô cách số ít",
+     "Sử dụng, Chỉ định, Xuất xứ, Sở hữu hoặc Định sở cách số ít"
+    ],
+    "answer": 3,
+    "answerSource": "Claude giải theo bài giảng – cần duyệt"
+   },
+   {
+    "type": "mcq",
+    "q": "Jaṅghā có nghĩa là gì?",
+    "options": [
+     "Cái cổ",
+     "Ống chân",
+     "Cái mũi",
+     "Cái lưỡi"
+    ],
+    "answer": 1,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "Soṇḍā có nghĩa là gì?",
+    "options": [
+     "Ngà voi",
+     "Cái vòi voi",
+     "Cái cân",
+     "Cái hộp"
+    ],
+    "answer": 1,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "Khudā có nghĩa là gì?",
+    "options": [
+     "Sự khát",
+     "Sự ngủ",
+     "Sự đói",
+     "Ánh sáng"
+    ],
+    "answer": 2,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "Mañjūsā có nghĩa là gì?",
+    "options": [
+     "Chiếc kiệu",
+     "Cái hộp",
+     "Chiếc tàu",
+     "Cái hang"
+    ],
+    "answer": 1,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "Visikhā có nghĩa là gì?",
+    "options": [
+     "Con đường, phố",
+     "Cành cây",
+     "Dây leo",
+     "Phương hướng"
+    ],
+    "answer": 0,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "Vaḷavā có nghĩa là gì?",
+    "options": [
+     "Con ngựa đực",
+     "Con ngựa cái",
+     "Con tắc kè",
+     "Thiên nữ"
+    ],
+    "answer": 1,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "Pipāsā có nghĩa là gì?",
+    "options": [
+     "Sự đói",
+     "Sự ngủ",
+     "Sự khát",
+     "Sự cúng dường"
+    ],
+    "answer": 2,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "Godhā có nghĩa là gì?",
+    "options": [
+     "Con tắc kè",
+     "Con rắn",
+     "Con voi",
+     "Con ngựa cái"
+    ],
+    "answer": 0,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "Vālukā có nghĩa là gì?",
+    "options": [
+     "Hòn sỏi",
+     "Cát",
+     "Đất",
+     "Bóng mát"
+    ],
+    "answer": 1,
+    "answerSource": "tài liệu"
+   },
+   {
+    "type": "mcq",
+    "q": "Dāṭhā có nghĩa là gì?",
+    "options": [
+     "Cái mũi",
+     "Cái lưỡi",
+     "Ngà voi",
+     "Ống chân"
+    ],
+    "answer": 2,
+    "answerSource": "tài liệu"
    }
   ]
  }
