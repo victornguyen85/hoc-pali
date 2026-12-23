@@ -28,7 +28,7 @@ const Lecture = (() => {
   const exVi = e => viet(spoken(e[0])).replace(/[.\s]+$/, '') + '. Nghĩa là: ' + plainVi(e[1].replace(/…$/, '')).replace(/[.\s]+$/, '') + '.' + (e[2] ? ' ' + plainVi(e[2]) + '.' : '');
 
   /* ---------- Trình nghe giảng ---------- */
-  const P = { run: 0, on: false, i: 0, items: [] };
+  const P = { run: 0, on: false, i: 0, items: [], mute: 0 };
   const ui = () => {
     const b = $('#lplay'); if (!b) return;
     b.textContent = P.on ? '⏸ Dừng' : P.i ? '▶ Nghe tiếp' : '▶ Nghe giảng';
@@ -41,7 +41,7 @@ const Lecture = (() => {
   function play() {
     if (!Speech.available()) return toast('Trình duyệt này không đọc thành tiếng được. Hãy mở app bằng Chrome (Android) hoặc Safari (iPhone).');
     const run = ++P.run, ss = window.speechSynthesis, busy = ss.speaking || ss.pending;
-    ss.cancel(); P.on = true; ui();
+    ss.cancel(); P.on = true; P.mute = 0; ui();
     // Chrome Android hay "nuốt" câu nói nếu gọi cancel() rồi speak() liền nhau
     if (busy) setTimeout(() => next(run), 150); else next(run);
   }
@@ -51,7 +51,12 @@ const Lecture = (() => {
     const u = new SpeechSynthesisUtterance(P.items[P.i].text), chosen = Speech.current();
     const v = chosen && /^vi/i.test(chosen.lang) ? chosen : Speech.list('vi')[0];
     if (v) u.voice = v; u.lang = v ? v.lang : 'vi-VN'; u.rate = store.get('lrate', 1);
-    u.onend = () => { if (run === P.run) { P.i++; next(run); } };
+    const t0 = performance.now();
+    u.onend = () => { if (run !== P.run) return;
+      // có máy báo "đọc xong" ngay mà không phát tiếng: dừng và báo, thay vì lướt hết bài trong im lặng
+      P.mute = performance.now() - t0 < 30 ? P.mute + 1 : 0;
+      if (P.mute >= 3) { P.i = Math.max(0, P.i - 2); pause(false); return toast('Máy không phát ra tiếng. Hãy kiểm tra giọng đọc ở mục Giọng đọc, hoặc đóng rồi mở lại trình duyệt.'); }
+      P.i++; next(run); };
     u.onerror = e => { if (run !== P.run) return; pause(false); if (e.error !== 'interrupted' && e.error !== 'canceled') toast('Không phát được lời giảng (' + e.error + '). Máy có thể chưa cài giọng đọc tiếng Việt.'); };
     P.cur = u; // giữ tham chiếu, nếu không Chrome có thể không gọi onend
     ui(); ss_speak(u);
