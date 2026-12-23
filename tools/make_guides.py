@@ -174,7 +174,7 @@ guide("nam-ii", "hk2", "Nam tánh vĩ ngữ “ī”: chỉ khác bảng “i”
          ex=[("sukhī", "người an lạc", "từ *sukha*: an lạc"), ("balī", "người có sức mạnh", "từ *bala*: sức mạnh"), ("hatthī", "con voi", "từ *hattha*: tay, chỉ cái vòi")])],
       [("“Những con chim” làm chủ từ, từ *pakkhī*, là:", ["pakkhayo", "pakkhino", "pakkhinā"], 1, "Bảng “ī” dùng *-ino*, không dùng *-ayo*."),
        ("Hai bảng “i” và “ī” giống nhau ở những cách nào?", ["Cách 3, 4, 5, 6", "Cách 1, 2, 8", "Không giống cách nào"], 0, "Vì vậy thuộc *aggi* rồi thì học *pakkhī* rất nhanh.")],
-      video=[("t_sJGPfIHTI", "12:22", "Nam tánh vĩ ngữ “ī”", K8)], decl=["nam_ii"], lessons=["hk2:4"])
+      video=[("c3wtSswbDiQ", "12:33", "Nam tánh vĩ ngữ “ī”", K11)], decl=["nam_ii"], lessons=["hk2:4"])
 
 guide("nam-u", "hk2", "Nam tánh vĩ ngữ “u”: đi song song với “i”",
       "Lấy bảng *aggi*, đổi *i* thành *u*, gần như được cả bảng.",
@@ -190,7 +190,7 @@ guide("nam-u", "hk2", "Nam tánh vĩ ngữ “u”: đi song song với “i”"
              ("Bhikkhuno cīvaraṃ.", "Y của vị Tỳ-kheo.", "[c6], cùng hình với [c4] nhưng nghĩa là “của”"), ("Devā bhikkhumhi pasīdanti.", "Chư Thiên hoan hỷ nơi vị Tỳ-kheo.", "[c7]")])],
       [("“Những vị thầy” làm chủ từ, từ *garu*, là:", ["garavo", "garayo", "garuno"], 0, "Bảng “u” có *-avo*; *-ayo* là của bảng “i”."),
        ("*Bhikkhuno cīvaraṃ* nghĩa là:", ["Cho vị Tỳ-kheo", "Y của vị Tỳ-kheo", "Vị Tỳ-kheo mang y"], 1, "Có danh từ “y” đứng ngay sau, nên *bhikkhuno* ở đây là “của”.")],
-      video=[("wTKAtqMxigI", "8:11", "Nam tánh vĩ ngữ “u”", K8)], decl=["nam_u"], lessons=["hk2:11"])
+      video=[("825koF03mS4", "0:00", "Nam tánh vĩ ngữ “u”", K11)], decl=["nam_u"], lessons=["hk2:11"])
 
 guide("nam-u-di-biet", "hk2", "Vĩ ngữ “u” đặc biệt: cha, anh, thầy, cháu",
       "Một ít từ tận cùng *u* nhưng không theo *bhikkhu*. Dấu hiệu là có chữ *r*.",
@@ -206,7 +206,7 @@ guide("nam-u-di-biet", "hk2", "Vĩ ngữ “u” đặc biệt: cha, anh, thầy
          "[c4] và [c6] số ít vẫn có *-uno, -ussa* như *bhikkhu*, thêm dạng ngắn *-u*: *pitu, pituno, pitussa* (của cha, cho cha).")],
       [("“Tôi thấy cha”. Từ “cha” là:", ["pituṃ", "pitaraṃ", "pitāraṃ"], 1, "Cách 2 số ít, dạng 1, *a* ngắn: *pitaraṃ*."),
        ("*Satthā* là hình thức của:", ["*satthu*, cách 1 số ít", "*satthu*, cách 2 số ít", "một từ vĩ ngữ “a”"], 0, "Nhóm này có cách 1 số ít tận cùng là *-ā*.")],
-      video=[("wTKAtqMxigI", "30:52", "Danh từ vĩ ngữ “u” dị biệt", K8)], decl=["nam_u_bhatu", "nam_u_nattu"], lessons=["hk2:12"])
+      video=[("Y-piiIjQXk0", "8:34", "Danh từ vĩ ngữ “u” dị biệt", K11)], decl=["nam_u_bhatu", "nam_u_nattu"], lessons=["hk2:12"])
 
 guide("vantu", "hk2", "Vĩ ngữ “vantu, mantu”: người có…",
       "Gắn vào danh từ để nói “có điều đó” hoặc “người có điều đó”.",
@@ -215,6 +215,7 @@ guide("vantu", "hk2", "Vĩ ngữ “vantu, mantu”: người có…",
          ex=[("guṇa + vantu = guṇavantu", "người có đức hạnh", "*guṇa*: đức hạnh"), ("dhana + vantu = dhanavantu", "người giàu", "*dhana*: tài sản"), ("buddhi + mantu = buddhimantu", "người có trí", "*buddhi*: trí")]),
        S("Khi nào *vantu*, khi nào *mantu*?",
          "Nhìn nguyên âm cuối của danh từ đứng trước. Tận cùng *a* thì dùng *-vantu*. Tận cùng *i* hoặc *u* thì dùng *-mantu*.",
+         "Đây là quy tắc thường gặp để dễ đoán. Hai vĩ ngữ cùng nghĩa, nên đôi khi được dùng thay cho nhau.",
          tip="*a* đi với *vantu*; *i, u* đi với *mantu*: *bhānu + mantu* = *bhānumantu* (mặt trời, có ánh sáng)."),
        S("Đừng nhầm với bảng *bhikkhu*",
          "Từ này nhìn thấy *u* ở cuối, nhưng thuộc bảng riêng. Khi biến cách, giữ phần gốc đến chữ *v* (hoặc *m*), bỏ *-antu*, rồi gắn đuôi mới:",
@@ -222,9 +223,9 @@ guide("vantu", "hk2", "Vĩ ngữ “vantu, mantu”: người có…",
        S("Dùng như tính từ",
          "Khi đứng trước một danh từ khác, nó bổ nghĩa cho danh từ đó, giống tính từ.",
          ex=[("dhanavā puriso", "người đàn ông giàu", "cả hai cùng [c1 | si]")])],
-      [("*Sati* (niệm) phải gắn với:", ["-vantu", "-mantu"], 1, "*Sati* tận cùng là *i*, nên dùng *-mantu*: *satimantu*, người có chánh niệm."),
+      [("*Sati* (niệm) thường gắn với:", ["-vantu", "-mantu"], 1, "*Sati* tận cùng là *i*, nên thường dùng *-mantu*: *satimantu*, người có chánh niệm."),
        ("“Người có đức hạnh” làm chủ từ, số ít:", ["guṇavantu", "guṇavā", "guṇavanto"], 1, "Cách 1 số ít là *guṇavā*. *Guṇavanto* là số nhiều.")],
-      video=[("zXhGl_ANjMU", "9:16", "Nam tánh vĩ ngữ “vantu, mantu”", K8)], decl=["nam_vantu"], lessons=["hk2:14"])
+      video=[("-xzrfY0lMWs", "8:36", "Nam tánh vĩ ngữ “vantu, mantu”", K11)], decl=["nam_vantu"], lessons=["hk2:14"])
 
 guide("nam-uu", "hk3", "Nam tánh vĩ ngữ “ū”: chỉ học thêm ba cách",
       "Khác *bhikkhu* ở cách 1, 2 và 8. Còn lại giống.",
@@ -332,7 +333,7 @@ guide("qua-khu", "hk2", "Thì quá khứ: bỏ nguyên âm cuối, gắn đuôi 
          ex=[("Mā dhāviṃ.", "Không nên chạy.", "")])],
       [("“Họ đã nấu” là:", ["pacanti", "paciṃsu", "pacissanti"], 1, "*-iṃsu* là ngôi 3 số nhiều, quá khứ."),
        ("*Apaci* và *paci* khác nhau thế nào về nghĩa?", ["*apaci* là “không nấu”", "Không khác", "*apaci* là “sẽ nấu”"], 1, "*a-* ở đây chỉ là phần thêm của thì quá khứ, không có nghĩa phủ định.")],
-      video=[("EckSptGHQ64", "5:54", "Chia động từ thì quá khứ", K8)], conj=["past"], lessons=["hk2:1"])
+      video=[("PmcNItiepWo", "55:05", "Động từ thì quá khứ", K11)], conj=["past"], lessons=["hk2:1"])
 
 guide("bay-nhom", "hk2", "Bảy nhóm động từ: để tìm đúng động từ cơ bản",
       "Mỗi nhóm có một cách nối giữa căn và vĩ ngữ.",
@@ -348,7 +349,7 @@ guide("bay-nhom", "hk2", "Bảy nhóm động từ: để tìm đúng động t�
          "Bỏ *-ti* rồi nhìn nguyên âm cuối. Tận cùng *e* là nhóm 7. Tận cùng *ā* thường là nhóm 5, đôi khi là nhóm 4. Tận cùng *o* là nhóm 6 hoặc nhóm 4. Tận cùng *a* là nhóm 1, 2 hoặc 3.")],
       [("*Pūjeti* (cúng dường) thuộc nhóm nào?", ["Nhóm 1", "Nhóm 5", "Nhóm 7"], 2, "Động từ cơ bản *pūje* tận cùng là *e*."),
        ("Động từ cơ bản của *kiṇāti* là:", ["kiṇa", "kiṇā", "ki"], 1, "Bỏ *-ti* còn *kiṇā*, giữ *ā* dài.")],
-      video=[("RIBSk3LkmB4", "25:36", "Các loại động từ Pāli", K8)], lessons=["hk2:3"])
+      video=[("KcLgfHAfLUQ", "16:22", "Các loại động từ Pāli", K11)], lessons=["hk2:3"])
 
 guide("menh-lenh", "hk3", "Mệnh lệnh cách: hãy, để, mong, chớ",
       "Không chỉ ra lệnh, mà còn để khuyên, nhắc, mời và cầu mong.",
@@ -423,7 +424,7 @@ guide("cu-phap", "hk2", "Dịch câu Pāli theo ba bước",
          ex=[("Tesaṃ pitaro mattaññuno honti.", "Những người cha của họ là những người có tiết độ.", "*mattaññuno* cùng [c1 | sn] với *pitaro*")])],
       [("*Dhammaṃ Buddho deseti.* Ai là chủ từ?", ["dhammaṃ", "Buddho", "deseti"], 1, "*Buddho* có đuôi *-o*, cách 1. Vị trí trong câu không quan trọng."),
        ("Khi dịch, nên tìm từ nào trước?", ["Động từ", "Túc từ", "Từ đầu câu"], 0, "Động từ cho biết ngôi, số, thì, nhờ đó tìm ra chủ từ.")],
-      video=[("aKoiN3-g5lo", "18:04", "Cú pháp và sự hòa hợp của các từ", K8)], lessons=["hk2:6"])
+      video=[("SKPnhC5J1uE", "1:47", "Cú pháp và cách dịch nghĩa câu", K11)], lessons=["hk2:6"])
 
 guide("dai-tu", "hk2", "Đại từ nhân xưng: tôi, bạn, anh ấy",
       "Cũng có cách như danh từ, nhưng chỉ bảy cách, vì không có hô cách.",
@@ -436,12 +437,15 @@ guide("dai-tu", "hk2", "Đại từ nhân xưng: tôi, bạn, anh ấy",
        S("Dạng ngắn: *me, te, no, vo*",
          "Đây là dạng rút gọn, dùng được cho vài cách: *me* (tôi), *te* (bạn), *no* (chúng tôi), *vo* (các bạn). Chúng **không bao giờ đứng đầu câu**.",
          ex=[("Dhammaṃ vo, bhikkhave, desessāmi.", "Này các Tỳ-kheo, Ta sẽ dạy Pháp cho các ông.", "*vo*: cho các ông")]),
+       S("*So* đứng trước danh từ thì nghĩa đổi",
+         "Khi đứng một mình, đại từ ngôi 3 là “anh ấy, cô ấy, họ”. Khi đứng ngay trước một danh từ, nó chỉ rõ danh từ đó: “… ấy, … đó”.",
+         ex=[("So gacchati.", "Anh ấy đi.", "đứng một mình"), ("So puriso gacchati.", "Người đàn ông ấy đi.", "đứng trước *puriso*")]),
        S("Cẩn thận với *te*",
          "*Te* có thể là “họ” (ngôi 3 số nhiều) hoặc dạng ngắn của “bạn”. Nếu *te* đứng đầu câu và động từ có *-nti* thì là “họ”.",
          ex=[("Te gacchanti.", "Họ đi.", "")])],
       [("*Mama ācariyo* nghĩa là:", ["thầy giáo của tôi", "thầy giáo của bạn", "tôi là thầy giáo"], 0, "*Mama*: của tôi."),
        ("Từ nào không thể đứng đầu câu?", ["mayaṃ", "vo", "amhākaṃ"], 1, "*Me, te* (bạn), *no, vo* là dạng ngắn, không đứng đầu câu.")],
-      lessons=["hk2:9"])
+      video=[("yT-FmolNItc", "3:08", "Đại từ nhân xưng", K11)], lessons=["hk2:9"])
 
 ORDER = ["tu-loai", "nen-tang", "tam-cach", "nam-a", "dong-tu", "hien-tai", "nam-i", "tuong-lai", "qua-khu", "bay-nhom", "nam-ii", "cu-phap", "dai-tu", "nam-u", "nam-u-di-biet", "vantu", "nam-uu", "menh-lenh", "kha-nang", "dieu-kien", "nu-aa"]
 G.sort(key=lambda g: ORDER.index(g["id"]))

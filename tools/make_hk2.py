@@ -304,7 +304,24 @@ lessons = [
  (16, "Ôn tập cuối học kỳ 2", "review", {}, ["Ôn: đại từ nhân xưng, nam tánh “u”, dị biệt ngữ, “vantu, mantu”."])]
 lessons = [dict(id=a, title=b, kind=c, summary=e, tables=tables.get(a, []), **d) for a, b, c, d, e in lessons]
 
+# Danh sách phát K.XI-HK2: PLdoXWfSGpnbeEFgNLpnPIz1rMFXQSJWdw
+VIDEOS = [
+    dict(no="1-2", title="Động từ thì quá khứ", youtube="PmcNItiepWo", lessons=[1, 2]),
+    dict(no="3", title="Các loại động từ Pāli", youtube="KcLgfHAfLUQ", lessons=[3]),
+    dict(no="4", title="Biến cách danh từ nam tánh vĩ ngữ 'ī'", youtube="c3wtSswbDiQ", lessons=[4]),
+    dict(no="5", title="Bài tập danh từ nam tánh vĩ ngữ 'ī'", youtube="AtqlFY_SID4", lessons=[5]),
+    dict(no="6", title="Cú pháp và cách dịch nghĩa câu", youtube="SKPnhC5J1uE", lessons=[6]),
+    dict(no="7-8", title="Bài tập cú pháp và dịch câu; Ôn tập giữa kỳ", youtube="-eju3wcuUqY", lessons=[7, 8]),
+    dict(no="9", title="Đại từ nhân xưng", youtube="yT-FmolNItc", lessons=[9]),
+    dict(no="10", title="Bài tập đại từ nhân xưng", youtube="tX8SqyGd4Ho", lessons=[10]),
+    dict(no="11", title="Biến cách danh từ nam tánh vĩ ngữ 'u'", youtube="825koF03mS4", lessons=[11]),
+    dict(no="12", title="Biến cách danh từ nam tánh vĩ ngữ 'u' – Dị biệt ngữ", youtube="Y-piiIjQXk0", lessons=[12]),
+    dict(no="13", title="Bài tập danh từ nam tánh vĩ ngữ 'u' – Dị biệt ngữ", youtube="d2Awf4tMXB4", lessons=[13]),
+    dict(no="14", title="Biến cách danh từ nam tánh vĩ ngữ 'vantu, mantu'", youtube="-xzrfY0lMWs", lessons=[14]),
+    dict(no="15", title="Bài tập danh từ nam tánh vĩ ngữ 'vantu, mantu'", youtube="yoAChA9iwtY", lessons=[15]),
+    dict(no="16", title="Ôn tập cuối kỳ 2", youtube="xmEzg0dWvpc", lessons=[16]),
+]
 out = dict(meta=dict(id="hk2", course="Cổ ngữ Pāli – Học kỳ 2", author="NS.TS.TN. Hiếu Liên", source="Tài liệu Cổ ngữ Pāli HK2 và Đáp án ôn tập giữa kỳ HK2, Khoa PHTX, HVPGVN tại TP.HCM", status="bản nháp – chờ duyệt"),
-           lessons=lessons, videos=[], vocab=vocab, declensions=declensions, conjugation=conjugation, pronounForms=pronouns, texts=[], sentences=sentences, exercises=ex)
+           lessons=lessons, videos=VIDEOS, vocab=vocab, declensions=declensions, conjugation=conjugation, pronounForms=pronouns, texts=[], sentences=sentences, exercises=ex)
 json.dump(out, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(vocab), "vocab;", sum(len(v) for v in ex.values()), "exercises")

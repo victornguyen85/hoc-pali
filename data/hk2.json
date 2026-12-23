@@ -481,7 +481,122 @@
    "tables": []
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "no": "1-2",
+   "title": "Động từ thì quá khứ",
+   "youtube": "PmcNItiepWo",
+   "lessons": [
+    1,
+    2
+   ]
+  },
+  {
+   "no": "3",
+   "title": "Các loại động từ Pāli",
+   "youtube": "KcLgfHAfLUQ",
+   "lessons": [
+    3
+   ]
+  },
+  {
+   "no": "4",
+   "title": "Biến cách danh từ nam tánh vĩ ngữ 'ī'",
+   "youtube": "c3wtSswbDiQ",
+   "lessons": [
+    4
+   ]
+  },
+  {
+   "no": "5",
+   "title": "Bài tập danh từ nam tánh vĩ ngữ 'ī'",
+   "youtube": "AtqlFY_SID4",
+   "lessons": [
+    5
+   ]
+  },
+  {
+   "no": "6",
+   "title": "Cú pháp và cách dịch nghĩa câu",
+   "youtube": "SKPnhC5J1uE",
+   "lessons": [
+    6
+   ]
+  },
+  {
+   "no": "7-8",
+   "title": "Bài tập cú pháp và dịch câu; Ôn tập giữa kỳ",
+   "youtube": "-eju3wcuUqY",
+   "lessons": [
+    7,
+    8
+   ]
+  },
+  {
+   "no": "9",
+   "title": "Đại từ nhân xưng",
+   "youtube": "yT-FmolNItc",
+   "lessons": [
+    9
+   ]
+  },
+  {
+   "no": "10",
+   "title": "Bài tập đại từ nhân xưng",
+   "youtube": "tX8SqyGd4Ho",
+   "lessons": [
+    10
+   ]
+  },
+  {
+   "no": "11",
+   "title": "Biến cách danh từ nam tánh vĩ ngữ 'u'",
+   "youtube": "825koF03mS4",
+   "lessons": [
+    11
+   ]
+  },
+  {
+   "no": "12",
+   "title": "Biến cách danh từ nam tánh vĩ ngữ 'u' – Dị biệt ngữ",
+   "youtube": "Y-piiIjQXk0",
+   "lessons": [
+    12
+   ]
+  },
+  {
+   "no": "13",
+   "title": "Bài tập danh từ nam tánh vĩ ngữ 'u' – Dị biệt ngữ",
+   "youtube": "d2Awf4tMXB4",
+   "lessons": [
+    13
+   ]
+  },
+  {
+   "no": "14",
+   "title": "Biến cách danh từ nam tánh vĩ ngữ 'vantu, mantu'",
+   "youtube": "-xzrfY0lMWs",
+   "lessons": [
+    14
+   ]
+  },
+  {
+   "no": "15",
+   "title": "Bài tập danh từ nam tánh vĩ ngữ 'vantu, mantu'",
+   "youtube": "yoAChA9iwtY",
+   "lessons": [
+    15
+   ]
+  },
+  {
+   "no": "16",
+   "title": "Ôn tập cuối kỳ 2",
+   "youtube": "xmEzg0dWvpc",
+   "lessons": [
+    16
+   ]
+  }
+ ],
  "vocab": [
   {
    "pali": "gacchati",
