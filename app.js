@@ -183,6 +183,7 @@ function lesson(id) {
   const decl = l.decl || (SEM === 'hk1' && { 5: 'nam_a', 6: 'nam_a', 11: 'nam_i', 12: 'nam_i' }[l.id]);
   const tense = l.tense || (SEM === 'hk1' && { 9: 'present', 14: 'future' }[l.id]);
   view.innerHTML = `<div class="card"><h2>${esc(l.title)}</h2>${(l.summary || []).map(s => `<p>${esc(s)}</p>`).join('')}</div>
+    ${Lecture.forLesson(SEM, l.id)}
     ${vids.map(v => `<div class="card"><h3>🎬 Video bài giảng: ${esc(v.title)}</h3>
       <div class="video" data-yt="${v.youtube}"><button class="ghost" style="position:absolute;inset:0;margin:auto;width:max-content;height:max-content;background:#fff">▶ Xem video (cần mạng)</button></div>
       <a class="muted" href="https://www.youtube.com/watch?v=${v.youtube}" target="_blank" rel="noopener">Mở trên YouTube ↗</a></div>`).join('')}
@@ -263,6 +264,7 @@ function grammar() {
   setTitle('Ngữ pháp'); setTab('grammar');
   view.innerHTML = `
     <div class="card"><h3>Ký hiệu rút gọn</h3><p class="muted"><span class="ab">c1</span>…<span class="ab">c8</span> cách 1–8 (Chủ, Đối, Sử dụng, Chỉ định, Xuất xứ, Sở hữu, Định sở, Hô cách) · <span class="ab">n1</span><span class="ab">n2</span><span class="ab">n3</span> ngôi 1–3 · <span class="ab">si</span> số ít · <span class="ab">sn</span> số nhiều · <span class="ab">ht</span> hiện tại · <span class="ab">tl</span> tương lai · <span class="ab">qk</span> quá khứ · <span class="ab">ml</span> mệnh lệnh cách · <span class="ab">kn</span> khả năng cách · <span class="ab">dk</span> điều kiện cách.<br>Ví dụ: buddhassa = <span class="ab">c6 | si</span>; gacchanti = <span class="ab">n3 | sn | ht</span>; paciṃsu = <span class="ab">n3 | sn | qk</span>.</p></div>
+    ${Lecture.homeCard()}
     <a class="card" href="#/alphabet"><b>🔤 Mẫu tự & cách phát âm</b><div class="muted">Học kỳ 1 · Bài 3</div></a>
     ${Object.entries(G.declensions).map(([k, d]) => `<a class="card" href="#/grammar/decl/${k}"><b>📐 Biến cách: ${esc(d.title)}</b><div class="muted">${esc(semName(d.semester))} · mẫu: ${esc(d.model)} (${esc(d.modelVi)})</div></a>`).join('')}
     ${Object.keys(TENSES).filter(t => G.conjugation[t]).map(t => `<a class="card" href="#/grammar/conj/${t}"><b>📐 Chia động từ: ${esc(G.conjugation[t].title)}</b><div class="muted">${esc(semName(G.conjugation[t].semester))}</div></a>`).join('')}
@@ -276,7 +278,7 @@ function declTable(key) {
   const nouns = G.vocab.filter(w => declKey(w) === key);
   if (!nouns.some(w => w.pali === d.model)) nouns.unshift(model0);
   const model = nouns.find(w => w.pali === d.model);
-  view.innerHTML = `<div class="card"><h2>${esc(d.title)}</h2>${d.note ? `<div class="note">${esc(d.note)}</div>` : ''}
+  view.innerHTML = `${Lecture.forTable('decl', key)}<div class="card"><h2>${esc(d.title)}</h2>${d.note ? `<div class="note">${esc(d.note)}</div>` : ''}
     <div class="scroll"><table><tr><th>Cách</th><th class="hide-sm">Cách dùng</th><th>Số ít (si)</th><th>Số nhiều (sn)</th></tr>
     ${d.rows.map((r, i) => `<tr><td><span class="ab">c${i + 1}</span> <b>${esc(r.case)}</b><div class="muted">${esc(r.pali)} · ${r.en}</div>${r.mean ? `<div class="muted show-sm">“${esc(r.mean)}”</div>` : ''}</td><td class="hide-sm">${esc(r.use)}${r.mean ? `<div class="muted">“${esc(r.mean)}”</div>` : ''}</td><td class="pali">-${r.sg.map(esc).join(', -')}</td><td class="pali">-${r.pl.map(esc).join(', -')}</td></tr>`).join('')}</table></div></div>
     <div class="card"><div class="muted">Chạm vào một dạng để nghe.</div><div class="row"><b>Biến cách từ:</b><select id="n">${nouns.map(w => `<option value="${esc(w.pali)}" ${w.pali === model.pali ? 'selected' : ''}>${esc(w.pali)} – ${esc(w.vi)}</option>`).join('')}</select></div><div id="t" class="scroll" style="margin-top:8px"></div></div>
@@ -294,7 +296,7 @@ function conjTable(t) {
   const P = G.conjugation.persons;
   const tbl = f => `<table><tr><th>Ngôi</th><th>Số ít (si)</th><th>Số nhiều (sn)</th></tr>${P.map((p, i) => `<tr><td><span class="ab">n${i + 1}</span> ${p.label}<div class="muted">${esc(p.vi)}</div></td><td class="pali">${say1(f.sg[i])}</td><td class="pali">${say1(f.pl[i])}</td></tr>`).join('')}</table>`;
   const verbs = G.vocab.filter((w, i, a) => w.pos === 'động từ' && verbBase(w) && a.findIndex(x => x.pali === w.pali) === i);
-  view.innerHTML = `<div class="card"><h2>${esc(c.title)} <span class="ab">${TCODE[t]}</span></h2><h3>Vĩ ngữ</h3>${tbl({ sg: c.endings.sg.map(e => '-' + e), pl: c.endings.pl.map(e => '-' + e) })}
+  view.innerHTML = `${Lecture.forTable('conj', t)}<div class="card"><h2>${esc(c.title)} <span class="ab">${TCODE[t]}</span></h2><h3>Vĩ ngữ</h3>${tbl({ sg: c.endings.sg.map(e => '-' + e), pl: c.endings.pl.map(e => '-' + e) })}
     <div class="note">${c.note ? esc(c.note) : 'Động từ = (tiếp đầu ngữ) + ngữ căn + động từ tướng + vĩ ngữ. Ví dụ: āharati = ā + √har + a + ti.'}</div></div>
     ${c.examples.map(e => `<div class="card"><h3 class="pali">${esc(e.base.toUpperCase())} <span class="muted">(${esc(e.vi)})</span></h3>${tbl(e.forms)}</div>`).join('')}
     ${c.list ? `<div class="card"><h3>Các động từ chia tương tự</h3><table>${c.list.map(x => `<tr><td class="pali">${sp(x[0])}${esc(x[0])}${pa(x[0])}</td><td>${esc(x[1])}</td></tr>`).join('')}</table></div>` : ''}
@@ -572,6 +574,7 @@ function route() {
     case 'alphabet': return alphabet();
     case 'vocab': return vocab(h[1]);
     case 'grammar': return h[1] === 'decl' ? declTable(h[2]) : h[1] === 'conj' ? conjTable(h[2]) : grammar();
+    case 'learn': return h[1] ? Lecture.page(h[1]) : Lecture.list();
     case 'analyze': return analyze();
     case 'review': return Study.review();
     case 'mistakes': return Study.mistakes();
@@ -592,6 +595,7 @@ const updOnline = () => $('#offline').hidden = navigator.onLine;
 addEventListener('online', updOnline); addEventListener('offline', updOnline);
 const getJSON = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ': ' + r.status); return r.json(); });
 getJSON('data/semesters.json').then(list => { SEMS = list; return Promise.all(list.map(x => getJSON('data/' + x.id + '.json').then(d => ALL[x.id] = d))); })
+  .then(() => Lecture.load().catch(() => {})) // thiếu lời giảng thì phần còn lại của app vẫn chạy
   .then(() => { mergeAll(); setSem(ALL[SEM] ? SEM : SEMS[0].id); buildForms(); addEventListener('hashchange', route); route(); updOnline(); Pics.load().catch(() => {}); })
   .catch(e => view.innerHTML = `<div class="card bad">Không tải được dữ liệu: ${esc(e.message)}</div>`);
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -323,10 +323,18 @@ extra = [["bhattaṃ", "bhatta", "cơm", N, S, 4], ["pāpaṃ", "pāpa", "điề
          ["tāni", "ta", "chúng, những cái ấy", "đại từ", "trung tánh, chủ / đối cách số nhiều", 4],
          ["aham", "ahaṃ", "tôi", "đại từ", "ahaṃ đứng trước pi: aham pi (tôi cũng)", 4]]
 
+VIDEOS = [
+    dict(no='1', title="Danh từ nam tánh vĩ ngữ 'ū'", youtube='xxea5pO2it8', lessons=[1]),
+    dict(no='2', title="Bài tập danh từ nam tánh vĩ ngữ 'ū'", youtube='MzBTzwY-Mpo', lessons=[2]),
+    dict(no='3', title='Mệnh lệnh cách', youtube='7-Q-GCGqOiY', lessons=[3]),
+    dict(no='4', title='Khả năng cách', youtube='DD8OxmF5xNQ', lessons=[4]),
+    dict(no='5', title='Điều kiện cách', youtube='uWL2lXuq2xw', lessons=[5]),
+    dict(no='6', title="Danh từ nữ tánh vĩ ngữ 'ā'", youtube='yQ2DMEtn4ao', lessons=[6]),
+]
 out = dict(meta=dict(id="hk3", course="Cổ ngữ Pāli – Học kỳ 3", author="NS. Hiếu Liên",
                      source="Bài 1–6 HK3 (06/12 – 23/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
                      status="đang cập nhật – các bài tiếp theo sẽ được bổ sung"),
-           lessons=lessons, videos=[], vocab=vocab, declensions=declensions, conjugation=conjugation, pronounForms=[], extraForms=extra,
+           lessons=lessons, videos=VIDEOS, vocab=vocab, declensions=declensions, conjugation=conjugation, pronounForms=[], extraForms=extra,
            texts=[], sentences=sentences, exercises={"1": ex1, "2": ex2, "3": ex3, "4": ex4, "5": ex5, "6": ex6})
 json.dump(out, open(sys.argv[1], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(vocab), "vocab;", len(ex1) + len(ex2) + len(ex3) + len(ex4) + len(ex5) + len(ex6), "exercises")

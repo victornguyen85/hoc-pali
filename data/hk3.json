@@ -250,7 +250,56 @@
    ]
   }
  ],
- "videos": [],
+ "videos": [
+  {
+   "no": "1",
+   "title": "Danh từ nam tánh vĩ ngữ 'ū'",
+   "youtube": "xxea5pO2it8",
+   "lessons": [
+    1
+   ]
+  },
+  {
+   "no": "2",
+   "title": "Bài tập danh từ nam tánh vĩ ngữ 'ū'",
+   "youtube": "MzBTzwY-Mpo",
+   "lessons": [
+    2
+   ]
+  },
+  {
+   "no": "3",
+   "title": "Mệnh lệnh cách",
+   "youtube": "7-Q-GCGqOiY",
+   "lessons": [
+    3
+   ]
+  },
+  {
+   "no": "4",
+   "title": "Khả năng cách",
+   "youtube": "DD8OxmF5xNQ",
+   "lessons": [
+    4
+   ]
+  },
+  {
+   "no": "5",
+   "title": "Điều kiện cách",
+   "youtube": "uWL2lXuq2xw",
+   "lessons": [
+    5
+   ]
+  },
+  {
+   "no": "6",
+   "title": "Danh từ nữ tánh vĩ ngữ 'ā'",
+   "youtube": "yQ2DMEtn4ao",
+   "lessons": [
+    6
+   ]
+  }
+ ],
  "vocab": [
   {
    "pali": "vidū",

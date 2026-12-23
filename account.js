@@ -7,7 +7,7 @@ const Account = (() => {
   const cfg = window.FIREBASE_CONFIG;
   const enabled = !!(cfg && cfg.apiKey && cfg.projectId);
   // Khóa tùy chọn: bản trên máy chủ thắng khi đăng nhập ở máy mới. Các khóa còn lại là tiến độ: gộp lại.
-  const PREF_KEYS = ['speech', 'player', 'showPA', 'sem', 'hideVi', 'autoSay', 'vocabReverse', 'vocabFilter', 'speakSrc', 'printOpt'];
+  const PREF_KEYS = ['speech', 'player', 'showPA', 'sem', 'hideVi', 'autoSay', 'vocabReverse', 'vocabFilter', 'speakSrc', 'printOpt', 'lrate'];
   let fb = null, user = null, lastSent = '', status = '', timer = null;
   const listeners = new Set();
   const emit = () => listeners.forEach(f => { try { f(); } catch { } });
