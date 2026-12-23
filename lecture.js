@@ -31,7 +31,7 @@ const Lecture = (() => {
   const P = { run: 0, on: false, i: 0, items: [], mute: 0 };
   const ui = () => {
     const b = $('#lplay'); if (!b) return;
-    b.textContent = P.on ? '⏸ Dừng' : P.i ? '▶ Nghe tiếp' : '▶ Nghe giảng';
+    b.textContent = P.on ? '⏸ Dừng' : P.i ? '▶ Máy đọc tiếp' : '▶ Máy đọc bài';
     $('#lagain').hidden = !P.i;
     document.querySelectorAll('.reading').forEach(x => x.classList.remove('reading'));
     if (P.on && P.items[P.i]) { const el = document.getElementById(P.items[P.i].el); if (el) { el.classList.add('reading');
@@ -86,7 +86,8 @@ const Lecture = (() => {
     let k = 0;
     const say = text => { const el = 'ls' + k++; cut(text.replace(/([.?!])\.+/g, '$1')).forEach(t => P.items.push({ el, text: t })); return el; };
     const head = `<div class="card"><h2>${esc(g.title)}</h2><p class="lshort" id="${say(plainVi(g.title.replace(/\?$/, '')) + '. ' + plainVi(g.short))}">${mk(g.short)}</p>
-      <div class="row"><button type="button" id="lplay">▶ Nghe giảng</button><button type="button" class="ghost" id="lagain" hidden>⏮ Từ đầu</button>
+      ${g.video.map((v, n) => `<button type="button" class="lteach" data-v="${n}">🎙 Nghe Ni Sư giảng${g.video.length > 1 ? ': ' + esc(v.title) + (v.khoa === 'Khóa XI' ? '' : ' (' + esc(v.khoa) + ')') : ''}</button>`).join('')}
+      <div class="row"><button type="button" class="ghost" id="lplay">▶ Máy đọc bài</button><button type="button" class="ghost" id="lagain" hidden>⏮ Từ đầu</button>
       <label class="muted">Tốc độ <select id="lrate">${[0.8, 1, 1.2, 1.4].map(r => `<option value="${r}" ${r === store.get('lrate', 1) ? 'selected' : ''}>${String(r).replace('.', ',')}×</option>`).join('')}</select></label></div>
       ${Speech.available() ? '' : '<div class="note">Trình duyệt này không đọc thành tiếng được.</div>'}</div>`;
     const table = t => `<div class="scroll"><table class="ltab"><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr>${t.rows.map(r => `<tr id="${say(r.map(plainVi).join(', ') + '.')}">${r.map(c => `<td>${mk(c)}</td>`).join('')}</tr>`).join('')}</table></div>`;
@@ -99,12 +100,21 @@ const Lecture = (() => {
     const quiz = `<div class="card"><h3>Thử xem đã hiểu chưa</h3>${g.quiz.map((q, n) => `<div class="lq" data-q="${n}"><p><b>${n + 1}.</b> ${mk(q.q)}</p><div class="opts">${q.options.map((o, m) => `<button type="button" class="opt" data-o="${m}">${mk(o).replace(/ data-say="[^"]*"/g, '')}</button>`).join('')}</div><div class="lwhy" role="status"></div></div>`).join('')}</div>`;
     const links = [...g.decl.map(d => [`#/grammar/decl/${d}`, '📐 Bảng: ' + G.declensions[d].title]), ...g.conj.map(c => [`#/grammar/conj/${c}`, '📐 Bảng: ' + G.conjugation[c].title]),
       ...g.decl.map(d => [`#/practice/decl-${d}`, '✍️ Luyện điền biến cách']), ...g.conj.map(c => [`#/practice/conj-${c}`, '✍️ Luyện chia động từ'])];
-    const src = g.video.length ? `<div class="card"><h3>🎬 Nghe Ni Sư giảng</h3>${g.video.map(v => `<p><a href="https://www.youtube.com/watch?v=${v.id}${v.t ? '&t=' + v.t + 's' : ''}" target="_blank" rel="noopener">${esc(v.title)} ↗</a> <span class="tag">${esc(v.khoa)}</span></p>`).join('')}<div class="muted">Mở trên YouTube, cần mạng.</div></div>` : '';
+    const src = g.video.length ? `<div class="card"><h3>🎬 Xem cả buổi giảng trên YouTube</h3>${g.video.map(v => `<p><a href="https://www.youtube.com/watch?v=${v.id}${v.t ? '&t=' + v.t + 's' : ''}" target="_blank" rel="noopener">${esc(v.title)} ↗</a> <span class="tag">${esc(v.khoa)}</span></p>`).join('')}<div class="muted">Mở trên YouTube, cần mạng.</div></div>` : '';
     const nx = all()[i + 1];
-    view.innerHTML = head + steps + quiz + (links.length ? `<div class="card"><h3>Học tiếp</h3><div class="row">${links.map(([h, t]) => `<a class="btn ghost" href="${h}">${esc(t)}</a>`).join('')}</div></div>` : '') + src
+    view.innerHTML = head + '<div id="lvid" hidden></div>' + steps + quiz + (links.length ? `<div class="card"><h3>Học tiếp</h3><div class="row">${links.map(([h, t]) => `<a class="btn ghost" href="${h}">${esc(t)}</a>`).join('')}</div></div>` : '') + src
       + (nx ? `<a class="card" href="#/learn/${nx.id}"><span class="muted">Bài giảng tiếp theo</span><br><b>${esc(nx.title)} ›</b></a>` : '') + `<div class="muted">${esc(L.source)}</div>`;
-    $('#lplay').onclick = () => P.on ? pause() : play();
-    $('#lagain').onclick = () => { P.i = 0; play(); };
+    // giọng thật của Ni Sư: phát video YouTube ngay trong bài, từ đúng phút giảng phần này
+    const closeVid = () => { const d = $('#lvid'); d.hidden = true; d.innerHTML = ''; };
+    view.querySelectorAll('.lteach').forEach(b => b.onclick = () => {
+      if (!navigator.onLine) return toast('Nghe Ni Sư giảng cần có mạng. Khi không có mạng, bạn dùng nút Máy đọc bài.');
+      if (P.on) pause();
+      const v = g.video[b.dataset.v], d = $('#lvid');
+      d.innerHTML = `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}?start=${v.t}&autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Ni Sư giảng: ${esc(v.title)}"></iframe></div><button type="button" class="ghost" id="lvx">✕ Đóng video</button>`;
+      d.hidden = false; $('#lvx').onclick = closeVid; d.scrollIntoView({ block: 'nearest' });
+    });
+    $('#lplay').onclick = () => { if (P.on) return pause(); closeVid(); play(); };
+    $('#lagain').onclick = () => { closeVid(); P.i = 0; play(); };
     $('#lrate').onchange = e => { store.set('lrate', +e.target.value); if (P.on) play(); };
     let left = g.quiz.length;
     view.querySelectorAll('.lq').forEach(el => { const q = g.quiz[el.dataset.q];

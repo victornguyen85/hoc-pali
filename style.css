@@ -161,3 +161,8 @@ small.pa{font-size:.75rem}
 .lck{color:var(--ok);font-weight:700;width:1.2em;flex:none}
 .lq{margin:0 0 18px}
 .lwhy{margin-top:6px}
+.lteach{display:block;width:100%;margin:0 0 10px;text-align:left}
+/* video thu nhỏ, dính ở đầu trang để vừa nghe Ni Sư vừa đọc bài */
+#lvid{position:sticky;top:56px;z-index:4;background:var(--bg);padding:0 0 8px;margin:0 0 12px}
+#lvid .video{max-width:340px;padding-top:min(56.25%,191px);margin:0 auto 6px}
+#lvid button{display:block;margin:0 auto;padding:3px 14px;font-size:.85rem}
