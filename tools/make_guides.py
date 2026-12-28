@@ -260,7 +260,7 @@ guide("nu-aa", "hk3", "Nữ tánh vĩ ngữ “ā”: một đuôi dùng cho nă
       [("*Sālāyaṃ* nghĩa là:", ["của giảng đường", "ở trong giảng đường", "từ giảng đường"], 1, "Đuôi *-āyaṃ* chỉ có ở cách 7."),
        ("“Hỡi cô gái!”, từ *kaññā*, là:", ["kaññe", "kaññaṃ", "kaññāya"], 0, "Hô cách số ít của nữ tánh “ā” là *-e*."),
        ("*Bhariyānaṃ* là cách nào?", ["Cách 1 hoặc 2 số nhiều", "Cách 4 hoặc 6 số nhiều", "Cách 7 số nhiều"], 1, "Đuôi *-ānaṃ*: cho, của những người vợ.")],
-      video=[("yQ2DMEtn4ao", "1:28", "Danh từ nữ tánh vĩ ngữ “ā”", K11)], decl=["nu_aa"], lessons=["hk3:6"])
+      video=[("yQ2DMEtn4ao", "1:28", "Danh từ nữ tánh vĩ ngữ “ā”", K11)], decl=["nu_aa"], lessons=["hk3:6", "hk3:7"])
 
 # ==================== ĐỘNG TỪ ====================
 guide("dong-tu", "hk1", "Động từ Pāli được ghép từ những phần nào?",
@@ -527,6 +527,11 @@ PARTS = [
     ("hk3:6", "lt", "yQ2DMEtn4ao", "1:28", "Nữ tánh vĩ ngữ “ā”"),
     ("hk3:6", "bt", "yQ2DMEtn4ao", "58:35", "Nữ tánh “ā”: trắc nghiệm nhận dạng cách"),
     ("hk3:6", "bt", "yQ2DMEtn4ao", "1:08:55", "Nữ tánh “ā”: trắc nghiệm nghĩa của từ"),
+    ("hk3:7", "lt", "iWAyDT_JDxQ", "0:32", "Ôn vĩ ngữ “ā” và đọc từ vựng"),
+    ("hk3:6,hk3:7", "bt", "iWAyDT_JDxQ", "6:38", "Nữ tánh “ā”: điền vào chỗ trống"),
+    ("hk3:6,hk3:7", "bt", "iWAyDT_JDxQ", "49:35", "Nữ tánh “ā”: phần điền chỗ trống đã chỉnh lại"),
+    ("hk3:6,hk3:7", "bt", "iWAyDT_JDxQ", "21:29", "Nữ tánh “ā”: dịch Pāli sang Việt"),
+    ("hk3:6,hk3:7", "bt", "iWAyDT_JDxQ", "53:20", "Nữ tánh “ā”: dịch Việt sang Pāli"),
 ]
 parts = [dict(lessons=a.split(","), kind=k, id=v, t=T(t), title=n) for a, k, v, t, n in PARTS]
 

@@ -315,6 +315,15 @@ Q6 = {
 ex6 = [dict(type="mcq", q=q, options=o, answer="abcd".index(a), answerSource="tài liệu" if part == "C" else "Claude giải theo bài giảng – cần duyệt")
        for part, qs in Q6.items() for q, o, a in qs]
 
+# ---------------- Bài 7: Bài tập nữ tánh ‘ā’ (video 28/12/2026) ----------------
+# Chưa có PDF. Trên lớp Ni Sư nói sẽ gửi lại phần A đã chỉnh, nên chờ tài liệu rồi mới thêm câu hỏi.
+lessons.append(dict(id=7, title="Bài tập danh từ nữ tánh vĩ ngữ “ā”", kind="exercise", decl="nu_aa", tables=[],
+    summary=["Bài tập có ba phần: điền vào chỗ trống, dịch Pāli sang Việt, dịch Việt sang Pāli. Ni Sư chữa đủ cả ba phần trong video bên dưới.",
+             "Điền vào chỗ trống: dịch phần đã có trước, xem câu còn thiếu gì (chủ từ, túc từ hay phương tiện) để biết cần cách nào, rồi so số ít, số nhiều với động từ.",
+             "Dịch Việt sang Pāli theo ba bước: ngắt câu thành từng từ, tìm từ Pāli rồi biến cách hoặc chia động từ, sau đó ghép lại thành câu.",
+             "Từ nối “ca” (và): đặt sau mỗi danh từ (kaññā ca dārikā ca), hoặc chỉ đặt một lần sau danh từ cuối (kaññā dārikā ca). Hai chủ từ thì động từ ở số nhiều.",
+             "Phần câu hỏi để tự làm trong app sẽ được thêm khi có tài liệu của bài này."]))
+
 # Dạng trung tánh và dạng nối âm có trong câu mẫu (chưa học bảng trung tánh) – để chạm vào từ là tra được
 N, S, P = "danh từ", "trung tánh, đối cách số ít", "trung tánh, chủ / đối cách số nhiều"
 extra = [["bhattaṃ", "bhatta", "cơm", N, S, 4], ["pāpaṃ", "pāpa", "điều ác", N, S, 4], ["yānaṃ", "yāna", "xe, phương tiện", N, S, 5],
@@ -330,9 +339,10 @@ VIDEOS = [
     dict(no='4', title='Khả năng cách', youtube='DD8OxmF5xNQ', lessons=[4]),
     dict(no='5', title='Điều kiện cách', youtube='uWL2lXuq2xw', lessons=[5]),
     dict(no='6', title="Danh từ nữ tánh vĩ ngữ 'ā'", youtube='yQ2DMEtn4ao', lessons=[6]),
+    dict(no='7', title="Bài tập danh từ nữ tánh vĩ ngữ 'ā'", youtube='iWAyDT_JDxQ', lessons=[7]),
 ]
 out = dict(meta=dict(id="hk3", course="Cổ ngữ Pāli – Học kỳ 3", author="NS. Hiếu Liên",
-                     source="Bài 1–6 HK3 (06/12 – 23/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
+                     source="Bài 1–7 HK3 (06/12 – 28/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
                      status="đang cập nhật – các bài tiếp theo sẽ được bổ sung"),
            lessons=lessons, videos=VIDEOS, vocab=vocab, declensions=declensions, conjugation=conjugation, pronounForms=[], extraForms=extra,
            texts=[], sentences=sentences, exercises={"1": ex1, "2": ex2, "3": ex3, "4": ex4, "5": ex5, "6": ex6})

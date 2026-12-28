@@ -3,7 +3,7 @@
   "id": "hk3",
   "course": "Cổ ngữ Pāli – Học kỳ 3",
   "author": "NS. Hiếu Liên",
-  "source": "Bài 1–6 HK3 (06/12 – 23/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
+  "source": "Bài 1–7 HK3 (06/12 – 28/12/2026), Khoa PHTX, HVPGVN tại TP.HCM",
   "status": "đang cập nhật – các bài tiếp theo sẽ được bổ sung"
  },
  "lessons": [
@@ -248,6 +248,20 @@
     "Số ít: cách 3, 4, 5, 6, 7 cùng dạng -āya; riêng cách 7 có thêm -āyaṃ, cách 8 là -e.",
     "Số nhiều: cách 1, 2, 8 cùng dạng -ā, -āyo; cách 3 và 5 là -āhi, -ābhi; cách 4 và 6 là -ānaṃ."
    ]
+  },
+  {
+   "id": 7,
+   "title": "Bài tập danh từ nữ tánh vĩ ngữ “ā”",
+   "kind": "exercise",
+   "decl": "nu_aa",
+   "tables": [],
+   "summary": [
+    "Bài tập có ba phần: điền vào chỗ trống, dịch Pāli sang Việt, dịch Việt sang Pāli. Ni Sư chữa đủ cả ba phần trong video bên dưới.",
+    "Điền vào chỗ trống: dịch phần đã có trước, xem câu còn thiếu gì (chủ từ, túc từ hay phương tiện) để biết cần cách nào, rồi so số ít, số nhiều với động từ.",
+    "Dịch Việt sang Pāli theo ba bước: ngắt câu thành từng từ, tìm từ Pāli rồi biến cách hoặc chia động từ, sau đó ghép lại thành câu.",
+    "Từ nối “ca” (và): đặt sau mỗi danh từ (kaññā ca dārikā ca), hoặc chỉ đặt một lần sau danh từ cuối (kaññā dārikā ca). Hai chủ từ thì động từ ở số nhiều.",
+    "Phần câu hỏi để tự làm trong app sẽ được thêm khi có tài liệu của bài này."
+   ]
   }
  ],
  "videos": [
@@ -297,6 +311,14 @@
    "youtube": "yQ2DMEtn4ao",
    "lessons": [
     6
+   ]
+  },
+  {
+   "no": "7",
+   "title": "Bài tập danh từ nữ tánh vĩ ngữ 'ā'",
+   "youtube": "iWAyDT_JDxQ",
+   "lessons": [
+    7
    ]
   }
  ],
