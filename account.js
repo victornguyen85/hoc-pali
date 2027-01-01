@@ -67,8 +67,9 @@ const Account = (() => {
     if (isObj(a) && isObj(b)) return { ...b, ...a }; // done, wrong…: hợp hai bên
     return a;
   }
-  async function load() {
-    if (fb) return fb;
+  let loading = null;
+  const load = () => loading || (loading = load0().catch(e => { loading = null; throw e; })); // gọi nhiều nơi vẫn chỉ tải một lần
+  async function load0() {
     const [app, auth, fs] = await Promise.all(['firebase-app.js', 'firebase-auth.js', 'firebase-firestore.js'].map(f => import(SDK + f)));
     const a = app.initializeApp(cfg);
     fb = { app, auth, fs, A: auth.getAuth(a), DB: fs.getFirestore(a) };
