@@ -40,7 +40,7 @@ pakkhī ; Pakkhino ; c1 sn ; Pakkhino rukkhesu vasanti. ; Những con chim sốn
 dīghajīvī ; Dīghajīvī ; c1 si ; Dīghajīvī sukhaṃ labhissati loke. ; = ; **Ai** sẽ được an lạc? Người sống lâu. Ghép từ *dīgha* (dài) + *jīvī* (người sống): người có đời sống dài.
 sukhī ; sukhino ; c1 sn ; Gaṇino sukhino bhavissanti. ; = ; Với *bhavissanti* (sẽ trở thành), từ đứng sau không phải túc từ mà cùng cách 1 với chủ từ *gaṇino*. *Sukha* (an lạc) + *-ī*: người có an lạc.
 balī ; balino ; c1 sn ; Amhākaṃ mantino balino abhaviṃsu. ; = ; Tả *mantino* (các vị bộ trưởng) nên cùng cách 1, số nhiều. *Bala* (sức mạnh) + *-ī*: người có sức mạnh.
-mahī ; Mahī ; c1 si ; Mahī Buddhaṃ vandati. ; Người có vòng hoa đảnh lễ đức Phật. ; **Ai** đảnh lễ? Người có vòng hoa, chủ từ số ít nên giữ *-ī*. Lưu ý: từ điển Pāli thường ghi nghĩa này là *mālī* (từ *mālā*, vòng hoa), nên có thể tài liệu in nhầm.
+mahī ; Mahī ; c1 si ; Mahī Buddhaṃ vandati. ; Người có vòng hoa đảnh lễ đức Phật. ; **Ai** đảnh lễ? Người có vòng hoa, chủ từ số ít nên giữ *-ī*. Đáp án ôn tập HK2 ghi cả hai dạng *Mahī / Mālī*. Dạng *mālī* dễ nhớ hơn: *mālā* (vòng hoa, Bài 6 HK3) + *-ī* (có).
 gaṇī ; Gaṇī ; c1 si ; Gaṇī bhikkhū āmantesi sabbe. ; = ; **Ai** gọi các vị tỳ-kheo? Vị có đồ chúng. *Gaṇa* (nhóm, chúng) + *-ī* (có). Câu này hợp nghĩa: người có chúng thì gọi chúng lại.
 kuṭṭhī ; kuṭṭhino ; c4 si ; Mayaṃ kuṭṭhino āhāraṃ dadāma. ; Chúng tôi cho người bệnh cùi thức ăn. ; Cho **ai**? Cho người bệnh cùi, nên là [c4]. Dạng *-ino* còn có thể là số nhiều; ở đây có *dadāma* (cho) nên hiểu là người nhận.
 chattī ; Chattī ; c1 si ; Chattī bhūpālena saha gacchati. ; Người cầm lọng đi cùng với nhà vua. ; **Ai** đi cùng vua? Người cầm lọng. *Chatta* (cái lọng) + *-ī* (có). Hình ảnh để nhớ: người che lọng đi bên vua.

@@ -235,7 +235,7 @@ function vocab(filter) {
     <div class="grade-row"><button class="grade" id="no">✗ Chưa nhớ</button><button class="grade" id="yes">✓ Đã nhớ</button></div>
     <p class="muted" style="text-align:center;margin:4px 0 0">Tự đánh giá: chọn một trong hai để sang từ tiếp theo</p>
     <div class="card exbox" id="exbox" hidden></div>
-    <div id="micbox"></div><p class="muted" style="text-align:center">Chạm vào thẻ để lật và xem câu ví dụ · <button class="ghost" id="say">🔊 Nghe</button> <button class="ghost" id="mic">🎤 Tự đọc</button> <label><input type="checkbox" id="auto" ${store.get('autoSay', false) ? 'checked' : ''}> tự đọc</label></p>`;
+    <div id="micbox"></div><p class="muted" style="text-align:center">Chạm vào thẻ để lật và xem giải thích · <button class="ghost" id="say">🔊 Nghe</button> <button class="ghost" id="mic">🎤 Tự đọc</button> <label><input type="checkbox" id="auto" ${store.get('autoSay', false) ? 'checked' : ''}> tự đọc</label></p>`;
   $('#say').onclick = () => deck.length && Speech.say(deck[i % deck.length].pali);
   $('#mic').onclick = () => { const m = $('#micbox'); if (m.firstChild) return m.innerHTML = ''; const w = deck[i % deck.length]; m.append(micPanel(w.pali, sc => saveBest(w.pali, sc))); };
   $('#auto').onchange = e => store.set('autoSay', e.target.checked);
@@ -248,12 +248,16 @@ function vocab(filter) {
     const w = deck[i % deck.length];
     if (store.get('autoSay', false) && !reverse) Speech.say(w.pali);
     const front = `<div class="big pali">${esc(w.pali)}</div>${pa(w.pali)}<div class="muted">${esc(w.pos)}</div><div>${wordTag(w)}</div>`;
-    const back = `${Pics.tag(w.pali, 'fpic')}<div class="big" style="font-size:1.4rem">${esc(w.vi)}</div><div class="muted pali">${esc(w.pali)} · ${esc(w.pos)} · ${esc(lessonLabel(String(w.lesson)))}</div>`;
-    setTimeout(() => { $('.front', card).innerHTML = reverse ? back.replace(/<div class="muted pali">.*<\/div>/, `<div class="muted">${esc(w.pos)}</div>`) : front; $('.back', card).innerHTML = reverse ? front + `<div class="muted">${esc(w.vi)}</div>` : back; }, 150);
+    const back = `${Pics.tag(w.pali, 'fpic')}<div class="big" style="font-size:1.4rem">${esc(w.vi)}</div>`, src = `<div class="muted pali">${esc(w.pali)} · ${esc(w.pos)} · ${esc(lessonLabel(String(w.lesson)))}</div>`;
+    // Câu ví dụ ngay dưới từ: mặt trước chỉ có câu cùng ngôn ngữ với từ đang hỏi, để không lộ nghĩa
+    const fill = () => { if (deck[i % deck.length] !== w || !card.isConnected) return;
+      $('.front', card).innerHTML = reverse ? back + `<div class="muted">${esc(w.pos)}</div>` + Examples.brief(w, 'vi') : front + Examples.brief(w, 'pali');
+      $('.back', card).innerHTML = reverse ? front + `<div class="muted">${esc(w.vi)}</div>` + Examples.brief(w, 'both') : back + src + Examples.brief(w, 'both'); };
+    setTimeout(() => { fill(); if (!Examples.ready()) Examples.load().then(fill).catch(() => {}); }, 150);
   };
-  // câu ví dụ chỉ hiện sau khi lật thẻ, để không lộ nghĩa
-  card.onclick = () => {
-    if (!deck.length) return;
+  // phần giải thích chi tiết chỉ hiện sau khi lật thẻ, để không lộ nghĩa
+  card.onclick = e => {
+    if (!deck.length || e.target.closest('.speak')) return;
     const w = deck[i % deck.length], open = card.classList.toggle('flip'), box = $('#exbox');
     box.hidden = true;
     if (open) Examples.load().then(() => { if (deck[i % deck.length] !== w || !card.classList.contains('flip')) return;

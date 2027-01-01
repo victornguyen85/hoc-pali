@@ -25,9 +25,14 @@ const Examples = (() => {
   const detail = (w, x) => `<div class="exg">${x.g.map(([p, v]) => `<span${p === x.f ? ' class="on"' : ''}><b class="pali">${esc(p)}</b> ${esc(v)}</span>`).join('')}</div>
     <div class="exy">${x.t ? `<div><b class="pali">${esc(x.f)}</b> <span class="ab">${esc(x.t)}</span> <span class="muted">${esc(tagName(x.t))}${norm(x.f) !== norm(w.pali) ? `, từ gốc <span class="pali">${esc(w.pali)}</span>` : ''}</span></div>` : ''}<p>${Lecture.mk(x.y)}</p></div>
     <div class="exsrc">${esc(SRC[x.k](x.at || ''))}</div>`;
+  /* Câu ngắn ngay dưới từ trên thẻ; part: 'pali' | 'vi' | 'both' */
+  function brief(w, part) {
+    const x = X && X[w.pali]; if (!x) return '';
+    return `<div class="exb">${part !== 'vi' ? `<div class="pali">${sp(x.s)}${sentence(x).replace(/ data-say="[^"]*"/g, '')}</div>` : ''}${part !== 'pali' ? `<div class="exbv">${esc(x.vi)}</div>` : ''}</div>`;
+  }
   /* Khung dưới thẻ từ vựng */
   function panel(w) { const x = X && X[w.pali]; return x ? `<h3>Câu ví dụ</h3>${line(x)}${detail(w, x)}` : ''; }
   /* Dòng dưới mỗi từ trong bảng từ vựng của bài */
   function row(w) { const x = X && X[w.pali]; return x ? `${line(x)}<details><summary>Cách dùng từ này</summary>${detail(w, x)}</details>` : ''; }
-  return { load, panel, row };
+  return { load, ready: () => !!X, brief, panel, row };
 })();
