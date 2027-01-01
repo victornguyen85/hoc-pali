@@ -10,6 +10,44 @@ const Account = (() => {
   const PREF_KEYS = ['speech', 'player', 'showPA', 'sem', 'hideVi', 'autoSay', 'vocabReverse', 'vocabFilter', 'speakSrc', 'printOpt', 'lrate'];
   let fb = null, user = null, lastSent = '', status = '', timer = null;
   const listeners = new Set();
+  let note = null; // thông báo trên trang đăng nhập: { t, ok }
+
+  /* Đăng nhập Google bằng cách chuyển cả trang sang Google rồi quay về app (OpenID Connect, id_token).
+     Cần cho iPhone: app mở từ màn hình chính không mở được cửa sổ đăng nhập của Firebase và cũng không báo lỗi;
+     signInWithRedirect của Firebase thì hỏng vì authDomain khác tên miền của app. */
+  const GS = window.GOOGLE_SIGNIN || {};
+  const canRedirect = !!(GS.ready && GS.clientId && GS.redirectUri && (location.origin + location.pathname).replace(/index\.html$/, '') === GS.redirectUri);
+  const iOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  const OKEY = 'palioauth'; // không dùng tiền tố "pali." để khỏi bị đồng bộ lên máy chủ
+  // Google trả kết quả trong phần # của địa chỉ: lấy ra rồi xóa ngay khỏi thanh địa chỉ
+  const back = (() => {
+    if (!/^#(.*&)?(id_token|error)=/.test(location.hash)) return null;
+    const q = new URLSearchParams(location.hash.slice(1));
+    history.replaceState(null, '', location.pathname + location.search + '#/account');
+    return q;
+  })();
+  const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+  const rnd = () => hex(crypto.getRandomValues(new Uint8Array(24)));
+  const sha = async t => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)));
+  const fail = t => Object.assign(new Error(t), { vi: true });
+  async function googleRedirect() {
+    const state = rnd(), raw = rnd();
+    localStorage.setItem(OKEY, JSON.stringify({ state, raw, at: Date.now() }));
+    location.assign('https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchParams({
+      client_id: GS.clientId, redirect_uri: GS.redirectUri, response_type: 'id_token', scope: 'openid email profile',
+      state, nonce: await sha(raw), prompt: 'select_account', hl: 'vi' }));
+  }
+  async function finishRedirect(q) {
+    const saved = parse(localStorage.getItem(OKEY)); localStorage.removeItem(OKEY);
+    if (q.get('error')) throw fail(q.get('error') === 'access_denied' ? 'Bạn đã hủy đăng nhập Google.' : 'Google báo lỗi: ' + q.get('error'));
+    if (!saved || saved.state !== q.get('state') || Date.now() - saved.at > 36e5) throw fail('Phiên đăng nhập không khớp hoặc đã quá hạn. Hãy bấm đăng nhập lại.');
+    const idToken = q.get('id_token');
+    const claims = parse(atob((idToken.split('.')[1] || '').replace(/-/g, '+').replace(/_/g, '/')));
+    if (!claims || claims.nonce !== await sha(saved.raw)) throw fail('Phiên đăng nhập không hợp lệ. Hãy bấm đăng nhập lại.');
+    await load();
+    return fb.auth.signInWithCredential(fb.A, new fb.auth.OAuthProvider('google.com').credential({ idToken, rawNonce: saved.raw }));
+  }
+  const parse = s => { try { return JSON.parse(s); } catch { return null; } };
   const emit = () => listeners.forEach(f => { try { f(); } catch { } });
 
   function snapshot() {
@@ -17,7 +55,6 @@ const Account = (() => {
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith('pali.')) o[k.slice(5)] = localStorage.getItem(k); }
     return o;
   }
-  const parse = s => { try { return JSON.parse(s); } catch { return null; } };
   const isObj = x => x && typeof x === 'object' && !Array.isArray(x);
   function mergeKey(k, a, b) { // a: trên máy, b: trên máy chủ (đã parse)
     if (a == null) return b; if (b == null) return a;
@@ -64,25 +101,32 @@ const Account = (() => {
   }
   async function init() {
     if (!enabled) return;
+    if (back) {
+      note = { t: 'Đang hoàn tất đăng nhập Google…', ok: true };
+      finishRedirect(back).then(() => { note = null; }, e => { note = { t: msg(e) }; }).then(emit);
+    }
     try {
       await load();
-      fb.auth.getRedirectResult(fb.A).catch(() => { });
       fb.auth.onAuthStateChanged(fb.A, u => { if (u) onLogin(u); else { user = null; clearInterval(timer); status = ''; emit(); } });
       document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && safePush());
     } catch (e) { status = 'Không tải được chức năng tài khoản (cần mạng).'; emit(); }
   }
   const VI = {
     'auth/invalid-email': 'Email không hợp lệ.', 'auth/missing-password': 'Hãy nhập mật khẩu.', 'auth/weak-password': 'Mật khẩu cần ít nhất 6 ký tự.',
-    'auth/email-already-in-use': 'Email này đã đăng ký. Hãy bấm “Đăng nhập”.', 'auth/invalid-credential': 'Email hoặc mật khẩu chưa đúng.',
+    'auth/email-already-in-use': 'Email này đã đăng ký. Hãy bấm “Đăng nhập”.', 'auth/invalid-credential': 'Email hoặc mật khẩu chưa đúng. Mật khẩu ở đây là của app, không phải mật khẩu Gmail. Nếu trước đây bạn đăng nhập bằng Google, hãy bấm nút Google.',
     'auth/wrong-password': 'Mật khẩu chưa đúng.', 'auth/user-not-found': 'Chưa có tài khoản với email này. Hãy bấm “Đăng ký”.',
     'auth/too-many-requests': 'Thử sai nhiều lần, hãy đợi ít phút.', 'auth/network-request-failed': 'Không có mạng.',
+    'auth/popup-blocked': 'Trình duyệt đã chặn cửa sổ đăng nhập. Hãy bấm lại lần nữa, hoặc dùng email bên dưới.',
     'auth/popup-closed-by-user': 'Đã đóng cửa sổ đăng nhập.', 'auth/unauthorized-domain': 'Tên miền này chưa được cho phép trong Firebase.',
   };
-  const msg = e => VI[e.code] || e.message || String(e);
+  const msg = e => VI[e.code] || (e.vi ? e.message : /import|module|fetch/i.test(e.message || '') ? 'Không tải được chức năng đăng nhập. Hãy kiểm tra mạng rồi thử lại.' : 'Không đăng nhập được (' + (e.code || e.message || e) + ').');
   async function google() {
-    await load(); const p = new fb.auth.GoogleAuthProvider();
-    try { await fb.auth.signInWithPopup(fb.A, p); }
-    catch (e) { if (e.code === 'auth/popup-blocked' || e.code === 'auth/operation-not-supported-in-this-environment') return fb.auth.signInWithRedirect(fb.A, p); throw e; }
+    if (typeof Voice !== 'undefined' && Voice.inApp) throw fail('Google không cho đăng nhập khi app mở bên trong Zalo/Facebook. Hãy bấm ⋯ rồi chọn mở bằng Safari hoặc Chrome.');
+    if (iOS && canRedirect) return googleRedirect();
+    if (iOS && navigator.standalone) throw fail('App mở từ màn hình chính iPhone chưa đăng nhập bằng Google được. Hãy dùng email bên dưới: lần đầu thì đặt một mật khẩu mới rồi bấm “Đăng ký”.');
+    if (!fb) await load(); // đã tải sẵn thì gọi ngay trong lúc chạm, để trình duyệt không chặn cửa sổ
+    try { await fb.auth.signInWithPopup(fb.A, new fb.auth.GoogleAuthProvider()); }
+    catch (e) { if (canRedirect && (e.code === 'auth/popup-blocked' || e.code === 'auth/operation-not-supported-in-this-environment')) return googleRedirect(); throw e; }
   }
   async function email(mode, em, pw, name) {
     await load();
@@ -125,16 +169,18 @@ const Account = (() => {
       view.innerHTML = `<div class="card"><h2>Đăng nhập / Đăng ký</h2>
         <p class="muted">Không bắt buộc. Đăng nhập để lưu tùy chọn giọng đọc, tốc độ và tiến độ học vào tài khoản, dùng tiếp trên điện thoại, máy tính bảng hay máy tính khác.</p>
         <button id="g" class="gbtn">Đăng nhập bằng Google</button>
+        <div id="err" role="status"></div>
         <div class="or">hoặc dùng email</div>
         <input type="text" id="nm" placeholder="Tên hiển thị (khi đăng ký)" autocomplete="name">
         <input type="email" id="em" placeholder="Email" autocomplete="email" autocapitalize="off">
         <input type="password" id="pw" placeholder="Mật khẩu (ít nhất 6 ký tự)" autocomplete="current-password">
         <div class="row" style="margin-top:8px"><button id="in">Đăng nhập</button><button class="ghost" id="up">Đăng ký</button><button class="ghost" id="fg">Quên mật khẩu</button></div>
-        <div id="err"></div></div>
+        </div>
         <p class="muted">Không đăng nhập vẫn học bình thường; tiến độ chỉ lưu trên máy này.</p>`;
-      const err = (t, ok) => $('#err').innerHTML = `<p class="${ok ? 'ok' : 'bad'}">${esc(t)}</p>`;
-      const run = f => async () => { try { await f(); } catch (e) { err(msg(e)); } };
-      $('#g').onclick = run(google);
+      const err = (t, ok) => { note = t ? { t, ok } : null; const b = $('#err'); if (!b) return; b.innerHTML = t ? `<p class="${ok ? 'ok' : 'bad'}">${esc(t)}</p>` : ''; if (t && !ok) b.scrollIntoView({ block: 'nearest' }); };
+      if (note) err(note.t, note.ok);
+      const run = (f, wait) => async () => { err(wait || '', true); try { await f(); if (note && note.t === wait) err(''); } catch (e) { err(msg(e)); } };
+      $('#g').onclick = run(google, 'Đang mở trang đăng nhập Google…');
       $('#in').onclick = run(() => email('in', $('#em').value.trim(), $('#pw').value));
       $('#up').onclick = run(() => email('up', $('#em').value.trim(), $('#pw').value, $('#nm').value.trim()));
       $('#fg').onclick = run(async () => { const e = $('#em').value.trim(); if (!e) return err('Nhập email trước.'); await reset(e); err('Đã gửi email đặt lại mật khẩu đến ' + e + '.', true); });

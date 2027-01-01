@@ -52,6 +52,8 @@ Khi `firebase-config.js` để `null`, app chạy như cũ (không có đăng nh
    ```
 4. **Project settings (⚙️) → Your apps → Web (</>)** → đặt tên, **Register app** → chép khối `firebaseConfig`
    và dán vào `firebase-config.js`: `window.FIREBASE_CONFIG = { apiKey: "...", authDomain: "...", projectId: "...", ... };`
-5. Tăng `VERSION` trong `sw.js` và `?v=` trong `index.html`, rồi đẩy lên GitHub.
+5. Đăng nhập Google trên iPhone: vào https://console.cloud.google.com/apis/credentials → **Web client (auto created by Google Service)**
+   → **Authorized redirect URIs** → thêm đúng địa chỉ app (có dấu `/` cuối) → **Save**, rồi đặt `ready: true` trong `window.GOOGLE_SIGNIN`.
+6. Tăng `VERSION` trong `sw.js` và `?v=` trong `index.html`, rồi đẩy lên GitHub.
 
 Dữ liệu lưu ở `users/{uid}`: toàn bộ khóa `pali.*` trong trình duyệt (giọng đọc, tốc độ, phiên âm, ôn tập, sổ câu sai, điểm thi, điểm đọc, chuỗi ngày học). Khi đăng nhập ở máy mới: tùy chọn lấy theo tài khoản, tiến độ được gộp hai bên.

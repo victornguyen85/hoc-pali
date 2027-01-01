@@ -10,3 +10,11 @@ window.FIREBASE_CONFIG = {
   messagingSenderId: "1015924226343",
   appId: "1:1015924226343:web:312ae21e98e372fbdb9102"
 };
+/* Đăng nhập Google trên iPhone (app mở từ màn hình chính): chuyển trang sang Google rồi quay lại redirectUri.
+   clientId là giá trị công khai. Chỉ đặt ready: true sau khi redirectUri đã có trong
+   Google Cloud Console → Credentials → Web client → Authorized redirect URIs (xem README). */
+window.GOOGLE_SIGNIN = {
+  clientId: "1015924226343-ol71bilu826pm9maoo71fk0392vgdeh4.apps.googleusercontent.com",
+  redirectUri: "https://victornguyen85.github.io/hoc-pali/",
+  ready: false
+};

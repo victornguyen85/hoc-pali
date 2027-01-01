@@ -23,7 +23,7 @@ a.card:active{transform:scale(.99)}
 button,.btn{font:inherit;border-radius:10px;border:1px solid var(--accent);background:var(--accent);color:#fff;padding:9px 16px;cursor:pointer;text-decoration:none;display:inline-block}
 button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
 button:disabled{opacity:.5}
-select,input[type=text]{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);width:100%}
+select,:is(input[type=text],input[type=email],input[type=password]){font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);width:100%}
 select{width:auto;max-width:100%}
 table{border-collapse:collapse;width:100%;font-size:.95rem}
 th,td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
