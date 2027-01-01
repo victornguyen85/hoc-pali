@@ -16,5 +16,5 @@ window.FIREBASE_CONFIG = {
 window.GOOGLE_SIGNIN = {
   clientId: "1015924226343-ol71bilu826pm9maoo71fk0392vgdeh4.apps.googleusercontent.com",
   redirectUri: "https://victornguyen85.github.io/hoc-pali/",
-  ready: false
+  ready: true
 };
