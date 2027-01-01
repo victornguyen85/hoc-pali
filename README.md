@@ -9,7 +9,7 @@
 - Ôn tập mỗi ngày (lặp lại ngắt quãng, chuỗi ngày học), Sổ câu sai, Thi thử cuối kỳ (30 câu/30 phút), Phân tích câu, Tiến độ học, In bảng từ vựng/biến cách ra PDF (`study.js`).
 - Chọn học kỳ ở đầu trang Bài học. HK1, HK2 đủ 16 bài; HK3 đang cập nhật theo tiến độ lớp.
 - **Bài học:** 16 bài, mỗi bài có tóm tắt, video bài giảng, từ vựng, bài tập.
-- **Từ vựng:** thẻ lật, ghi nhớ từ đã thuộc.
+- **Từ vựng:** thẻ lật, ghi nhớ từ đã thuộc; mỗi từ có một câu ví dụ kèm nghĩa từng chữ và cách dùng từ trong câu.
 - **Ngữ pháp:** bảng biến cách danh từ nam tánh “a”, “i”; chia động từ thì hiện tại, tương lai; tra cứu dạng từ.
 - **Luyện đọc:** câu niệm Phật, kệ hồi hướng, kệ Pháp Cú 1–2; chạm từng từ để xem nghĩa.
 - **Bài tập:** trắc nghiệm, điền từ, dịch hai chiều, chấm điểm tự động.
@@ -27,6 +27,7 @@ Mở app một lần khi có mạng, sau đó dùng được khi không có mạ
 - `data/semesters.json` – danh sách học kỳ.
 - `data/hk1.json`, `data/hk2.json`, `data/hk3.json` – nội dung từng học kỳ; sinh ra từ `tools/make_hkN.py` (vd. `python3 tools/make_hk3.py data/hk3.json`). Thêm bài HK3 mới: sửa `tools/make_hk3.py`, chạy lại, rồi tăng `VERSION` trong `sw.js`.
 - `pics.js`, `data/pics.json` – hình minh họa từ vựng và bài ghép hình; sinh từ `tools/make_pics.py` + `tools/pics_to_webp.js` (từ mới: thêm vào bảng `MAP` rồi chạy lại, xem đầu file). Hình: Microsoft Fluent Emoji (MIT) và hình tự vẽ.
+- `examples.js`, `data/examples.json` – câu ví dụ cho từng từ; soạn ở `tools/examples_hkN.txt`, rồi chạy `node tools/make_examples.js` (báo lỗi nếu từ mới chưa có câu, hoặc cách/ngôi không khớp bảng). Câu đề xuất có nhãn “cần duyệt”.
 - `sw.js` – lưu app để dùng ngoại tuyến. **Mỗi lần sửa nội dung, tăng `VERSION` trong `sw.js`.**
 
 Nội dung đang ở dạng bản nháp, chờ duyệt. Đáp án bài tập có nhãn “cần duyệt” do người soạn app làm.
