@@ -1,0 +1,157 @@
+# từ ; dạng trong câu ; cách/ngôi (~ = app không tự kiểm được) ; câu Pāli ; nghĩa (= lấy từ bài học) ; cách dùng
+namo ; Namo ; - ; Namo Tassa Bhagavato Arahato Sammā Sambuddhassa. ; = ; *Namo* mở đầu câu, nghĩa là “con kính lễ”. Kính lễ **ai** thì người ấy ở chỉ định cách [c4]: *Tassa Bhagavato*. Nhớ qua chữ quen “Nam mô”: đó chính là *namo*.
+tassa ; Tassa ; ~c4 si ; Namo Tassa Bhagavato Arahato Sammā Sambuddhassa. ; = ; *Tassa* nghĩa là “đến vị ấy”, chỉ rõ *Bhagavato* đứng sau: đến Đức Thế Tôn ấy. Đuôi *-assa* giống *Buddhassa* (đến Đức Phật).
+bhagavato ; Bhagavato ; c4 si ; Namo Tassa Bhagavato Arahato Sammā Sambuddhassa. ; = ; Trả lời câu hỏi “kính lễ **ai**?”: đến Đức Thế Tôn. Từ gốc là *bhagavantu*, khi làm chủ từ là *Bhagavā*.
+arahato ; Arahato ; ~c4 si ; Namo Tassa Bhagavato Arahato Sammā Sambuddhassa. ; = ; Một danh hiệu của Đức Thế Tôn, nên phải cùng cách với *Bhagavato*: cả hai đều có đuôi *-ato*. Nhớ qua chữ “A-la-hán” (*arahant*).
+sammā ; Sammā ; - ; Namo Tassa Bhagavato Arahato Sammā Sambuddhassa. ; = ; Đứng trước *Sambuddhassa* để bổ nghĩa: giác ngộ một cách **chân chánh**. *Sammā* không đổi hình. Cũng là chữ “Chánh” trong Bát Chánh Đạo: *sammā-diṭṭhi* là chánh kiến.
+sambuddhassa ; Sambuddhassa ; ~c4 si ; Namo Tassa Bhagavato Arahato Sammā Sambuddhassa. ; = ; Bên trong có chữ *buddha* (giác ngộ), thêm *sam-* là giác ngộ hoàn toàn. Đuôi *-assa* cho biết kính lễ **đến** Ngài.
+idaṃ ; Idaṃ ; ~c1 si ; Idaṃ no ñātīnaṃ hotu, sukhitā hontu ñātayo. ; = ; *Idaṃ* là “điều này, cái này”, làm chủ từ của *hotu*. Trong bài kệ, “điều này” là phước báu vừa tạo được.
+no ; no ; ~c6 sn ; Idaṃ no ñātīnaṃ hotu, sukhitā hontu ñātayo. ; = ; *No* là dạng ngắn của *amhākaṃ* (của chúng con), đi với *ñātīnaṃ*: đến quyến thuộc **của chúng con**. Dạng ngắn này không bao giờ đứng đầu câu.
+ñātīnaṃ ; ñātīnaṃ ; ~c4 sn ; Idaṃ no ñātīnaṃ hotu, sukhitā hontu ñātayo. ; = ; Hồi hướng **đến ai**? Đến những quyến thuộc. Đuôi *-īnaṃ* là [c4 | sn], giống *aggīnaṃ* trong bảng vĩ ngữ “i”.
+hotu ; hotu ; n3 si ml ; Idaṃ no ñātīnaṃ hotu, sukhitā hontu ñātayo. ; = ; *Hotu* là “mong cho được”, từ động từ *hoti* (là, có). Chủ từ *idaṃ* số ít nên dùng *hotu*. Đuôi *-tu* luôn gợi ý lời cầu mong hoặc mệnh lệnh.
+sukhitā ; sukhitā ; ~c1 sn ; Idaṃ no ñātīnaṃ hotu, sukhitā hontu ñātayo. ; = ; Tả *ñātayo* (những quyến thuộc) là người **được an vui**, nên cùng cách 1, số nhiều. Bên trong có *sukha* (an lạc).
+hontu ; hontu ; n3 sn ml ; Idaṃ no ñātīnaṃ hotu, sukhitā hontu ñātayo. ; = ; Cùng nghĩa với *hotu*, nhưng chủ từ *ñātayo* là **nhiều** người nên thành *hontu*. Cặp *-tu, -ntu* giống cặp *-ti, -nti* của thì hiện tại.
+ñātayo ; ñātayo ; ~c1 sn ; Idaṃ no ñātīnaṃ hotu, sukhitā hontu ñātayo. ; = ; Là chủ từ của *hontu*: **ai** được an vui? Những quyến thuộc. So với *ñātīnaṃ* ở đầu câu: cùng một từ *ñāti*, đổi đuôi thì đổi vai trò.
+buddhasāsanaṃ ; Buddhasāsanaṃ ; ~c1 si ; Buddhasāsanaṃ ciraṃ tiṭṭhatu. ; = ; Từ ghép: *buddha* (Đức Phật) + *sāsanaṃ* (giáo Pháp). Là chủ từ: **cái gì** được trường tồn? Giáo Pháp của Đức Phật.
+sāsanaṃ ; sāsanaṃ ; ~c1 si ; Buddhassa sāsanaṃ ciraṃ tiṭṭhatu. ; Nguyện cho giáo Pháp của Đức Phật tồn tại lâu dài. ; Câu này tách từ ghép *Buddhasāsanaṃ* thành hai từ: *Buddhassa* (của Đức Phật) và *sāsanaṃ* (giáo Pháp). Nghĩa không đổi, nhìn ra ngay từng phần.
+ciraṃ ; ciraṃ ; - ; Buddhasāsanaṃ ciraṃ tiṭṭhatu. ; = ; Bổ nghĩa cho *tiṭṭhatu*: tồn tại **bao lâu**? Lâu dài. Là trạng từ nên luôn viết *ciraṃ*.
+tiṭṭhatu ; tiṭṭhatu ; n3 si ml ; Buddhasāsanaṃ ciraṃ tiṭṭhatu. ; = ; Từ *tiṭṭhati* (đứng), đổi *-ti* thành *-tu* để nói lời nguyện: **mong cho** đứng vững, trụ lại. “Đứng lâu dài” tức là trường tồn.
+sādhu ; Sādhu ; - ; Sādhu – sādhu – sādhu. ; = ; Lời tán thán, nói ba lần khi vui theo việc thiện của người khác: “Lành thay!”. Đứng một mình thành câu, không cần động từ.
+manopubbaṅgamā ; Manopubbaṅgamā ; ~c1 sn ; Manopubbaṅgamā dhammā, manoseṭṭhā manomayā, ; = ; Ghép từ *mano* (ý) + *pubbaṅgama* (đi trước). Tả *dhammā*, nên cùng cách 1, số nhiều: các pháp có **ý đi trước**.
+dhammā ; dhammā ; c1 sn ; Manopubbaṅgamā dhammā, manoseṭṭhā manomayā, ; = ; Là chủ từ số nhiều của *dhamma*: **các** pháp. Ba từ *manopubbaṅgamā, manoseṭṭhā, manomayā* đều tả *dhammā*.
+manoseṭṭhā ; manoseṭṭhā ; ~c1 sn ; Manopubbaṅgamā dhammā, manoseṭṭhā manomayā, ; = ; Ghép từ *mano* (ý) + *seṭṭha* (cao nhất, đứng đầu): có **ý làm chủ**. Tả *dhammā* nên cùng đuôi *-ā*.
+manomayā ; manomayā ; ~c1 sn ; Manopubbaṅgamā dhammā, manoseṭṭhā manomayā, ; = ; Ghép từ *mano* (ý) + *maya* (làm bằng): **do ý tạo nên**. Ba từ trong câu đều mở đầu bằng *mano-*, học chung một lượt rất dễ nhớ.
+manasā ; Manasā ; ~c3 si ; Manasā ce paduṭṭhena, bhāsati vā karoti vā, ; = ; Nói hay làm **với cái gì**? Với ý. Từ gốc là *mano* (ý), sang sử dụng cách thành *manasā*.
+ce ; ce ; - ; Manasā ce paduṭṭhena, bhāsati vā karoti vā, ; = ; *Ce* là “nếu” nhưng **không đứng đầu câu**: luôn theo sau từ đầu tiên, ở đây là *manasā*. Muốn đặt “nếu” ở đầu câu thì dùng *sace* hoặc *yadi*.
+paduṭṭhena ; paduṭṭhena ; ~c3 si ; Manasā ce paduṭṭhena, bhāsati vā karoti vā, ; = ; Tả *manasā* nên cùng sử dụng cách: với ý **ô nhiễm**. Nhớ theo cặp đối nhau: *paduṭṭhena* ở kệ 1, *pasannena* (trong sạch) ở kệ 2.
+bhāsati ; bhāsati ; n3 si ht ; Manasā ce paduṭṭhena, bhāsati vā karoti vā, ; = ; Người ấy **nói** với ý ô nhiễm. Đuôi *-ti* đã cho biết “người ấy” nên câu không cần chủ từ. Nhớ theo cặp: *bhāsati* (nói) và *karoti* (làm).
+vā ; vā ; - ; Manasā ce paduṭṭhena, bhāsati vā karoti vā, ; = ; *Vā* đứng **sau** từ mà nó nối, và lặp lại sau mỗi từ: *bhāsati vā karoti vā* là “hoặc nói, hoặc làm”. Đừng lẫn với *va* (như) có a ngắn.
+karoti ; karoti ; n3 si ht ; Manasā ce pasannena, bhāsati vā karoti vā, ; = ; Người ấy **làm** với ý thanh tịnh. *Karoti* cùng căn √kar với chữ *kamma* (nghiệp, việc làm): làm thì thành nghiệp.
+tato ; Tato ; - ; Tato naṃ dukkhamanveti, cakkaṃ va vahato padaṃ. ; = ; Nối với câu trước: **từ điều đó**, tức là từ lời nói, việc làm với ý ô nhiễm. Đuôi *-to* mang nghĩa “từ, do”.
+naṃ ; naṃ ; ~c2 si ; Tato naṃ dukkhamanveti, cakkaṃ va vahato padaṃ. ; = ; Khổ đau đi theo **ai**? Theo người ấy. *Naṃ* là túc từ của *anveti*, cùng nghĩa với *taṃ*.
+dukkhaṃ ; dukkhaṃ ; ~c2 si ; Pāpakārī dukkhaṃ anubhavissati pacchā. ; = ; Gánh chịu **cái gì**? Sự đau khổ, nên là túc từ. Nhớ theo cặp đối nhau: *dukkha* (khổ) và *sukha* (vui).
+anveti ; dukkhamanveti ; ~n3 si ht ; Tato naṃ dukkhamanveti, cakkaṃ va vahato padaṃ. ; = ; *Anveti* nằm trong *dukkhamanveti* (*dukkhaṃ* + *anveti*): khổ đau **đi theo** người ấy. *Anu-* là theo sau, *eti* là đi.
+cakkaṃ ; cakkaṃ ; ~c1 si ; Tato naṃ dukkhamanveti, cakkaṃ va vahato padaṃ. ; = ; Là hình ảnh so sánh: khổ đi theo như **bánh xe** lăn theo chân con vật kéo. Cùng chữ trong *Dhammacakka* (bánh xe Pháp).
+va ; va ; - ; Tato naṃ dukkhamanveti, cakkaṃ va vahato padaṃ. ; = ; *Va* đứng **sau** vật được đem so sánh: *cakkaṃ va* là “như bánh xe”. Chữ a ngắn. Nếu a dài là *vā* (hay, hoặc).
+vahato ; vahato ; ~c6 si ; Tato naṃ dukkhamanveti, cakkaṃ va vahato padaṃ. ; = ; Bước chân **của con gì**? Của con vật đang kéo xe. Từ động từ *vahati* (mang, kéo), đuôi *-ato* ở đây là “của”.
+padaṃ ; padaṃ ; ~c2 si ; Tato naṃ dukkhamanveti, cakkaṃ va vahato padaṃ. ; = ; Bánh xe đi theo **cái gì**? Theo bước chân của con vật kéo, nên là túc từ. Gần với *pāda* (bàn chân).
+dukkhamanveti ; dukkhamanveti ; - ; Tato naṃ dukkhamanveti, cakkaṃ va vahato padaṃ. ; = ; Hai từ đọc nối liền: *dukkhaṃ* (khổ đau) + *anveti* (đi theo). Chữ *ṃ* đứng trước nguyên âm nên đổi thành *m*.
+sukhamanveti ; sukhamanveti ; - ; Tato naṃ sukhamanveti, chāyā va anapāyinī. ; = ; Hai từ đọc nối liền: *sukhaṃ* (an lạc) + *anveti* (đi theo). Chỉ khác kệ 1 một chữ: *dukkha* đổi thành *sukha*.
+pasannena ; pasannena ; ~c3 si ; Manasā ce pasannena, bhāsati vā karoti vā, ; = ; Tả *manasā* nên cùng sử dụng cách: với ý **trong sạch**. Ngược với *paduṭṭhena* (ô nhiễm) ở kệ 1.
+sukhaṃ ; sukhaṃ ; ~c2 si ; Kusalā dhammā sukhaṃ āharanti. ; = ; Các thiện pháp đem lại **cái gì**? Sự an lạc, nên là túc từ. Cả câu cũng là một ý dễ nhớ: thiện thì đem lại *sukha*.
+chāyā ; chāyā ; c1 si ; Tato naṃ sukhamanveti, chāyā va anapāyinī. ; = ; Là hình ảnh so sánh: an lạc đi theo như **cái bóng** không rời hình. *Chāyā* là nữ tánh, làm chủ từ giữ nguyên đuôi *-ā*.
+anapāyinī ; anapāyinī ; ~c1 si ; Tato naṃ sukhamanveti, chāyā va anapāyinī. ; = ; Tả *chāyā* (cái bóng) nên cũng là nữ tánh, cách 1. Chữ *an-* ở đầu là “không”: **không** rời đi.
+manussa ; Manusso ; c1 si ; Manusso loke vasati. ; = ; **Ai** sống trong thế gian? Con người, nên là chủ từ, đuôi *-o*. Câu này tả đúng nghĩa của từ: con người là kẻ sống ở đời.
+pāda ; pādehi ; c3 sn ; Mayaṃ pādehi gāmaṃ gacchāma. ; Chúng tôi đi đến làng bằng chân (đi bộ). ; Đi **bằng gì**? Bằng đôi chân, nên dùng sử dụng cách. Số nhiều *-ehi* vì có hai chân. So với *hatthehi*: bằng tay.
+kāya ; kāyaṃ ; c2 si ; Vyādhi kāyaṃ pīḷeti. ; Bệnh tật hành hạ thân. ; Bệnh hành hạ **cái gì**? Cái thân, nên là túc từ, đuôi *-aṃ*. *Kāya* hay đi chung với *citta*: thân và tâm.
+buddha ; Buddho ; c1 si ; Buddho dhammaṃ deseti. ; = ; **Ai** thuyết Pháp? Đức Phật, nên là chủ từ: bỏ *a*, thêm *-o*. Câu mẫu này có đủ chủ từ, túc từ, động từ.
+saṅgha ; Saṅghassa ; c4 si ; Vāṇijā Saṅghassa dadanti. ; = ; Cúng dường **đến ai**? Đến chư Tăng, nên dùng chỉ định cách *-assa*. Với động từ *dadāti* (cho), người nhận luôn ở [c4].
+ākāsa ; ākāse ; c7 si ; Sakuṇā ākāse uḍḍenti. ; Những con chim bay trên bầu trời. ; Bay **ở đâu**? Trên bầu trời, nên dùng định sở cách *-e*. Hình ảnh để nhớ: chim và bầu trời đi với nhau.
+canda ; candaṃ ; c2 si ; Kumāro ākāse candaṃ oloketi. ; Cậu bé ngắm mặt trăng trên bầu trời. ; Ngắm **cái gì**? Mặt trăng, nên là túc từ, đuôi *-aṃ*. Nhớ kèm từ đối: *suriya* (mặt trời).
+dhamma ; dhammaṃ ; c2 si ; Puriso dhammaṃ suṇāti. ; = ; Nghe **cái gì**? Nghe Pháp, nên là túc từ. *Dhammaṃ suṇāti* (nghe Pháp) và *dhammaṃ deseti* (thuyết Pháp) là hai cụm rất hay gặp.
+purisa ; Puriso ; c1 si ; Puriso vihāraṃ gacchati. ; = ; **Ai** đi đến tịnh xá? Người đàn ông, nên là chủ từ, đuôi *-o*. Nhiều người thì thành *purisā*.
+kassaka ; Kassako ; c1 si ; Kassako āhāraṃ bhuñjati. ; = ; **Ai** ăn? Người nông dân, nên là chủ từ. Dễ nhớ: người trồng ra vật thực (*āhāra*) cũng là người ăn vật thực.
+deva ; Devā ; c1 sn ; Devā Buddhassa sāvakesu pasīdanti. ; = ; **Ai** hoan hỷ? Các vị chư thiên. Số nhiều nên *-o* đổi thành *-ā*, và động từ có *-nti*.
+vānara ; Vānaro ; c1 si ; Vānaro rukkhaṃ āruhati. ; Con khỉ leo lên cây. ; **Con gì** leo cây? Con khỉ, nên là chủ từ. Khỉ và cây đi chung một hình, học luôn được *rukkha* (cây). *Kapi* cũng là con khỉ.
+dīpa ; dīpe ; c7 si ; Kassakā dīpe nisīdanti. ; = ; Ngồi **ở đâu**? Trên hòn đảo, nên dùng định sở cách *-e*. *Dīpa* có hai nghĩa: “hòn đảo” và “ngọn đèn”; nhìn cả câu sẽ biết là nghĩa nào.
+sīha ; Sīho ; c1 si ; Sīho migaṃ hanati. ; Sư tử giết con nai. ; **Con gì** giết con nai? Sư tử, nên là chủ từ *-o*. Con nai bị giết là túc từ *-aṃ*. Chỉ cần nhìn đuôi là biết con nào săn con nào.
+āhāra ; āhāraṃ ; c2 si ; Kavi atithino āhāraṃ dadāti. ; = ; Cho **cái gì**? Thức ăn, nên là túc từ [c2]. Cho **ai**? Người khách (*atithino*) [c4]. Câu này luyện phân biệt hai loại túc từ.
+assa ; assena ; c3 si ; Puriso assena gāmaṃ gacchati. ; Người đàn ông đi đến làng bằng ngựa. ; Đi **bằng gì**? Bằng ngựa, nên dùng sử dụng cách *-ena*. Phương tiện đi lại luôn ở [c3]: *rathena* (bằng xe) cũng vậy.
+goṇa ; goṇaṃ ; c2 si ; Kassako goṇaṃ kiṇāti. ; Người nông dân mua con bò. ; Mua **con gì**? Con bò, nên là túc từ *-aṃ*. Nông dân cần bò để cày, nhớ chung *kassaka* và *goṇa*.
+nara ; Nara ; c8 si ; Nara, ehi! ; = ; Dùng để **gọi** người nghe, nên là hô cách: giữ nguyên từ gốc *nara*, không thêm đuôi. *Ehi* là “hãy đến đây”.
+hattha ; hatthehi ; c3 sn ; Kumāro hatthehi pattaṃ āharati. ; = ; Cầm bình bát **bằng gì**? Bằng hai tay, nên dùng sử dụng cách số nhiều *-ehi*. Từ này còn sinh ra *hatthī* (con voi, con vật có “tay” là cái vòi).
+rukkha ; rukkhaṃ ; c2 si ; Puriso rukkhaṃ chindati. ; = ; Chặt **cái gì**? Chặt cây, nên là túc từ *-aṃ*. Đảo thành *Rukkhaṃ puriso chindati* thì nghĩa vẫn vậy, vì đuôi không đổi.
+pāsāṇa ; pāsāṇe ; c7 si ; Muni pāsāṇe nisīdati. ; Vị tu sĩ ngồi trên hòn đá. ; Ngồi **ở đâu**? Trên hòn đá, nên dùng định sở cách *-e*. Hãy hình dung vị tu sĩ ngồi thiền trên tảng đá.
+gāma ; gāmaṃ ; c2 si ; Buddho gāmaṃ gacchati. ; = ; Đi **đến đâu**? Đến làng. Nơi đi đến dùng đối cách *-aṃ*, không cần thêm từ nào cho chữ “đến”.
+āloka ; ālokena ; c3 si ; Manussā ālokena maggaṃ passanti. ; Nhờ ánh sáng, con người thấy con đường. ; Thấy đường **nhờ gì**? Nhờ ánh sáng, nên dùng sử dụng cách *-ena*.
+loka ; loke ; c7 si ; Vyādhayo loke manusse pīḷenti. ; = ; Hành hạ **ở đâu**? Ở thế gian, nên dùng định sở cách *-e*. Cụm *loke* (ở đời) gặp rất nhiều trong kinh.
+suriya ; suriyaṃ ; c2 si ; Ahaṃ udadhimhi suriyaṃ passāmi. ; = ; Thấy **cái gì**? Mặt trời, nên là túc từ *-aṃ*. Hãy hình dung mặt trời trên biển. *Ravi* cũng là mặt trời.
+magga ; magge ; c7 si ; Tvaṃ magge samaṇaṃ passasi. ; = ; Thấy **ở đâu**? Ở trên đường, nên dùng định sở cách *-e*. Cùng chữ với “Đạo” trong Bát Chánh Đạo.
+putta ; Putto ; c1 si ; Putto mātulassa odanaṃ āharati. ; = ; **Ai** đem cơm? Người con trai, nên là chủ từ *-o*. Người nhận là *mātulassa* (cho người cậu, chú).
+sakuṇa ; Sakuṇo ; c1 si ; Sakuṇo rukkhe nisīdati. ; Con chim đậu trên cây. ; **Con gì** đậu trên cây? Con chim, nên là chủ từ *-o*. *Nisīdati* là “ngồi”, nói về chim thì dịch là “đậu”.
+bhūpāla ; Bhūpālo ; c1 si ; Bhūpālo Buddhaṃ vandati. ; = ; **Ai** đảnh lễ? Nhà vua, nên là chủ từ. Ghép từ *bhū* (đất) + *pāla* (người giữ): người giữ đất nước là vua.
+vihāra ; vihāre ; c7 si ; Buddho vihāre vasati. ; = ; Trú **ở đâu**? Tại tịnh xá, nên dùng định sở cách *-e*. So sánh: **đi đến** tịnh xá là *vihāraṃ*, **ở** tịnh xá là *vihāre*.
+aja ; ajaṃ ; c2 si ; Dīpi ajaṃ khādati. ; Con báo ăn con dê. ; Ăn **con gì**? Con dê, nên là túc từ *-aṃ*. Nếu viết *ajo* thì con dê lại thành con đi ăn!
+kumāra ; Kumāro ; c1 si ; Kumāro hatthehi pattaṃ āharati. ; = ; **Ai** cầm bình bát? Cậu bé, nên là chủ từ *-o*. Bé gái là *kumārī*, chỉ khác phần đuôi.
+vāṇija ; Vāṇijo ; c1 si ; Vāṇijo Buddhaṃ vandati. ; = ; **Ai** đảnh lễ? Người thương nhân, nên là chủ từ *-o*. Từ này hay đi với *kiṇāti* (mua) và *vikkiṇāti* (bán).
+mitta ; mitto ; c1 si ; Mātulassa mitto Tathāgatassa sāvake vandati. ; = ; **Ai** đảnh lễ? Người bạn, nên là chủ từ *-o*. Bạn **của ai**? *Mātulassa*, của người cậu. Người sở hữu đứng trước.
+miga ; Migo ; c1 si ; Migo sīhaṃ passati, sīghaṃ dhāvati. ; Con nai thấy sư tử, (liền) chạy nhanh. ; Con nai là chủ từ *-o* của cả hai động từ: thấy và chạy. *Sīha* (sư tử) và *sīghaṃ* (nhanh) chỉ khác một chữ, câu này giúp phân biệt.
+gacchati ; gacchanti ; n3 sn ht ; Munī vihāraṃ gacchanti. ; = ; Chủ từ *munī* là nhiều vị nên *-ti* đổi thành *-nti*. Nơi đi đến (*vihāraṃ*) ở đối cách. Nhớ cụm: *vihāraṃ gacchati*, đi chùa.
+āgacchati ; āgacchati ; n3 si ht ; Muni girimhā āgacchati. ; = ; Thêm *ā-* vào trước *gacchati* (đi) thì nghĩa đổi chiều thành “đến”. Đến **từ đâu**? *Girimhā*, từ ngọn núi [c5].
+sayati ; sayati ; n3 si ht ; Puriso sayati. ; = ; Câu ngắn nhất: chủ từ + động từ. “Ngủ” không cần túc từ. Chủ từ một người nên dùng *-ti*.
+passati ; passāmi ; n1 si ht ; Ahaṃ bhikkhuṃ passāmi. ; = ; Chủ từ là *ahaṃ* (tôi) nên đuôi là *-mi*, và *a* trước *-mi* kéo dài thành *ā*. Vật hoặc người được thấy ở đối cách: *bhikkhuṃ*.
+harati ; harati ; n3 si ht ; Puriso vīhiṃ harati. ; = ; *Harati* là mang **đi** khỏi đây. Thêm *ā-* thành *āharati* là mang **đến**. Giống cặp *gacchati* (đi) và *āgacchati* (đến).
+āharati ; āharati ; n3 si ht ; Gahapati atithīnaṃ āhāraṃ āharati. ; = ; Mang **cái gì** đến? *Āhāraṃ* [c2]. Mang đến **cho ai**? *Atithīnaṃ* [c4]. Hai từ *āhāra* (thức ăn) và *āharati* (mang lại) gần âm, dễ nhớ cùng nhau.
+vasati ; vasanti ; n3 sn ht ; Isayo girimhi vasanti. ; = ; Chủ từ *isayo* là nhiều vị nên dùng *-nti*. Sống **ở đâu** thì nơi ấy ở định sở cách: *girimhi*, trên núi.
+hasati ; hasati ; n3 si ht ; Kumāro vānaraṃ passati ca hasati ca. ; Cậu bé thấy con khỉ và cười. ; Một chủ từ làm hai việc: thấy và cười, nối bằng *ca … ca*. *Hasati* không cần túc từ. Đọc gần như tiếng cười “ha”.
+nisīdati ; nisīdati ; n3 si ht ; Muni pāsāṇe nisīdati. ; Vị tu sĩ ngồi trên hòn đá. ; Chủ từ *muni* một người nên dùng *-ti*. Ngồi **ở đâu** thì nơi ấy ở định sở cách: *pāsāṇe*, trên hòn đá.
+dhāvati ; dhāvanti ; n3 sn ht ; Sunakhā gāme dhāvanti. ; Những con chó chạy trong làng. ; *Sunakhā* là nhiều con nên động từ dùng *-nti*. Một con thì viết *Sunakho gāme dhāvati*.
+āruhati ; āruhi ; n3 si qk ; Dārako rukkhaṃ āruhi. ; = ; Hiện tại là *āruhati*, quá khứ bỏ *-ati* thêm *-i*: **đã** leo lên. Vật được leo lên ở đối cách: *rukkhaṃ*.
+tiṭṭhati ; tiṭṭhati ; n3 si ht ; Goṇo magge tiṭṭhati. ; Con bò đứng trên đường. ; Đứng **ở đâu** thì nơi ấy ở định sở cách: *magge*. Cùng động từ với *tiṭṭhatu* (mong cho đứng vững) trong kệ hồi hướng.
+carati ; carāma ; n1 sn ht ; Ajja mayaṃ gāme carāma. ; Hôm nay chúng tôi đi dạo trong làng. ; Chủ từ *mayaṃ* (chúng tôi) nên đuôi là *-ma*, và *a* trước *-ma* kéo dài thành *ā*. *Carati* là đi lại trong một nơi; *gacchati* là đi đến một nơi.
+bhuñjati ; bhuñjanti ; n3 sn ht ; Purisā hatthebhi bhuñjanti. ; = ; *Purisā* là nhiều người nên dùng *-nti*. Ăn **bằng gì**? *Hatthebhi*, bằng tay [c3]. *Bhuñjati* dùng cho thức ăn mềm như cơm, *khādati* cho thức ăn cứng.
+khādati ; khādati ; n3 si ht ; Dīpi ajaṃ khādati. ; Con báo ăn con dê. ; *Khādati* dùng cho thức ăn cứng, phải nhai. Con báo nhai thịt dê, khác với người ăn cơm (*bhuñjati*).
+hanati ; hanati ; n3 si ht ; Bhūpālo ariṃ asinā hanati. ; Nhà vua giết kẻ thù bằng thanh gươm. ; Giết **ai**? *Ariṃ* [c2]. Giết **bằng gì**? *Asinā* [c3]. Động từ này thường có cả túc từ lẫn phương tiện.
+yācati ; yācanti ; n3 sn ht ; Yācakā bhattaṃ yācanti. ; = ; Người ăn xin là *yācaka*, xin là *yācati*: cùng một căn, học một được hai. Chủ từ số nhiều nên dùng *-nti*.
+kīḷati ; kīḷati ; n3 si ht ; Atithi udadhimhi kīḷati. ; = ; Chơi **ở đâu** thì nơi ấy ở định sở cách: *udadhimhi*, ở biển. Hãy hình dung khách đi chơi biển.
+pacati ; paci ; n3 si qk ; Sā itthī odanaṃ paci. ; Người phụ nữ ấy đã nấu cơm. ; Hiện tại là *pacati*, quá khứ là *paci*: **đã** nấu. Nấu **cái gì**? *Odanaṃ*, cơm [c2]. Đây cũng là động từ mẫu của bảng chia.
+kiṇāti ; kiṇāti ; n3 si ht ; Kassako goṇaṃ kiṇāti. ; Người nông dân mua con bò. ; Mua **cái gì** thì vật ấy ở đối cách: *goṇaṃ*. Thêm *vi-* thành *vikkiṇāti* thì nghĩa ngược lại: bán.
+deseti ; deseti ; n3 si ht ; Muni dhammaṃ deseti. ; = ; Thuyết **cái gì**? *Dhammaṃ*, thuyết Pháp. *Deseti* gần như luôn đi với *dhammaṃ*, nên học cả cụm *dhammaṃ deseti*.
+muni ; muninā ; c3 si ; Bhūpati muninā Dhammaṃ uggaṇhāti. ; = ; Học **với ai**? Với vị tu sĩ, nên dùng *-inā*. Nhớ: Đức Phật được gọi là *Sakyamuni*, “vị *muni* dòng Sakya” (Thích-ca Mâu-ni).
+isi ; Isi ; c1 si ; Isi araññe vasati rattiyaṃ. ; = ; **Ai** sống trong rừng? Vị ẩn sĩ. Danh từ vĩ ngữ “i” làm chủ từ số ít giữ nguyên *isi*. Ẩn sĩ và rừng là một cặp hình ảnh dễ nhớ.
+kavi ; kavimhā ; c5 si ; Ahi kavimhā āhāraṃ labhati. ; = ; Nhận thức ăn **từ ai**? Từ nhà thơ, nên dùng xuất xứ cách *-imhā*. Thấy đuôi *-mhā* thì dịch là “từ”.
+adhipati ; adhipatino ; c6 si ; Ahi adhipatino hatthaṃ ḍasati. ; = ; Cắn tay **của ai**? Của vị lãnh đạo, nên dùng sở hữu cách *-ino*. Trong từ có *pati* (người chủ), thêm *adhi-* (ở trên) là người đứng đầu.
+bhūpati ; Bhūpati ; c1 si ; Bhūpati Buddhaṃ vandati. ; = ; **Ai** đảnh lễ? Nhà vua. Ghép từ *bhū* (đất) + *pati* (chủ): chủ của đất nước. Cùng nghĩa với *bhūpāla*.
+gahapati ; Gahapati ; c1 si ; Gahapati pāṇinā maṇiṃ gaṇhāti. ; = ; **Ai** cầm viên ngọc? Người gia chủ. Ghép từ *gaha* (nhà) + *pati* (chủ): chủ nhà.
+pati ; Pati ; c1 si ; Pati vīhīnaṃ rāsiṃ passati. ; = ; **Ai** thấy đống lúa? Người chồng. *Pati* nghĩa gốc là “người chủ”, vì vậy có mặt trong *bhūpati* (vua) và *gahapati* (gia chủ).
+atithi ; Atithi ; c1 si ; Atithi udadhimhi kīḷati. ; = ; **Ai** chơi ở biển? Người khách. Là chủ từ số ít nên giữ nguyên đuôi *-i*.
+pāṇi ; pāṇinā ; c3 si ; Gahapati pāṇinā maṇiṃ gaṇhāti. ; = ; Cầm **bằng gì**? Bằng tay, nên dùng sử dụng cách *-inā*. Cùng nghĩa với *hatthena*. Câu này có *pāṇi* (tay) và *maṇi* (ngọc) cùng vần.
+bodhi ; bodhinā ; c5 si ; Kapi bodhinā nikkhamati. ; = ; Rời khỏi **đâu**? Khỏi cây bồ-đề, nên là xuất xứ cách. Đuôi *-inā* dùng chung cho [c3] và [c5]; có *nikkhamati* (rời khỏi) thì hiểu là “từ”.
+vīhi ; vīhiṃ ; c2 si ; Pati yācakassa vīhiṃ āharati. ; = ; Mang đến **cái gì**? Lúa gạo, nên là túc từ *-iṃ*. Người nhận là *yācakassa*, cho người ăn xin [c4].
+aggi ; agginā ; c3 si ; Puriso agginā odanaṃ pacati. ; Người đàn ông nấu cơm bằng lửa. ; Nấu **bằng gì**? Bằng lửa, nên dùng sử dụng cách *-inā*. *Aggi* là từ mẫu của bảng vĩ ngữ “i”, thuộc từ này là thuộc cả bảng.
+maṇi ; maṇayo ; c1 sn ; Kavino muṭṭhimhi maṇayo bhavanti. ; = ; **Cái gì** có trong nắm tay? Những viên ngọc, nên là chủ từ số nhiều *-ayo*. Nhớ qua chữ “ma-ni” trong “ngọc ma-ni”.
+vyādhi ; Vyādhayo ; c1 sn ; Vyādhayo loke manusse pīḷenti. ; = ; **Cái gì** hành hạ con người? Các bệnh tật, nên là chủ từ số nhiều *-ayo*, và động từ dùng *-nti*.
+vandati ; vandissāmi ; n1 si tl ; Ahaṃ Buddhaṃ vandissāmi. ; Tôi sẽ đảnh lễ đức Phật. ; Có *-iss-* ở giữa là **sẽ**, đuôi *-āmi* là **tôi**. Người được đảnh lễ ở đối cách: *Buddhaṃ vandati*, khác với *namo* dùng [c4].
+dadāti ; dadāti ; n3 si ht ; Adhipati atithīnaṃ āhāraṃ dadāti. ; = ; Động từ “cho” cần hai túc từ: cho **cái gì** ở [c2] (*āhāraṃ*), cho **ai** ở [c4] (*atithīnaṃ*).
+gaṇhāti ; gaṇhāti ; n3 si ht ; Ari bhūpatino asiṃ gaṇhāti. ; = ; Cầm **cái gì**? *Asiṃ*, thanh kiếm [c2]. Thêm *ug-* thành *uggaṇhāti* là “nắm lấy” kiến thức, tức là học.
+uggaṇhāti ; uggaṇhanti ; n3 sn ht ; Puttā dhammaṃ uggaṇhanti. ; = ; Động từ tận cùng *ā* dài thì trước *-nti* rút ngắn thành *a*: *uggaṇhā* → *uggaṇhanti*. Học là *ug-* + *gaṇhāti* (nắm lấy).
+pīḷeti ; pīḷenti ; n3 sn ht ; Vyādhayo loke manusse pīḷenti. ; = ; Chủ từ *vyādhayo* (các bệnh) số nhiều nên dùng *-nti*. Người bị hành hạ ở đối cách: *manusse*.
+ari ; Ari ; c1 si ; Ari bhūpatino asiṃ gaṇhāti. ; = ; **Ai** cầm kiếm? Kẻ thù, là chủ từ số ít nên giữ nguyên *-i*. Nhớ cặp gần âm: *ari* (kẻ thù) cầm *asi* (kiếm).
+kapi ; Kapi ; c1 si ; Kapi ahino kucchiṃ paharati. ; = ; **Con gì** đánh? Con khỉ, là chủ từ số ít nên giữ nguyên *-i*. Cùng nghĩa với *vānara*.
+dīpi ; Dīpayo ; c1 sn ; Dīpayo girimhi vasanti. ; = ; **Con gì** sống trên núi? Những con báo, số nhiều nên *-i* đổi thành *-ayo*. Đừng lẫn với *dīpa* (đèn, đảo).
+ahi ; ahino ; c6 si ; Kapi ahino kucchiṃ paharati. ; = ; Bụng **của con gì**? Của con rắn, nên dùng sở hữu cách *-ino*. Từ chỉ chủ nhân đứng trước vật: *ahino kucchi*, bụng rắn.
+udadhi ; udadhimhi ; c7 si ; Ahaṃ udadhimhi suriyaṃ passāmi. ; = ; Thấy mặt trời **ở đâu**? Trên biển, nên dùng định sở cách *-imhi*. Trong từ có *uda* (nước): nơi chứa nước là biển.
+giri ; girimhā ; c5 si ; Ravi girimhā udeti. ; = ; Mọc lên **từ đâu**? Từ ngọn núi, nên dùng xuất xứ cách *-imhā*. So sánh: *girimhi* là “ở trên núi”, *girimhā* là “từ núi”.
+ravi ; Ravi ; c1 si ; Ravi girimhā udeti. ; = ; **Cái gì** mọc lên? Mặt trời, là chủ từ số ít nên giữ nguyên *-i*. Cùng nghĩa với *suriya*.
+yaṭṭhi ; yaṭṭhinā ; c3 si ; Pāpakārī yaṭṭhinā bhogiṃ māresi. ; = ; Giết rắn **bằng gì**? Bằng cây gậy, nên dùng sử dụng cách *-inā*. Dụng cụ luôn ở [c3].
+asi ; asiṃ ; c2 si ; Ari bhūpatino asiṃ gaṇhāti. ; = ; Cầm **cái gì**? Thanh kiếm, nên là túc từ *-iṃ*. *Bhūpatino asi* là thanh kiếm của nhà vua.
+nidhi ; nidhiṃ ; c2 si ; Gahapati gehe nidhiṃ ṭhapeti. ; Người gia chủ cất của cải trong nhà. ; Cất **cái gì**? Của cải, nên là túc từ *-iṃ*. *Nidhi* vốn chỉ của cải được cất giấu, nên hay đi với *ṭhapeti* (đặt, để).
+muṭṭhi ; muṭṭhimhi ; c7 si ; Kavino muṭṭhimhi maṇayo bhavanti. ; = ; Ngọc ở **đâu**? Trong nắm tay, nên dùng định sở cách *-imhi*. *Kavino* đứng trước cho biết nắm tay **của** nhà thơ.
+kucchi ; kucchiṃ ; c2 si ; Kapi ahino kucchiṃ paharati. ; = ; Đánh vào **cái gì**? Vào bụng, nên là túc từ *-iṃ*.
+rāsi ; rāsiṃ ; c2 si ; Pati vīhīnaṃ rāsiṃ passati. ; = ; Thấy **cái gì**? Một đống, nên là túc từ *-iṃ*. Đống **gì** thì vật ấy ở sở hữu cách số nhiều: *vīhīnaṃ*, đống của những hạt lúa.
+nikkhamati ; nikkhamanti ; n3 sn ht ; Upāsakā vihārasmā nikkhamanti. ; = ; Rời khỏi **đâu** thì nơi ấy ở xuất xứ cách: *vihārasmā*. Chủ từ nhiều người nên dùng *-nti*.
+bhavati ; bhavanti ; n3 sn ht ; Kavino muṭṭhimhi maṇayo bhavanti. ; = ; Ở câu này *bhavanti* nghĩa là “có, hiện hữu”. Ở câu khác, *bhavati* còn là “trở thành”. Từ này cũng là gốc của chữ *bhava* (hữu, sự hiện hữu).
+udeti ; udeti ; n3 si ht ; Ravi girimhā udeti. ; = ; *Udeti* = *ud-* (lên) + *eti* (đi): đi lên, tức là mọc. Chỉ dùng với mặt trời, mặt trăng và những thứ hiện lên.
+labhati ; labhati ; n3 si ht ; Ahi kavimhā āhāraṃ labhati. ; = ; Nhận **cái gì**? *Āhāraṃ* [c2]. Nhận **từ ai**? *Kavimhā* [c5]. Ngược với *dadāti* (cho), vốn đi với [c4].
+ḍasati ; ḍasati ; n3 si ht ; Ahi adhipatino hatthaṃ ḍasati. ; = ; Cắn **cái gì** thì phần bị cắn ở đối cách: *hatthaṃ*, tay. *Ḍasati* hay dùng cho rắn, chó, muỗi.
+paharati ; paharati ; n3 si ht ; Kapi ahino kucchiṃ paharati. ; = ; *Pa-* + *harati*: đưa tay tới mà đánh. Chỗ bị đánh ở đối cách: *kucchiṃ*. Chỉ thêm *pa-* mà *harati* (mang) thành “đánh”.
+sunakha ; sunakhaṃ ; c2 si ; Mā tvaṃ sunakhaṃ āmasāhi, so taṃ ḍasissati. ; = ; Đừng sờ **con gì**? Con chó, nên là túc từ *-aṃ*. Vế sau dùng *so* (nó) thay cho con chó: nó sẽ cắn bạn.
+geha ; gehasmiṃ ; ~c7 si ; Puriso odanaṃ bhuñjati gehasmiṃ. ; = ; Ăn cơm **ở đâu**? Ở trong nhà, nên dùng định sở cách. Cũng có thể viết *gehe*. Từ này đứng cuối câu mà nghĩa vẫn không đổi.
+potthaka ; potthakaṃ ; ~c2 si ; Mama ācariyo potthakaṃ likhi. ; = ; Viết **cái gì**? Cuốn sách, nên là túc từ *-aṃ*. Học chung ba từ của lớp học: *ācariya* (thầy), *potthaka* (sách), *likhati* (viết).
+citta ; cittaṃ ; ~c2 si ; Mayaṃ mettāya cittaṃ bhāvema. ; Chúng tôi tu tập tâm với lòng từ. ; Tu tập **cái gì**? Tâm, nên là túc từ *-aṃ*. Tu tập **bằng gì**? *Mettāya*, bằng lòng từ. *Citta* hay đi chung với *kāya* (thân).
+paññā ; Paññā ; c1 si ; Paññā loke āloko hoti. ; Trí tuệ là ánh sáng ở thế gian. ; *Paññā* là chủ từ; với *hoti* (là), từ đứng sau (*āloko*) cũng ở cách 1. Nhớ bằng hình ảnh: trí tuệ chiếu sáng. Chữ “Bát-nhã” chính là *paññā*.
+ajja ; ajja ; - ; So bhikkhu vihāraṃ gacchati ajja. ; = ; Là trạng từ, không đổi hình, đứng đầu hay cuối câu đều được. Thường đi với thì hiện tại. Nhớ bộ ba: *hīyo* (hôm qua), *ajja* (hôm nay), *suve* (ngày mai).
+suve ; Suve ; - ; Suve mayaṃ viññuno vandissāma. ; = ; *Suve* (ngày mai) báo trước động từ ở thì **tương lai**: *vandissāma*, chúng tôi **sẽ** đảnh lễ. Bản thân *suve* không đổi hình.
+hīyo ; hīyo ; - ; Ahaṃ hīyo kalyāṇamittaṃ passiṃ. ; = ; *Hīyo* (hôm qua) báo trước động từ ở thì **quá khứ**: *passiṃ*, tôi **đã** thấy, đã gặp. Bản thân *hīyo* không đổi hình.
+sīghaṃ ; sīghaṃ ; - ; Kumāro sīghaṃ gehaṃ dhāvati. ; Cậu bé chạy nhanh về nhà. ; Chạy **như thế nào**? Nhanh. *Sīghaṃ* bổ nghĩa cho *dhāvati*. Cũng có đuôi *-aṃ* như *gehaṃ*, nhưng *sīghaṃ* là trạng từ, không phải túc từ.
+anto ; anto ; - ; Sunakho anto gehe sayati. ; Con chó ngủ ở trong nhà. ; *Anto* đứng trước *gehe* để nói rõ là ở **bên trong** nhà. Nhớ theo cặp đối nhau: *anto* (trong) và *bahi* (ngoài).
+bahi ; bahi ; - ; Sunakho gehamhā bahi tiṭṭhati. ; Con chó đứng ở ngoài nhà. ; *Bahi* đi với từ ở xuất xứ cách: *gehamhā bahi* là “ở ngoài, tính **từ** nhà ra”. So với *anto gehe*: ở trong nhà.
+upari ; upari ; - ; Vānaro rukkhassa upari nisīdati. ; Con khỉ ngồi ở trên cây. ; *Upari* đứng sau từ ở sở hữu cách: *rukkhassa upari*, “ở phía trên **của** cây”. Nhớ theo cặp: *upari* (trên) và *adho* (dưới).
+adho ; adho ; - ; Kumāro rukkhamhā adho oloketi. ; Cậu bé từ trên cây nhìn xuống dưới. ; Nhìn **về đâu**? Xuống dưới. *Adho* bổ nghĩa cho *oloketi* và không đổi hình. *Rukkhamhā* là “từ cây”.
+ca ; ca ; - ; So Buddhaṃ ca samaṇe ca vandati. ; = ; *Ca* (và) đứng **sau** từ mà nó nối, thường lặp lại sau mỗi từ: *Buddhaṃ ca samaṇe ca*. Không bao giờ đứng đầu câu như chữ “và” tiếng Việt.
+mahanta ; Mahanto ; ~c1 si ; Mahanto rukkho gāme tiṭṭhati. ; Một cây lớn đứng trong làng. ; Tính từ phải giống danh từ mà nó tả: *rukkho* ở cách 1, số ít, nam tánh nên *mahanta* thành *mahanto*. Trong tiếng Pāli, tính từ đứng trước danh từ.
+khuddaka ; Khuddako ; ~c1 si ; Khuddako sakuṇo rukkhe nisīdati. ; Con chim nhỏ đậu trên cây. ; Tả *sakuṇo* nên cùng đuôi *-o*: *khuddako sakuṇo*, con chim nhỏ. Nhớ theo cặp với *mahanta* (lớn). Tiểu Bộ Kinh là *Khuddaka-nikāya*.
+nīla ; nīlaṃ ; ~c2 si ; Kumāro nīlaṃ ākāsaṃ passati. ; Cậu bé thấy bầu trời xanh. ; *Ākāsaṃ* là túc từ nên tính từ *nīla* cũng mang đuôi *-aṃ*. Hãy nhớ màu xanh của bầu trời.
+ratta ; Ratto ; ~c1 si ; Ratto suriyo udeti. ; Mặt trời đỏ mọc lên. ; Tả *suriyo* nên cùng đuôi *-o*: *ratto suriyo*. Hãy nhớ màu đỏ của mặt trời lúc mới mọc.
+kāḷa ; Kāḷo ; ~c1 si ; Kāḷo sunakho magge sayati. ; Con chó đen ngủ trên đường. ; Tả *sunakho* nên cùng đuôi *-o*: *kāḷo sunakho*, con chó đen. Nhớ theo cặp: *kāḷa* (đen) và *seta* (trắng).
+seta ; Seto ; ~c1 si ; Seto asso sīghaṃ dhāvati. ; Con ngựa trắng chạy nhanh. ; Tả *asso* nên cùng đuôi *-o*: *seto asso*, con ngựa trắng. Ngựa cái trắng thì tính từ đổi sang nữ tánh: *setā vaḷavā*.

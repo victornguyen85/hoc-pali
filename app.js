@@ -191,8 +191,10 @@ function lesson(id) {
     ${texts.map(t => `<a class="card" href="#/read/${t.id}"><b>📜 ${esc(t.title)}</b><div class="pali muted">${esc(t.lines[0].pali)}</div></a>`).join('')}
     ${sents.length ? `<div class="card"><h3>Câu ví dụ</h3>${sents.map(s => `<p class="pali verse">${sp(s.pali)} ${esc(s.pali)}${pa(s.pali)}</p><p class="vi">${esc(s.vi)}</p>`).join('')}</div>` : ''}
     ${words.length ? `<div class="card"><h3>Từ vựng (${words.length})</h3><div class="row" style="margin-bottom:8px"><a class="btn" href="#/vocab/${l.id}">🃏 Học bằng thẻ</a><a class="btn ghost" href="#/practice/vocab-${l.id}">Trắc nghiệm</a><span id="picbtns" class="row"></span></div>
-      <table>${words.map(w => `<tr><td class="tpic">${Pics.tag(w.pali, 'thumb')}</td><td class="pali">${sp(w.pali)}<b>${esc(w.pali)}</b>${pa(w.pali)}</td><td>${esc(w.vi)}<div>${wordTag(w)}</div></td></tr>`).join('')}</table></div>` : ''}
+      <p class="muted">Mỗi từ có một câu ví dụ. Chạm “Cách dùng từ này” để xem nghĩa từng chữ và vai trò của từ trong câu (phần giải thích do app soạn, cần duyệt).</p>
+      <table>${words.map(w => `<tr><td class="tpic">${Pics.tag(w.pali, 'thumb')}</td><td class="pali">${sp(w.pali)}<b>${esc(w.pali)}</b>${pa(w.pali)}</td><td>${esc(w.vi)}<div>${wordTag(w)}</div></td></tr><tr class="exrow"><td colspan="3" data-ex="${esc(w.pali)}"></td></tr>`).join('')}</table></div>` : ''}
     ${ex ? `<a class="card" href="#/practice/${l.id}"><b>✍️ Làm bài tập (${ex.length} câu)</b></a>` : ''}`;
+  if (words.length) Examples.load().then(() => view.querySelectorAll('[data-ex]').forEach(c => { c.innerHTML = Examples.row({ pali: c.dataset.ex }); })).catch(() => {});
   // chỉ hiện nút khi bài có đủ từ có hình rõ nghĩa
   if ($('#picbtns')) Pics.load().then(() => { const s = $('#picbtns'); if (s && Pics.enough(l.id)) s.innerHTML = `<a class="btn ghost" href="#/match/${l.id}">🖼 Ghép từ với hình</a><a class="btn ghost" href="#/practice/pic-${l.id}">🔎 Trắc nghiệm hình</a>`; }).catch(() => {});
 }
@@ -232,7 +234,8 @@ function vocab(filter) {
     <div class="flash" id="card"><div class="inner"><div class="face front"></div><div class="face back"></div></div></div>
     <div class="grade-row"><button class="grade" id="no">✗ Chưa nhớ</button><button class="grade" id="yes">✓ Đã nhớ</button></div>
     <p class="muted" style="text-align:center;margin:4px 0 0">Tự đánh giá: chọn một trong hai để sang từ tiếp theo</p>
-    <div id="micbox"></div><p class="muted" style="text-align:center">Chạm vào thẻ để lật · <button class="ghost" id="say">🔊 Nghe</button> <button class="ghost" id="mic">🎤 Tự đọc</button> <label><input type="checkbox" id="auto" ${store.get('autoSay', false) ? 'checked' : ''}> tự đọc</label></p>`;
+    <div class="card exbox" id="exbox" hidden></div>
+    <div id="micbox"></div><p class="muted" style="text-align:center">Chạm vào thẻ để lật và xem câu ví dụ · <button class="ghost" id="say">🔊 Nghe</button> <button class="ghost" id="mic">🎤 Tự đọc</button> <label><input type="checkbox" id="auto" ${store.get('autoSay', false) ? 'checked' : ''}> tự đọc</label></p>`;
   $('#say').onclick = () => deck.length && Speech.say(deck[i % deck.length].pali);
   $('#mic').onclick = () => { const m = $('#micbox'); if (m.firstChild) return m.innerHTML = ''; const w = deck[i % deck.length]; m.append(micPanel(w.pali, sc => saveBest(w.pali, sc))); };
   $('#auto').onchange = e => store.set('autoSay', e.target.checked);
@@ -240,7 +243,7 @@ function vocab(filter) {
   $('#rev').onchange = e => { store.set('vocabReverse', e.target.checked); vocab(filter); };
   const card = $('#card');
   const show = () => {
-    card.classList.remove('flip'); if ($('#micbox')) $('#micbox').innerHTML = '';
+    card.classList.remove('flip'); $('#exbox').hidden = true; if ($('#micbox')) $('#micbox').innerHTML = '';
     if (!deck.length) return;
     const w = deck[i % deck.length];
     if (store.get('autoSay', false) && !reverse) Speech.say(w.pali);
@@ -248,7 +251,14 @@ function vocab(filter) {
     const back = `${Pics.tag(w.pali, 'fpic')}<div class="big" style="font-size:1.4rem">${esc(w.vi)}</div><div class="muted pali">${esc(w.pali)} · ${esc(w.pos)} · ${esc(lessonLabel(String(w.lesson)))}</div>`;
     setTimeout(() => { $('.front', card).innerHTML = reverse ? back.replace(/<div class="muted pali">.*<\/div>/, `<div class="muted">${esc(w.pos)}</div>`) : front; $('.back', card).innerHTML = reverse ? front + `<div class="muted">${esc(w.vi)}</div>` : back; }, 150);
   };
-  card.onclick = () => card.classList.toggle('flip');
+  // câu ví dụ chỉ hiện sau khi lật thẻ, để không lộ nghĩa
+  card.onclick = () => {
+    if (!deck.length) return;
+    const w = deck[i % deck.length], open = card.classList.toggle('flip'), box = $('#exbox');
+    box.hidden = true;
+    if (open) Examples.load().then(() => { if (deck[i % deck.length] !== w || !card.classList.contains('flip')) return;
+      box.innerHTML = Examples.panel(w); box.hidden = !box.innerHTML; }).catch(() => {});
+  };
   const grade = ok => { const w = deck[i % deck.length]; srs[w.pali] = ok ? Math.min((srs[w.pali] || 0) + 1, 5) : 0; store.set('srs', srs); i++; show(); };
   $('#yes').onclick = e => { e.currentTarget.blur(); grade(true); }; $('#no').onclick = e => { e.currentTarget.blur(); grade(false); };
   show();
@@ -591,6 +601,6 @@ addEventListener('online', updOnline); addEventListener('offline', updOnline);
 const getJSON = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ': ' + r.status); return r.json(); });
 getJSON('data/semesters.json').then(list => { SEMS = list; return Promise.all(list.map(x => getJSON('data/' + x.id + '.json').then(d => ALL[x.id] = d))); })
   .then(() => Lecture.load().catch(() => {})) // thiếu lời giảng thì phần còn lại của app vẫn chạy
-  .then(() => { mergeAll(); setSem(ALL[SEM] ? SEM : SEMS[0].id); buildForms(); addEventListener('hashchange', route); route(); updOnline(); Pics.load().catch(() => {}); })
+  .then(() => { mergeAll(); setSem(ALL[SEM] ? SEM : SEMS[0].id); buildForms(); addEventListener('hashchange', route); route(); updOnline(); Pics.load().catch(() => {}); Examples.load().catch(() => {}); })
   .catch(e => view.innerHTML = `<div class="card bad">Không tải được dữ liệu: ${esc(e.message)}</div>`);
 if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -175,3 +175,18 @@ button.lrowb{background:transparent;color:var(--accent);margin:0 0 8px;padding:8
 .tdrop{margin:10px 0 0}
 .tdrop summary{cursor:pointer;color:var(--accent);font-weight:600;padding:6px 0}
 
+/* câu ví dụ cho từ vựng */
+.exbox{margin-top:12px}
+.exs{font-size:1.15rem;line-height:1.5}
+.exs .word{border-bottom:0}
+.exw{color:var(--accent);font-weight:700}
+.exvi{margin:2px 0 0}
+.exg{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.exg span{border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-size:.88rem;color:var(--muted)}
+.exg b{color:var(--ink);font-weight:600}
+.exg .on{border-color:var(--accent2);background:color-mix(in srgb,var(--accent2) 16%,transparent)}
+.exy p{margin:6px 0}
+.exsrc{font-size:.8rem;color:var(--muted)}
+.exrow td{padding:0 6px 12px}
+.exrow details summary{margin-top:4px;font-size:.9rem}
+tr:has(+ .exrow) td{border-bottom:0}

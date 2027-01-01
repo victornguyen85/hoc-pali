@@ -123,7 +123,7 @@ const Lecture = (() => {
   const homeCard = () => all().length ? `<a class="card" href="#/learn"><b>🎓 Lời giảng ngữ pháp dễ hiểu</b><div class="muted">${all().length} bài ngắn, có nghe giảng, ví dụ và câu hỏi thử · đã học ${all().filter(g => read()[g.id]).length}</div></a>` : '';
   const parts = () => L ? L.parts || [] : [];
   const playing = () => P.on;
-  return { load, list, page, parts, playing, pause, toast, forLesson, forTable, homeCard, all, plainVi, _p: P };
+  return { mk, load, list, page, parts, playing, pause, toast, forLesson, forTable, homeCard, all, plainVi, _p: P };
 })();
 
 /* Giọng thật của Ni Sư: phát video YouTube ngay trong app, từ đúng phút giảng phần đang học.
